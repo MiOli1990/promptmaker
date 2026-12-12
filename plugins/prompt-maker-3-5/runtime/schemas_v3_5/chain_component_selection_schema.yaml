@@ -1,0 +1,166 @@
+chain_component_selection_schema:
+  schema_version: 3.5.0
+  purpose: Phase 1 operator review before any complete staged chain is designed.
+  status_values:
+    - awaiting_operator_confirmation
+    - confirmed
+    - revised_and_awaiting_confirmation
+  required_fields:
+    status: awaiting_operator_confirmation
+    carried_first_use_knowledge_setup:
+      knowledge_mode: wiki_enabled | lean_no_wiki | manual_opt_in
+      resolved_root: null
+      setup_status: existing_readable_noop | initialized_empty_local | starter_bundle_persistence_unconfirmed | unavailable_or_unverified | target_conflict_pending | not_applicable_lean
+      persistence_evidence: null
+      selected_reuse: []
+      reuse_item_contract: exact_note_version_role_original_source_locators_scope_freshness_gaps_and_adoption_status_when_used
+      source: existing_conversation_or_task_record
+      task_authority: false
+      operator_question_required: never_for_lean_no_wiki_otherwise_only_when_needed_and_scope_or_history_cannot_establish_the_answer
+    imported_operator_decisions: []
+    explicitly_deferred_questions: []
+    decision_provenance_register: []
+    product_role:
+      value: final_product | zulieferung | internal_research_pack | evidence_pack | hybrid | other | unknown
+      operator_status: confirmed | explicitly_deferred_to_chain | unresolved
+      provenance: null
+    commissioning_context:
+      immediate_recipient: null
+      ultimate_reader: null
+      downstream_use: null
+      integration_owner: null
+      expected_human_editing_after_delivery: null
+      reader_already_knows: []
+      reader_must_understand_or_do: []
+      expected_reading_time: null
+      evidence_basis: []
+      confidence: unknown
+    supplementary_materials_policy:
+      operator_decision_status: confirmed | explicitly_deferred_to_chain | unresolved
+      mode: none | one | multiple | model_proposes_operator_confirms | unknown
+      permitted_forms: []
+      count_or_range: null
+      limit_strength: hard | soft | no_numeric_limit | unknown
+      reader_facing_status: sent_with_main_product | optional_attachment | internal_working_only | mixed | unknown
+      total_delivery_budget: null
+      functions: []
+      likely_cut_scenario: null
+      main_product_must_survive_removal: true | false | unknown
+    consequence_preview:
+      expected_main_length: null
+      expected_total_length: null
+      reader_facing_files: []
+      internal_only_files: []
+      expected_reading_time: null
+      expected_recipient_editing: null
+      likely_chain_complexity: low | medium | high | extreme | unknown
+    proportionality_assessment:
+      one_prompt_candidate: true | false | uncertain
+      compact_workflow_candidate: true | false | uncertain
+      full_chain_candidate: true | false | uncertain
+      reason: null
+      operator_burden: null
+      recommended_shape: governed_one_prompt | compact_workflow | full_chain | undecided
+      recommendation_status: provisional_nonbinding
+      formal_comparison_deferred_to_phase_2: true
+      operator_artifact: single_prompt_operator.html | prompt_chain_operator.html | undecided
+    context_and_execution_preview:
+      likely_context_boundaries: []
+      context_preflight_required: true | false | uncertain
+      stage_dependency_graph_required: true | false | uncertain
+      independent_workstreams_that_may_run_in_parallel: []
+      strongest_primary_context_merge_or_judgment_points: []
+      routing_feasibility:
+        status: provisional_nonbinding
+        execution_adapter_or_environment: lean | plugin | other | uncertain
+        consequential_model_tool_or_context_limits: []
+        likely_minimum_capability_concerns: []
+        effort_control_observation:
+          platform_effort_label: null
+          setting_status: applied | operator_selection_required | automatic_or_unavailable | unverified
+          materiality: advisory | required | uncertain
+          required_authority_or_reason: null
+        likely_fallback_or_blocker: null
+        effect_on_proposed_components_or_shape: null
+    module_14_plan:
+      activation:
+        status: selected | conditional | excluded
+        reason: null
+      political_question: null
+      analysis_depth: factual_context | political_einordnung | strategic_assessment | positioning_options | argument_backbone | proposed_argument_or_position | none
+      source_condition:
+        initial: rich_institutional_corpus | mixed_packet | sparse_packet | supplied_sources_only | no_usable_evidence | uncertain
+        current: supplied_only | researched_mixed_evidence_base | researched_rich_evidence_base | insufficient_evidence | uncertain
+        named_core_sources: []
+      research_decision:
+        needed: true | false | uncertain
+        permitted: true | false | uncertain
+        consequential_gaps: []
+      authority_boundary:
+        allowed_institutional_status: facts_only | attributed_positions | model_analysis | positioning_options | proposed_operator_authorised_line
+        prohibited_stronger_status: null
+      product_shape:
+        reader_facing_role: factual_context | interpretation | strategic_line | argument_backbone | options | none
+        internal_traceability_required: true | false
+      evidence_requirements:
+        required_source_roles: []
+        claim_support_and_locator_standard: null
+        currentness_or_verification_needs: []
+        unresolved_gaps_that_limit_depth: []
+      narrative_handoff:
+        destination_product_or_stage: null
+        reader_facing_function: null
+        required_elements: []
+        protected_boundaries: []
+      blocking_QA:
+        required_checks: []
+        block_on: []
+      blocking_unknowns: []
+    module_selection_register:
+      - module_id: null
+        module_name: null
+        status: selected | operator_required | conditional | excluded | explicitly_rejected
+        trigger_evidence: []
+        reason: null
+        effect_on_chain:
+          added_stages: []
+          added_handoffs: []
+          added_QA: []
+          complexity_effect: null
+        risk_if_excluded: null
+        operator_action_needed: false
+    bespoke_lenses: []
+    custom_workstreams: []
+    end_of_task_knowledge_capture:
+      status: selected | conditional | excluded | explicitly_rejected
+      lean_default: excluded_without_wiki_questions
+      candidate_learning_types: []
+      usefulness_reason_and_capture_moment_when_enabled: null
+      proposal_only_before_approval: true
+      approval_phrase_prefix: APPROVE WIKI UPDATE
+      exact_instruction_shape: APPROVE WIKI UPDATE <proposal_id> <hash_prefix>
+      bare_prefix_is_sufficient: false
+    proposed_overrides: []
+    blocking_questions: []
+    exact_confirmation_phrase: CONFIRM CHAIN COMPONENTS
+  hard_rules:
+    - First-use knowledge setup metadata is carried from the existing conversation or task record; it is not a module-selection question, task stage, task authority, or new gate.
+    - Every standard module must appear in the register.
+    - No complete stage architecture or final stage numbering may be produced before confirmation.
+    - A model recommendation remains unconfirmed until the operator adopts it.
+    - Routing feasibility is provisional and covers only consequential environment limits; Phase 1 must not create a
+      final execution envelope, execution route inventory, or new routing approval gate.
+    - An observed platform effort label and setting status must be kept separate from a portable effort need or model
+      recommendation.
+    - Control materiality is advisory, required, or uncertain at this provisional phase and is never inferred from
+      setting_status. Any previewed required control names its authority or reason.
+    - strongest_primary_context is the retained capability-role identifier for primary ownership and does not mean that
+      every task must use the universally strongest available model.
+    - The consequence preview must state the total package, not only the main product.
+    - Module 15 must appear in the standard module register even when excluded.
+    - Knowledge capture cannot authorize an automatic wiki write.
+    - Phase 1 previews proportionality and eligibility for all three execution shapes but does not formally compare or select one.
+    - The formal comparison using schemas_v3_5/execution_shape_selection_schema.yaml belongs to Phase 2 after CONFIRM CHAIN COMPONENTS.
+    - The Newsletter module may appear only as a governed-one-prompt preset.
+    - Module 14 is inferred from existing task context and is confirmed only through CONFIRM CHAIN COMPONENTS; no separate form or gate is allowed.
+    - Apply operator_artifact_contract_schema.yaml reading_views to actual component working files only when full-chain applicability holds; otherwise defer automatic HTML. A companion preserves the exact candidate and cannot confirm components, add a gate, or create the complete architecture or operator console.

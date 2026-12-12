@@ -1,0 +1,6 @@
+interface:
+  display_name: "Prompt Maker Editorial"
+  short_description: "Draft and QA reader-ready institutional outputs"
+  default_prompt: "Use $prompt-maker-editorial to draft this output in the approved document family and narrative."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,75 @@
+:root {
+  color-scheme: light;
+  --paper: #faf9f6;
+  --ink: #22211f;
+  --muted: #59574f;
+  --link: #67510b;
+  --wash: #f0ede5;
+  --line: #d3cec2;
+}
+* { box-sizing: border-box; min-width: 0; }
+html { font-size: 17px; background: var(--paper); color: var(--ink); }
+body { margin: 0; font: 1rem/1.65 "Segoe UI", system-ui, sans-serif; }
+header, .reading-layout, footer { width: min(100% - 3rem, 76rem); margin-inline: auto; }
+header { padding-block: 2.5rem 1.25rem; border-bottom: 1px solid var(--line); }
+h1, h2, h3, h4 { font-family: Georgia, "Times New Roman", serif; line-height: 1.2; text-wrap: balance; overflow-wrap: anywhere; }
+h1 { max-width: 30ch; margin: 0 0 1rem; font-size: 2.5rem; }
+h2 { margin-block: 2.75rem .85rem; font-size: 1.7rem; }
+h3 { margin-block: 1.75rem .65rem; font-size: 1.25rem; }
+h4 { margin-block: 1.5rem .5rem; font-size: 1.1rem; }
+p, li, dt, dd { max-width: 72ch; overflow-wrap: anywhere; }
+p { margin-block: .75rem; }
+.reading-layout { display: grid; grid-template-columns: minmax(11rem, 15rem) minmax(0, 1fr); gap: 3rem; align-items: start; padding-block: 1.75rem 2rem; }
+main { min-width: 0; }
+body > main, .reading-page > article { width: min(100% - 3rem, 72ch); margin-inline: auto; padding-block: 1.75rem 2rem; }
+.toc { position: sticky; top: 1rem; max-height: calc(100dvh - 2rem); overflow: auto; }
+.toc ol, .toc ul, .contents ol { padding-inline: 2.2rem .35rem; margin-block: .5rem; }
+.toc li, .contents li { padding-block: .25rem; margin-block: 0; }
+.toc a, .contents a { display: inline; }
+[id] { scroll-margin-block-start: 1rem; }
+.meta, footer { color: var(--muted); font-size: .88rem; }
+.qualification, .context { padding: 1rem; background: var(--wash); }
+a { color: var(--link); text-underline-offset: .18em; }
+a:hover { text-decoration-thickness: .13em; }
+:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; }
+::selection { background: var(--link); color: var(--paper); }
+dt { font-weight: 700; }
+dd { margin-inline-start: 0; margin-block: .25rem 1rem; }
+li { margin-block: .35rem; }
+blockquote { margin-inline: 0; padding-inline: 1.25rem; border-inline-start: 1px solid var(--line); }
+details { border-top: 1px solid var(--line); margin-block: 1rem; padding-block: .5rem; }
+summary { cursor: pointer; min-height: 44px; padding-block: .5rem; font-weight: 700; }
+.table-wrap, .table-scroll { overflow: auto; max-width: 100%; scrollbar-color: var(--line) var(--paper); }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+caption { text-align: start; font-weight: 700; margin-block: .5rem; }
+th, td { padding: .7rem; border-bottom: 1px solid var(--line); text-align: start; vertical-align: top; overflow-wrap: anywhere; }
+th { font-weight: 700; }
+figure { margin: 1.75rem 0; }
+figure svg { max-width: 100%; height: auto; }
+figcaption { color: var(--muted); font-size: .9rem; margin-top: .6rem; }
+img { max-width: 100%; height: auto; }
+pre { overflow: auto; padding: 1rem; background: var(--wash); }
+code { font: .9rem/1.5 ui-monospace, Consolas, monospace; overflow-wrap: anywhere; }
+footer { border-top: 1px solid var(--line); padding-block: 1rem 2rem; overflow-wrap: anywhere; }
+@media (max-width: 54rem) {
+  header, .reading-layout, footer { width: min(100% - 1.5rem, 76rem); }
+  body > main, .reading-page > article { width: min(100% - 1.5rem, 72ch); }
+  .reading-layout { grid-template-columns: 1fr; gap: 1rem; }
+  .toc { position: static; max-height: none; }
+  h1 { font-size: 2rem; }
+}
+@media print {
+  html { font-size: 11pt; background: white; }
+  body { color: black; }
+  header, .reading-layout, footer, body > main, .reading-page > article { width: 100%; }
+  .reading-layout { display: block; }
+  .toc { display: none; }
+  details > :not(summary) { display: block !important; }
+  details::details-content { display: block; content-visibility: visible; }
+  .table-wrap, .table-scroll { overflow: visible; }
+  a { color: inherit; }
+  h1, h2, h3, h4, caption { break-after: avoid; }
+  tr, figure { break-inside: avoid; }
+  footer { padding-block: .6rem; break-inside: avoid; font-size: .8rem; }
+  [data-source-provenance] { display: block !important; }
+}

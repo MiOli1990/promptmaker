@@ -1,0 +1,399 @@
+QA_and_render_v3_5:
+  gate_rule: Every blocking failure stops downstream acceptance, final reader-facing delivery, and final rendering until
+    the relevant handoff or draft is repaired and failed QA rerun. Only the bounded non-delivered inspection assembly
+    defined in content_changing_assembly may expose a candidate for already authorized review; it waives no execution,
+    authority, confidentiality, source-use, or operator-artifact prerequisite.
+  compliance_QA:
+    - task_and_updating_authority_followed
+    - source_roles_and_stage_weights_survived_handoffs
+    - required_structure_hard_budget_and_final_format_present
+    - no_prohibited_or_confidential_source_use
+    - claims_numbers_quotes_and_locators_match_sources
+    - YAML_or_other_required_schema_valid
+  product_quality_QA:
+    - output_works_for_the_actual_reader_listener_and_use_case
+    - final_language_and_speaker_are_institutionally_correct
+    - genre_is_not_a_report_dossier_or_literature_review_unless_requested
+    - implications_and_recommendations_are_specific_supported_and_proportionate
+    - reader_fit_assessment_passes_for_complete_units_and_the_product
+    - theory_or_background_vocabulary_passes_genre_fit
+    - hard_length_page_time_or_density_budget_passes
+  reader_fit_assessment: >-
+    Assess the smallest complete unit the reader is expected to use and the product as a whole. Read a standalone entry
+    without silently supplying missing chapter knowledge; assess an argument with its progression and qualifications;
+    inspect a repeated collection for useful recurrence and reproduced authoring machinery. Locate missing prerequisites,
+    unexplained referents, unsupported connections, or labels standing in for the promised explanation. A correct fact
+    or a warning can still leave the essential distinction or practical meaning unexplained. A material failure of the
+    requested reader use blocks product acceptance even when every sentence is source-safe.
+    Name the misunderstanding, lost use, or unmet requirement rather than failing prose for length, abstraction,
+    passive voice, repetition, formal structure, or a suspected AI phrase alone. Preserve useful recurrence, register,
+    and explicitly selected style. Understandable prose can still violate a binding voice or presentation requirement.
+    A source-limited teach-back or application probe may expose a gap, but must identify what the text supplies versus
+    what the model imports or guesses. A successful model probe is not evidence of actual human comprehension or complete
+    coverage; it does not replace required whole-scope review.
+  assessment_and_acceptance: >-
+    Use existing material completion criteria, review returns, and acceptance records; do not create a second ledger or
+    a record per paragraph. Identify the exact candidate and governing task/criteria, inspected units and representations,
+    located material findings and consequences, repair status, and limits. Explain why critical requirements hold or
+    remain unmet. A supported no-defect finding is valid; do not invent criticism or require edits to demonstrate review.
+    A required independent reviewer receives actual sources, product, and criteria without the producer's answer key.
+    The task orchestrator reconciles that return with the actual product and every critical requirement, including
+    concerns dismissed as optional. A current hash, fresh PASS, closed findings, or intact command inventory alone is
+    insufficient. Never promote unreviewed scope to reviewed scope. Changed criteria can invalidate acceptance even when
+    the bytes are unchanged. Revalidate material repairs and affected representations using existing dependency rules;
+    broaden when the affected set is uncertain and retain unaffected checks whose basis still holds.
+    Use available mechanical identity, evidence-presence, and known-failure checks without treating them as semantic
+    judgment. In ordinary ChatGPT or Lean, identify actual attachments and manual checks; never invent hashes, software
+    locks, persistence, settings, or independent review unavailable in that environment.
+    Closeout distinguishes document/stage acceptance, source-to-HTML coverage, performed presentation checks and
+    outstanding reading defects. A completed document does not close an unreadable companion; an unavailable browser
+    check is unperformed, never a pass. Link current accepted versions and actual receipts from the existing entry
+    point, label retained candidates/bookmarks as historical, and keep unresolved obligations visible without adding
+    a substantive stop. Reuse acceptance receipts for unchanged candidate bytes rather than creating status-only
+    duplicates merely to repeat approval; if a reissue is necessary, preserve and clearly explain its history.
+  reading_view_QA:
+    canonical_contract: schemas_v3_5/operator_artifact_contract_schema.yaml#/operator_artifact_contract_schema/reading_views
+    mechanical_checks:
+      - full_chain_applicability_or_exact_individual_request_holds_short_and_unselected_shapes_have_no_automatic_HTML_obligation
+      - every_substantive_intermediate_output_has_its_own_same_stem_HTML_or_precise_outstanding_presentation_failure_in_the_existing_output_inventory
+      - exact_source_identity_version_status_hash_when_measured_and_reading_revision_match
+      - delivered_paths_are_immutable_HTML_only_repairs_status_reissues_and_same_stem_collisions_preserve_earlier_links
+      - local_links_are_normalized_decoded_and_resolved_inside_the_explicit_authorized_reading_bundle_root_without_traversal_junction_or_symlink_escape
+      - semantic_headings_labels_keyboard_focus_contrast_narrow_layout_and_200_percent_zoom_are_usable
+      - core_content_remains_readable_without_JavaScript
+      - table_header_cell_associations_remain_available_at_narrow_widths_and_in_assistive_technology_inspection
+      - print_preserves_source_identity_version_hash_when_measured_and_reading_revision_with_closed_disclosures_and_without_orphan_footer
+      - source_text_markup_and_multilingual_text_remain_literal_non_executable_content
+      - no_feedback_form_comment_collector_copy_feedback_packet_approval_widget_or_submission_path_exists
+      - no_remote_images_fonts_scripts_analytics_automatic_send_or_private_source_upload_exists
+    semantic_checks:
+      - complete_source_to_HTML_coverage_includes_every_substantive_section_table_row_appendix_footnote_open_point_quotation_quantity_and_qualification
+      - source_supported_visuals_and_human_labels_preserve_meaning_rather_than_replace_content_with_summary_or_raw_dump
+      - complete_reading_explains_purpose_substance_reasoning_application_evidence_limits_and_open_points_without_requiring_internal_schema_knowledge
+      - routine_execution_detail_is_subordinate_but_material_status_qualifications_and_dependencies_remain_understandable_in_context
+      - nested_scope_claim_source_relationships_qualifications_disagreement_and_false_zero_null_missing_unverified_distinctions_survive
+      - mechanical_source_or_semantic_independent_review_and_human_approval_statuses_preserve_the_exact_source_status_and_are_not_conflated
+      - confidentiality_audience_source_roles_and_institutional_boundaries_are_preserved
+      - meaning_changing_headings_labels_relationships_or_rearrangement_are_removed_or_repaired_by_the_existing_semantic_owner_before_delivery
+    human_reading_assessment: >-
+      Apply reader_fit_assessment to the HTML as an internal working document. First read the page without the raw
+      source or producer's answer key: identify what it says, how its reasoning or choices affect the task, what
+      supports them, what is uncertain and which passage can be challenged in chat. Classify unanswered questions as
+      HTML defects when available meaning is omitted or obscured, source gaps when substance is absent, or deferred
+      work when a decision intentionally belongs later. Retain each question and its actual owner without inventing
+      substance. Then check the complete source-to-page mapping for loss or changed meaning.
+      For a theory lens, inspect concepts, analytical questions, recorded application and limits; for an institutional
+      lens, distinguish dated attributed positions, source support, interpretation and missing or contested evidence.
+      Do not invent connections absent from the source. Use the existing QA record, not a new stage or gate.
+      A successful model probe supports the bounded review, never proves actual human comprehension or approval.
+    acceptance_boundary: Mechanical safety, source identity, hashes or substring checks cannot establish complete
+      semantic fidelity, visual readability, actual human comprehension, independent review, human approval or
+      acceptance of the underlying stage. Check actual source and HTML; record inspected scope and remaining limits.
+    unavailable_route: Record the exact missing, incomplete, unsaved, unopened, unrendered or untested presentation
+      status, repair when possible and continue otherwise authorized downstream work. An accepted source remains
+      accepted; existing substantive restrictions apply independently.
+    failed_reading_view_or_check: remains_outstanding_presentation_work_never_a_passed_delivery_or_a_new_substantive_gate
+    complete_requested_reading_package_requires: every_due_companion_complete_and_its_performed_and_unperformed_checks_truthfully_reported
+  content_changing_assembly: >-
+    Within an already authorized drafting/review stage, a bounded non-delivered inspection candidate may be assembled
+    to expose its actual text and structure. It remains unaccepted and cannot bypass source-use, confidentiality,
+    authority, execution, or operator-artifact gates. Final acceptance follows review of the actual output.
+    Selecting, combining, adding, labelling, truncating, or reordering reader-visible material in a way that changes
+    meaning or explanation is content production, not mere rendering. An accepted manuscript does not pre-approve newly
+    generated prose. Apply relevant editorial checks to actual static, lookup, search, and export representations;
+    faithful abbreviated snippets need not match full entries word for word, but may not contradict reviewed content or
+    revive superseded explanations. Keep the promised complete explanation accessible. A shared transformation defect
+    reopens its affected family; an isolated typo does not reopen unrelated research. After inspection-draft acceptance,
+    pure presentation repair remains distinct and substantive changes return to their existing owner.
+  material_drafting_delta_QA:
+    required_when: drafting_introduces_a_materially_new_or_changed_proposition
+    ordinary_supported_wording_or_in_scope_elaboration_requires_a_delta_record: false
+    required_checks:
+      - prior_and_proposed_meaning_are_explicit
+      - proposition_type_is_classified
+      - premises_authority_and_locators_are_present
+      - concise_reasoning_scope_and_boundary_are_auditable
+      - existing_semantic_owner_and_named_validator_record_a_decision
+      - accepted_successor_handoff_or_artifact_version_is_explicit
+      - affected_dependencies_and_revalidation_status_are_complete
+    type_appropriate_validation:
+      fact: source_fidelity_currentness_and_locator_QA
+      inference: premise_reasoning_boundary_counterevidence_confidence_and_institutional_status_QA
+      recommendation_or_positioning: mandate_authority_benefit_risk_tradeoff_condition_and_status_QA
+      official_position: controlling_institutional_source_attribution_scope_and_date_QA
+      product_contract_change: task_or_operator_authority_reader_genre_budget_and_delivery_QA
+      other_material_meaning: route_to_the_existing_semantic_owner_and_define_blocking_checks
+    fail_if:
+      - material_change_enters_accepted_prose_without_type_appropriate_validation
+      - drafting_context_accepts_its_own_material_change
+      - successor_version_inherits_the_superseded_versions_approval
+  proposed_action_QA:
+    basis: >-
+      Check the particular action, actor and target against the live task, scope, stop state, current input versions,
+      required approvals and validation evidence. Explain a blocked action by naming the missing decision or
+      evidence and its owner. A general status, imported progress file or proposed next step cannot grant authority.
+    consistency: >-
+      Reject a console that offers an advance contradicted by its structured prerequisites. If they cannot be
+      checked, give a read-only account of progress. In plain chat apply the same check to the named handoff.
+      In a governed chain, no later stage can run on a missing, superseded or unapproved Prompt 00 map.
+    partial_progress: >-
+      An open defect can block delivery without blocking an independent action. Check the dependencies of each
+      action separately, including repairs. A pause or cancellation of the whole assignment takes precedence.
+    closure: >-
+      Compare the proposed change to the accepted version. Bind the repair to its cause, evidence and attempt
+      budget. If the meaning changed, return it to its owner. Recheck the new version and every dependent use.
+      Where an external write is uncertain, inspect the outcome before considering another attempt.
+  repair_routing_QA:
+    local_output_defect: targeted_same_stage_repair_then_rerun_the_failed_QA
+    controlling_parent_deficient_or_local_repair_cannot_pass: task_orchestrator_reopens_existing_semantic_owner
+    accepted_repair: new_handoff_or_artifact_version_with_new_validation_and_acceptance
+    affected_revalidation: Rerun every downstream check with a material dependency on the changed version. Reuse an
+      unaffected result only when its scope and dependency basis still hold; broaden when uncertain.
+    graph_rule: Repair revisions are new attempts and versions, not backward or cyclic dependency edges.
+  style_format_QA:
+    required_when: style_format_profile_yaml_exists
+    compare:
+      - language_register_and_abbreviation_behavior
+      - length_section_sequence_and_heading_visibility
+      - paragraph_bullet_ratio_density_sentence_cadence_and_simplification
+      - in_prose_emphasis_and_other_distinctive_scanning_aids
+      - citation_visibility_density_and_source_placement
+      - body_styles_lists_spacing_indentation_font_inheritance_and_page_economy
+      - opening_closing_and_rhetorical_movement
+    comparison_evidence: >-
+      Use the actual controlling style profile, source example and candidate, not a summary of their intended style.
+      Locate material differences and resolve each against the retained pattern or authorized dimension-specific
+      adaptation. Compare actual paragraph rhythm and emphasis before content lock; carry accepted emphasis spans
+      or native formatting into render inputs. Inspect whole-page use by titles, metadata, headings, prose and notes,
+      not main-word count alone. After rendering, compare the distinctive patterns as well as cleanliness and fit.
+      Quantitative observations diagnose departures; they are not universal quotas. A broad adaptation label or a
+      clean two-page render cannot by itself justify lost prose emphasis, changed cadence or heavier citation burden.
+      Preserve required evidence, qualifications and institutional boundaries; route any substantive repair to the
+      existing text owner before final rendering. Record justified adaptations and remaining failures in existing QA.
+    blocking_test: Measured comparison must not show that the output belongs to a different document family from the 
+      selected target.
+    fail_if:
+      - generic_cleaner_model_style_replaced_the_target
+      - content_is_correct_but_target_density_rhetoric_or_format_is_not
+      - style_target_was_used_as_fact_source
+      - material_style_departures_are_unexamined_or_waived_by_generic_adaptation_or_layout_PASS
+  citation_and_locator_QA:
+    required_when: visible_sources_or_claim_level_attribution_are_requested
+    checks:
+      - source_locator_map_yaml_exists_before_drafting
+      - every_support_required_claim_or_asset_maps_to_source_and_locator
+      - selected_visible_mode_is_from_the_default_set_or_has_a_task_authority_or_style_target_defined_exception_contract
+      - document_pages_use_S_X_or_p_X_correctly
+      - hyperlinks_are_meaningful_working_and_not_repeated_excessively
+      - Chicago_in_text_and_bibliography_are_both_present_only_when_requested
+      - IDs_and_source_notes_follow_Module_12_subject_role_citation_and_confidentiality_policy
+      - cleanup_and_render_preserved_links_and_locators
+  editorial_acceptance:
+    recipient_test: >-
+      Read the actual product in the role of the person using it. Explain what it allows that person to understand,
+      decide or say. Challenge the least supported conclusion and test a standalone item away from its neighbours.
+      Repeated presentation that obscures a collection is a collection defect. Keep structure that aids comparison.
+    protected_meaning: >-
+      Compare original and delivered wording for the responsible actor, the event, timing, negation, degree of
+      certainty, conditions, scope and authority to make a commitment. Trace every changed premise into its uses.
+      Keep a warranted firm conclusion. A quotation, copied command or protected name retains its exact form.
+    final_inspection: >-
+      Inspect all intended representations after assembly, including labels, hover and accessible text, exports,
+      notes, comments and revisions within the sharing boundary. Distinguish intentional teaching examples from
+      accidental disclosures. Repair the source, regenerate and reinspect. Record any unchecked required surface.
+    optional_comparisons: >-
+      Compare only authorised, distinct examples of the right language and kind of document. No corpus match,
+      detector output or unusual term establishes authorship, quality or watermarking. If a local check is
+      unavailable, carry out the portable review and leave any expressly required unperformed check open.
+  reader_facing_surface_QA:
+    required_when: internal_controls_shaped_final_prose
+    method: Inspect actual complete reader-use units and material generated surfaces under Module 12 and the current
+      task. Sentence roles are diagnostic only. Check explicit forbidden presentations in their actual role; renamed
+      labels or removed prefixes do not repair an explanation by themselves. Protect relevant instructional quotations,
+      intentionally faulty examples, and permitted technical data rather than mistaking them for endorsed prose.
+    pass_roles:
+      - factual_claim
+      - analytical_judgment
+      - recommendation_or_next_step
+      - caveat_or_uncertainty
+      - reader_appropriate_context
+      - allowed_visible_citation
+    fail_on:
+      - Module_12_surface_policy_failure_including_irrelevant_production_residue_or_unauthorized_disclosure
+      - wrong_institutional_voice_or_hybrid_implementing_organisation_commissioning_institution_speaker
+  DOCX_and_exact_format_render:
+    required_when: final_format_is_DOCX_PDF_slides_or_other_exact_artifact
+    inspection_boundary: pre_render_inputs_only applies to final rendering and delivery. The narrowly authorized
+      non-delivered inspection candidate follows content_changing_assembly and does not acquire final acceptance.
+    pre_render_inputs_only:
+      - approved_inspection_draft
+      - passed_QA_report
+      - style_format_profile_yaml_when_triggered
+      - source_locator_map_yaml_when_triggered
+      - format_template_or_style_target_when_supplied_otherwise_approved_task_specific_format
+      - render_instructions
+    rules:
+      - Clone the target document structure when close matching is requested; do not build a fresh shell unless 
+        explicitly waived.
+      - Header/footer or margin cloning alone is not a match.
+      - Reproduce the body paragraph system, headings, list definitions, spacing, indentation, fonts, source placement, 
+        and page economy where feasible.
+      - Reproduce accepted in-prose emphasis exactly; heading bold alone does not meet an in-prose emphasis requirement.
+      - When a controlling target exists, render or profile both target and candidate and create style_render_comparison_report.yaml.
+      - Without a controlling target, use the approved task-specific genre, structure, layout, and budget in the render
+        instructions. Validate the actual artifact against those requirements; target comparison is not applicable,
+        never an invented pass or a reason to demand an example. Final content approval and visual QA still apply.
+      - Mechanical build may use deterministic mechanical support, but the strongest primary context owns final visual,
+        document-family, and reader-fit acceptance.
+      - Treat the approved inspection draft as immutable content input. Render repair may change presentation mechanics
+        only unless substantive approval is explicitly reopened.
+      - Do not reopen source interpretation or exploratory alternatives during rendering.
+      - Save every repair under a distinct filename.
+      - Enforce distinct_filename_for_each_repair in the build log and final artifact naming policy.
+      - Open or render the final artifact and verify nonblank pages, links, page count, overflow, and file integrity.
+      - Establish an available permitted render route before making it a design dependency. A conditional recipe for
+        one tool does not make that tool exclusive. Use a sufficient authorized route such as native Word or the
+        permitted bundled renderer, preserving unchanged inputs, normal open/export and every-page inspection.
+        A genuinely required tool or validation capability still blocks when no permitted sufficient alternative exists.
+  model_and_subagent_QA:
+    reference: 08_MODEL_EXECUTION_v3_5.yaml
+    checks:
+      - one_versioned_default_route_and_envelope_are_resolved_then_fully_compatible_ordinary_unchanged_stages_inherit_them
+      - each_materially_different_stage_has_an_explicit_versioned_route
+      - default_and_explicit_routes_name_selected_model_or_capability_role_portable_effort_band_recommended_effort_platform_effort_label_setting_status_context_boundary_validator_fallback_and_escalation
+      - model_effort_tool_and_context_controls_declare_advisory_or_required_materiality_and_required_controls_name_their_authority_or_reason
+      - setting_status_is_never_used_to_infer_control_materiality
+      - legacy_3_6_2_explicit_hard_requirements_remain_required_even_when_the_new_materiality_field_was_absent
+      - every_default_or_explicit_route_and_envelope_field_required_for_its_use_is_resolved_with_valid_ID_version_references_and_complete_applicable_instructions
+      - canonical_context_boundary_values_are_emitted_after_any_legacy_normalization
+      - recommended_model_or_effort_is_not_reported_as_applied_without_confirmed_environment_control
+      - selected_model_or_capability_and_portable_effort_meet_the_task_relevant_floor
+      - source_authority_budget_and_required_independence_constraints_remain_satisfied_for_every_effective_route
+      - a_sufficient_current_primary_is_retained_when_greater_capability_offers_no_material_total_work_or_acceptance_benefit
+      - a_cheaper_route_is_permitted_when_it_meets_the_required_capability_validation_and_acceptance_standard
+      - ordinary_default_route_inheritance_passes_a_proportional_same_route_sufficiency_check
+      - every_material_substitution_preserves_all_execution_envelope_fields_and_passes_full_context_preflight
+      - a_complete_passing_check_is_not_repeated_without_changed_input_failure_or_unresolved_concern
+      - strongest_primary_context_retains_its_public_identifier_and_means_task_orchestrator_ownership_by_a_permitted_sufficient_primary
+      - bounded_stage_context_returns_to_task_orchestrator_and_does_not_self_advance
+      - bounded_analytical_support_is_validated_before_substantive_use
+      - deterministic_mechanical_support_is_completely_checked
+      - fresh_independent_reviewer_is_suitably_capable_did_not_produce_the_work_and_received_no_producer_answer_key
+      - compaction_copied_state_or_producer_to_reviewer_substitution_is_not_counted_as_independence
+      - delegated_or_fresh_context_packets_have_bounded_sources_schema_authority_limit_rejection_conditions_common_instructions_once_selected_profile_instructions_once_task_specific_instructions_return_destination_and_escalation
+    fail_if:
+      - selected_model_or_effort_is_below_the_required_capability_or_acceptance_floor
+      - source_authority_budget_or_required_independence_constraint_is_downgraded_or_unsatisfied
+      - an_approved_default_or_explicit_route_or_envelope_contains_a_null_empty_unknown_or_placeholder_required_value
+      - not_applicable_no_fallback_or_no_numeric_budget_is_used_without_a_semantically_valid_reason
+      - an_ordinary_stage_inherits_the_default_route_despite_a_material_difference_in_capability_effort_context_independence_source_authority_validator_fallback_budget_or_applicable_instructions
+      - any_execution_envelope_field_fails_or_full_substitution_preflight_did_not_pass_for_a_material_substitution
+      - platform_effort_setting_is_claimed_applied_without_verification
+      - a_required_control_is_pending_missing_unavailable_or_unverified_without_an_already_permitted_alternative_that_genuinely_satisfies_the_requirement
+      - an_advisory_control_is_incorrectly_made_blocking_only_because_its_selector_is_unavailable_or_unverified
+      - an_independent_review_is_performed_by_the_producer_or_a_non_independent_continuation
+      - a_fresh_context_receives_only_a_route_reference_without_the_resolved_route_common_instructions_selected_profile_instructions_and_task_specific_instructions
+      - a_fresh_or_delegated_packet_duplicates_common_or_selected_profile_rules_or_recites_unselected_model_profiles
+    not_a_failure:
+      - a_lower_cost_model_or_effort_choice_that_is_sufficient_and_meets_the_required_capability_validation_and_acceptance_standard
+      - an_unavailable_or_unverified_advisory_model_or_effort_selector_when_current_authorized_work_remains_sufficient
+  schema_branch_and_smoke_QA:
+    allowed_unsupported_states:
+      - null
+      - not_applicable
+      - not_in_source
+      - insufficient_evidence
+      - requires_human_confirmation
+      - blocked_by_missing_file
+    branch_checks:
+      - every_downstream_reference_has_an_upstream_creator
+      - upload_lists_match_next_stage_requirements
+      - filenames_versions_stage_numbers_and_handoffs_are_consistent
+      - schema_pressure_did_not_create_invented_content
+    smoke_test_required_for:
+      - reusable_or_high_risk_pack
+      - newly_split_or_reordered_chain
+      - chain_with_material_route_substitution_or_delegated_stages
+    smoke_test_minimum:
+      - one_representative_extraction_or_source_stage
+      - one_representative_drafting_stage_when_applicable
+      - validate_outputs_handoffs_source_roles_model_validation_and_reader_surface
+  pre_render_stop:
+    scope: final_render_and_delivery_with_only_the_narrow_content_changing_assembly_inspection_boundary
+    stop_on:
+      - unresolved_source_authority_or_unsupported_claim
+      - unresolved_language_speaker_citation_or_abbreviation_contract
+      - broken_or_missing_locator
+      - style_or_document_family_mismatch
+      - reader_facing_scaffolding_leak
+      - hard_budget_failure
+      - model_or_subagent_validation_failure
+      - operator_requested_review_not_yet_received
+    on_pass: identify_exact_approved_draft_source_map_style_profile_template_and_output_filename_that_feed_render
+  active_rule_groups:
+    institutional_editorial_intelligence:
+      blocking_gates:
+        - institutional_mandate_use
+        - priority_selection
+        - recommendation_derivation
+        - editorial_genre_authority
+        - partner_country_trigger_and_role
+        - optional_copy_and_reuse_when_selected
+        - conceptual_framework_proportionality
+        - methodology_visibility
+        - narrative_spine
+        - concrete_political_language
+        - artifact_layer_consistency
+        - question_to_narrative_transformation
+        - StopSlop_genre_preservation
+  new_blocking_gates:
+    reader_check_applicability: Apply one_minute_reader to the evidenced reading situation and actual brief, not as a
+      universal sixty-second comprehension or compression requirement. Actual word, time, and page budgets remain binding.
+    recommendation_provenance: true
+    component_selection_and_confirmation: true
+    supplementary_material_policy: true
+    recipient_workload: true
+    one_minute_reader: true
+    minimum_sufficient_product: true
+    post_human_edit_revalidation: true
+    context_preflight: Complex stages block when grounding, instruction consistency, contracts, tools, schemas, or
+      context cleanliness are materially insufficient.
+    dependency_graph: Branched or delegated stages block on cycles, missing producers, false parallelism, or no merge
+      owner.
+    narrative_preserving_StopSlop:
+      - use_minimum_effective_edits
+      - preserve_features_actually_present_and_material_to_the_genre_under_04_drafting_development_scoped_preservation
+      - do_not_invent_tension_actors_mechanism_or_recommendation_to_complete_a_preservation_check
+      - preserve_citations_links_protected_terms_and_target_language_conventions
+      - reject_smoother_but_less_useful_prose
+    knowledge_capture: Wiki writes block until the proposal-specific APPROVE WIKI UPDATE <proposal_id> <hash_prefix> instruction printed in the reviewed proposal; the bare phrase is insufficient.
+    institutional_political_need_and_scope: Analysis need and level must be triggered, visible, and confirmed.
+    adaptive_research_sufficiency: Rich, mixed, sparse, and no-evidence packets receive the matching research protocol.
+    premise_level_inference_integrity: Every material inference has supported premises, locators, a concise reasoning 
+      bridge, counterargument, temporal, causal, or comparative boundary, and confidence.
+    frame_diversity_and_safe_but_empty: Test material frame alternatives and reject generic relevance language.
+    partner_perspective: Use direct partner or regional perspectives when material and available.
+    institutional_boundary: Do not invent an official position of the commissioning institution or implementing organisation, or force priorities into weak alignment.
+    positioning_authorisation: Recommendations and positioning options require authority and must expose trade-offs.
+    argument_backbone: Thesis, anchors, mechanism, evidence, counterargument, and product application must cohere.
+    fresh_adversarial_review: High-sensitivity political analysis needs a fresh independent reviewer and strongest-primary-context acceptance.
+    political_usefulness_gate:
+      - A requested Einordnung identifies a concrete tension, actor, mechanism, implication, partner effect, risk, 
+        opportunity, or choice.
+      - Safe-but-empty factual relevance language fails.
+  live_test_hardening_gates:
+    source_condition_transition_gate:
+      - initial condition preserved
+      - named core sources retained or explicitly excluded
+      - research transitions recorded
+      - remaining gaps affect scope or confidence
+    comparative_measurement_gate:
+      - methodology scope period universe unit concept scale weighting uncertainty and denominator recorded
+      - no false equivalence or cross-report arithmetic
+      - subset coverage qualified
+      - material divergence retained
+    trajectory_and_intervention_window_gate:
+      - risk and opening both tested where material
+      - partner examples not selected by rank alone
+      - implications name actor mechanism window and risk
+      - local agency and do-no-harm considered

@@ -1,0 +1,84 @@
+execution_shape_selection_schema:
+  schema_version: 3.5.0
+  purpose: Formally compare all supported execution shapes in Phase 2, after CONFIRM CHAIN COMPONENTS and before APPROVE CHAIN DESIGN or prompt-artifact generation.
+  shapes:
+    governed_one_prompt:
+      operator_label: One prompt
+      description: One self-contained execution prompt with an embedded authority/source preflight, drafting controls, final QA, and the requested output.
+      default_artifact: single_prompt_operator.html
+      prompt_00_policy: embedded_authority_preflight_not_separate_stage
+      all_required:
+        - one bounded deliverable or tightly linked artifact set
+        - stable and unconflicted task authority
+        - small source packet that fits one controlled context
+        - no separate theory, institutional-position, or political-inference evidence branch
+        - no independent broad or volatile research branch
+        - no complex template clone or multi-artifact render
+        - QA can be performed reliably inside the same governed prompt
+        - operator confirms the shape after seeing the risks
+      automatic_disqualifiers:
+        - unresolved task chronology or authority conflict
+        - materially different source roles that need separate extraction or weighting stages
+        - multiple products with different readers, citation surfaces, or style contracts
+        - comparative evidence requiring reconciliation
+        - expanded Module 14 political analysis
+        - independent adversarial QA required before drafting
+        - source volume or complexity creates context-preflight failure
+      non_negotiable_controls:
+        - The prompt must begin by checking task authority, source roles, final reader, output language, and final format.
+        - The prompt must stop rather than draft if that embedded preflight finds a material conflict.
+        - Source, citation, style, reader-facing surface, confidentiality, and final QA rules still apply.
+        - A preset may prefill this recommendation but never bypasses /understand or approval gates.
+    compact_workflow:
+      operator_label: Compact workflow
+      description: A small staged workflow for tasks that need separate evidence, lens, synthesis, draft, or QA decisions but not a large branched chain.
+      default_artifact: prompt_chain_operator.html
+      prompt_00_policy: separate_first_stage_with_operator_approval
+      typical_stage_range: 3_to_7_after_prompt_00
+      use_when:
+        - one final product depends on several source roles
+        - one bounded lens or research branch must be built before drafting
+        - evidence and style QA should be independent from drafting
+        - a short final output still has a non-trivial evidence architecture
+    full_chain:
+      operator_label: Full chain
+      description: A staged and possibly branched workflow for complex source packs, several products, research and lens construction, comparative synthesis, exact rendering, or high-stakes QA.
+      default_artifact: prompt_chain_operator.html
+      prompt_00_policy: separate_first_stage_with_operator_approval
+      use_when:
+        - multiple deliverables or readers exist
+        - several lenses or research workstreams must be built
+        - large or comparative evidence needs map-first extraction
+        - context boundaries, subagents, or parallel branches are material
+        - exact template rendering or independent adversarial QA is required
+  required_readout:
+    candidates:
+      governed_one_prompt:
+        eligible: true | false | uncertain
+        strengths: []
+        risks: []
+        disqualifiers: []
+      compact_workflow:
+        eligible: true | false | uncertain
+        strengths: []
+        risks: []
+        likely_stages: []
+      full_chain:
+        eligible: true | false | uncertain
+        strengths: []
+        risks: []
+        likely_workstreams: []
+    recommended_shape: governed_one_prompt | compact_workflow | full_chain
+    recommendation_reason: null
+    operator_burden: null
+    quality_consequence: null
+    context_strategy: null
+    authority_preflight_strategy: null
+    operator_artifact: single_prompt_operator.html | prompt_chain_operator.html
+    exact_design_approval_phrase: APPROVE CHAIN DESIGN
+  hard_rules:
+    - Short final output does not imply one-prompt eligibility.
+    - One prompt is not a lower-quality mode; it is a proportional execution shape with strict eligibility.
+    - Compact workflow is a first-class shape, not an informal truncated full chain.
+    - The Newsletter module is a preset of governed_one_prompt, not a separate Prompt Maker product or numbered module.
+    - Lean and Plugin Adapters must support every shape and preset.

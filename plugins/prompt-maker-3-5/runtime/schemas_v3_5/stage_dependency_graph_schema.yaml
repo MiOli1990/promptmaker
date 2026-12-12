@@ -1,0 +1,147 @@
+stage_dependency_graph:
+  graph_status: draft | approved | repaired
+  graph_scope: compact_linear | branched | delegated | parallel | hybrid
+  task_orchestrator:
+    owner: strongest_primary_context
+    responsibilities:
+      - maintain_accepted_handoff_versions_and_dependency_frontier
+      - dispatch_bounded_stage_packets
+      - validate_returned_packets
+      - select_the_legal_next_stage
+      - route_local_repairs_or_reopen_the_existing_semantic_owner
+      - own_substantive_merge_and_final_acceptance
+  execution_routing:
+    canonical_contract: 08_MODEL_EXECUTION_v3_5.yaml
+    route_catalog_owner: approved_chain_design
+    default_execution_envelope_ref: null
+    default_execution_route_ref: null
+    node_rule: Fully compatible ordinary unchanged nodes inherit the versioned default route. Materially different nodes
+      reference an explicit route; do not repeat either route inventory in every node.
+  action_consistency:
+    canonical_contract: schemas_v3_5/operator_artifact_contract_schema.yaml#/operator_artifact_contract_schema/action_consistency
+    optional_checker: ../skills/prompt-maker-review/scripts/workflow_actions.py
+    format_version: prompt-maker-actions-1
+    binding: Project this graph's exact stages, dependencies, input/output versions, validators, gates and conditions
+      into the existing operator.workflow_record; preserve explicit execution scope and actual receipt references.
+      Bind each stage.proposed_action to its exact target and subject. This projection is no new source of authority.
+    action_kinds: [run_stage, local_repair, reopen_owner, validate, request_approval, wait, repair_presentation, inspect_external_outcome]
+    missing_evidence: unknown_never_inferred_from_prose_or_status
+    execution_rule: Check the target action before dispatch or display. A global pause/cancellation controls all active
+      branches; otherwise a waiting node does not block a permitted repair or independent authorized branch.
+  nodes:
+    - stage_id: null
+      stage_job: null
+      semantic_owner: null
+      depends_on: []
+      dependency_basis:
+        - parent_stage_id: null
+          accepted_parent_version: null
+          required_fact_authority_approval_or_validation: null
+          what_breaks_if_started_before_parent: null
+      may_run_in_parallel_with: []
+      context_boundary: same_chat | fresh_chat | governed_subagent | local_execution
+      route_assignment: inherit_default_route | explicit_route
+      execution_envelope_ref: null
+      execution_route_ref: inherit_default_route | exact_route_id_and_version | null
+      context_packet:
+        required_inputs: []
+        excluded_inputs: []
+        controlling_handoffs: []
+        preserved_sources_or_receipts_with_origin_version_coverage_and_claim_locators: []
+        unresolved_preservation_gaps: []
+        carried_first_use_knowledge_setup_when_known:
+          knowledge_mode: wiki_enabled | lean_no_wiki | manual_opt_in
+          resolved_root: null
+          setup_status: existing_readable_noop | initialized_empty_local | starter_bundle_persistence_unconfirmed | unavailable_or_unverified | target_conflict_pending | not_applicable_lean
+          persistence_evidence: null
+          selected_reuse: []
+          reuse_item_contract: exact_note_version_role_original_source_locators_scope_freshness_gaps_and_adoption_status_when_used
+          task_authority: false
+      output_artifact: null
+      output_version: null
+      accepted_parent_versions: []
+      supersedes_version: null
+      validator:
+        owner: null
+        capability_role: strongest_primary_context | bounded_analytical_support | deterministic_mechanical_support | fresh_independent_reviewer
+        minimum_capability: null
+        acceptance_test: null
+      approval_or_stop_gate: null
+      action_scoped_conditions:
+        - id: null
+          action_kinds: []
+          result: pass | fail | unknown
+          owner: null
+          evidence_locator: null
+      return_contract:
+        destination: task_orchestrator
+        stage_context_may_self_advance: false
+        task_orchestrator_acceptance_required_before_downstream_use: true
+  repair_revisions:
+    optional: true
+    entries:
+      - repair_id: null
+        defect_id: null
+        failed_stage_id: null
+        repair_route: targeted_same_stage_repair | reopen_existing_semantic_owner
+        semantic_owner_stage_id: null
+        prior_output_version: null
+        new_output_version: null
+        supersedes_version: null
+        prior_approval_inherited: false
+        expected_result: null
+        observation: null
+        location: null
+        failure_class: local_output | deficient_parent | missing_presentation | external_outcome_unknown
+        prior_attempts_with_method_and_outcome: []
+        changed_approach_and_diagnosis: null
+        next_check: null
+        attempt_limits: {local_repair: 1, reopen_owner: 1}
+        tighter_task_limit: null
+        remaining_budget_and_exit: null
+        accepted_material_delta_handoff_reference: null
+        new_validation_receipt_id_hash_and_version: null
+        affected_descendants_to_revalidate: []
+        unaffected_descendants_proposed_for_reuse: []
+        reuse_dependency_basis: []
+        changed_fact_authority_approval_wording_audience_or_layout: []
+        uncertainty_broadens_revalidation_scope: true
+        assembled_product_interaction_check: not_run | pass | fail | not_applicable
+        returns_to_task_orchestrator: true
+  dependency_QA:
+    cycles_detected: []
+    missing_inputs: []
+    false_parallelism: []
+    unnecessary_serial_dependencies: []
+    substantive_merge_owner: strongest_primary_context
+    mechanical_merge_owner_when_no_judgment: deterministic_mechanical_support_with_named_validation
+    status: pass | repair_required | blocked
+  invariants:
+    - graph_status_cannot_be_approved_when_dependency_QA_status_is_not_pass
+    - dependency_QA_status_cannot_be_pass_when_cycles_missing_inputs_or_false_parallelism_are_nonempty
+    - every_node_has_a_named_validator_and_acceptance_test
+    - every_node_inherits_the_resolved_default_route_or_has_an_explicit_route_and_envelope_reference_that_resolves_to_the_approved_chain_design
+    - inherit_default_route_is_allowed_only_when_capability_effort_context_independence_source_authority_validator_fallback_budget_and_applicable_instructions_remain_compatible
+    - an_effective_route_is_expanded_into_common_instructions_selected_profile_instructions_and_task_specific_instructions_once_at_any_fresh_or_delegated_handoff
+    - an_ordinary_unchanged_route_requires_a_proportional_same_route_sufficiency_check
+    - a_material_route_substitution_requires_every_envelope_field_to_hold_and_full_context_preflight_to_pass
+    - producer_to_reviewer_substitution_never_satisfies_an_independence_requirement
+    - every_non_root_node_names_an_actual_data_or_approval_dependency
+    - each_dependency_has_a_concrete_basis_and_a_design_time_early_start_counterfactual_without_changing_approved_execution_order
+    - proposed_actions_bind_to_the_exact_target_subject_inputs_authority_receipts_and_remaining_execution_scope_before_display_or_dispatch
+    - waiting_status_is_neither_a_blanket_stop_for_every_action_nor_permission_to_advance
+    - missing_decision_or_evidence_is_unknown_and_no_checker_supplies_authority_or_semantic_acceptance
+    - only_nodes_with_no_unresolved_edge_may_run_in_parallel
+    - substantive_or_reader_facing_merge_is_owned_by_the_strongest_primary_context
+    - every_stage_context_returns_to_the_task_orchestrator_and_cannot_self_advance
+    - every_accepted_repair_creates_a_new_version_and_never_inherits_prior_approval
+    - repair_revisions_are_new_attempts_or_versions_not_dependency_edges_and_cannot_create_cycles
+    - failed_local_repair_reopens_the_existing_semantic_owner
+    - one_local_repair_and_one_owner_led_correction_per_material_defect_precede_reassessment_unless_a_tighter_limit_controls
+    - identical_failed_retries_are_forbidden_and_new_files_models_workers_or_chats_cannot_reset_defect_history_or_budget
+    - every_affected_descendant_is_revalidated_and_uncertainty_broadens_the_revalidation_scope
+    - unaffected_work_is_reused_only_when_its_scope_and_dependency_basis_still_hold
+    - a_reuse_exception_cannot_retain_a_descendant_that_uses_an_affected_parent
+    - material_interactions_between_repairs_are_checked_in_the_assembled_product
+    - reading_views_preserve_exact_source_node_handoff_and_validation_state_but_never_become_nodes_edges_gates_or_acceptance_records
+    - missing_reading_HTML_is_outstanding_presentation_work_never_a_dependency_blocking_otherwise_authorized_stages

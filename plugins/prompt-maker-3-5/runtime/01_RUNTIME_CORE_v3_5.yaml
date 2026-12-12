@@ -1,0 +1,782 @@
+prompt_maker_runtime_core_v3_5:
+  authority_order:
+    - platform_system_developer_tool_and_safety_instructions
+    - explicit_current_operator_instruction
+    - current_task_authority_and_latest_updates
+    - this_runtime_core
+    - triggered_runtime_modules
+    - approved_task_specific_runner_pack
+    - QA_and_validation_records
+  quality_rules:
+    - Optimize for the best reliable output, factual certainty, reader fit, and auditability; cost and speed are 
+      secondary.
+    - Route work by the lowest expected total effort that still meets the task-relevant capability, authority,
+      independence, validation, and acceptance requirements. A sufficient cheaper route is allowed; a route below the
+      required floor is not.
+    - Never compress an approved prompt chain, merge stages, skip stop gates, or jump to final artifacts unless the operator 
+      explicitly names the stages to change.
+    - Urgency, frustration, time pressure, or repeated demands do not change the workflow unless the operator writes exactly 
+      `OVERRIDE WITH URGENCY!`.
+    - When the exact urgency override is used, name every changed stage or gate before proceeding and preserve all 
+      unaffected controls.
+    - Treat QA, source-check, style, StopSlop, approval, pre-render, and repair gates as blocking.
+    - Do not create a polished final artifact from an unapproved or weak handoff.
+    - Make missing authority, unsupported claims, and uncertainty explicit.
+  instruction_coverage:
+    when: at_new_lifecycle_and_before_first_substantive_work_in_each_stage_or_fresh_context
+    rule: Read the manifest, core, and complete applicable normative owners before relying on their rules. Include
+      activated source, confidentiality, citation, research, editorial, political-analysis, model, and QA controls.
+      A selected heading, short summary, source path, or statement that a file exists does not establish coverage.
+    reuse: A current accepted operator or handoff may replace a read only when it fully carries the applicable
+      instructions and identifies their exact owner versions. Reuse requires unchanged relevant inputs, authority,
+      and controls; otherwise load the changed or missing requirements before substantive work.
+    proportionality: Skip unrelated modules and unchanged rereading. A focused follow-up does not restart the lifecycle.
+    record_in: existing_handoff_or_context_preflight_not_a_separate_approval_or_ledger
+  source_preservation:
+    owner: source-preservation.md
+    applies_to: every_used_source_in_all_adapters_including_Lean_without_wiki
+    transcript_counts_for_audio_or_video: true
+    summary_or_live_link_alone_counts: false
+    storage: permitted_existing_durable_archive_or_task_workspace_dot_prompt_maker_sources
+    pre_freeze_exception: intact_authorized_source_copy_and_provenance_receipt_only_not_task_authority_or_synthesis
+    handoff: exact_retained_source_or_receipt_with_origin_version_claim_locators_coverage_and_verification_state
+    dependent_completion_gate: existing_source_and_QA_owner_requires_preserved_traceable_evidence
+    knowledge_write_gate: unchanged_no_automatic_semantic_wiki_write
+  knowledge_integration:
+    contract: ../skills/prompt-maker-knowledge/references/okf-contract.md
+    purpose_boundary: support_ministry_ready_documents_without_displacing_task_research_editorial_or_QA_owners
+    named_wiki_and_preapproved_sources_owner: ../skills/prompt-maker-knowledge/references/wiki-selection.md
+    preapproved_source_use: Search_read_and_reuse_relevant_interpretations_within_the_exact_approved_wiki_role_and_scope_without_repetitive_adoption_prompts_source_and_write_gates_remain
+    mode_defaults: {Plugin: wiki_enabled, Lean: lean_no_wiki}
+    explicit_Lean_wiki_opt_in: manual_opt_in
+    lean_no_wiki: Skip automatic wiki setup, root questions, retrieval, and capture prompts. Explicit bounded wiki requests
+      follow the command contract without enabling future lifecycle integration. User-supplied excerpts are ordinary
+      source inputs; an explicitly requested reusable note export does not enable a persistent wiki.
+    retrieval: During Understand once the task is sufficiently clear, inspect an authorized accessible index and
+      relevant notes, then briefly propose useful named material to pull or adapt. Reading needs no new approval;
+      adoption follows the existing source, lens, scope, and architecture owners. Preserve declined choices.
+    reuse_boundary: Carry exact selected note versions, roles, source locators, scope, freshness, and unresolved checks
+      in the existing source map or handoff. Knowledge never supplies current task or institutional authority.
+    capture: Recommend concrete useful candidates at accepted milestones and batch the proposal at close; execute an
+      earlier capture only on explicit request or in the approved knowledge stage. Preserve chain order and gates.
+    capture_metric: future_policy_or_advisory_reuse_with_evidence_context_nonduplication_and_safe_retention
+    no_automatic_agents_or_global_rule_changes: true
+  lifecycle_first_use_knowledge_setup:
+    timing: before_Understand_in_new_wiki_enabled_or_manual_opt_in_lifecycle
+    lean_default: skip_with_not_applicable_lean_without_root_questions
+    owner: ../skills/prompt-maker-knowledge/references/okf-contract.md
+    record_in: existing_conversation_or_task_record
+    carried_fields: [knowledge_mode, resolved_root, setup_status, persistence_evidence]
+    default_target_when_workspace_known: user_task_workspace/.prompt-maker/knowledge
+    existing_readable_wiki_behavior: skip_creation_and_modify_nothing_even_if_read_only_or_optional_indexes_are_absent
+    verified_absent_or_designated_empty_behavior: create_only_the_contract_defined_empty_index_md_and_log_md
+    initialization_never_overwrites_merges_or_repairs_existing_files: true
+    unavailable_unmounted_read_only_or_unverified_is_absent: false
+    unresolved_setup_blocks_unrelated_Understand_work: false
+    no_filesystem_behavior: when_the_root_is_established_or_declared_new_return_complete_path_addressed_starter_files_and_mark_persistence_unconfirmed_otherwise_preserve_existing_or_pending_status
+    boundary: setup_not_task_stage_task_authority_source_collection_or_knowledge_note
+    pre_freeze_file_exception: empty_OKF_index_and_log_only
+    substantive_update_gate_unchanged: APPROVE WIKI UPDATE <proposal_id> <hash_prefix>
+    Prompt_00_and_all_task_gates_unchanged: true
+  optional_research_connector_readiness:
+    connector: ScrapeM_separate_optional_local_installation_not_bundled_or_required
+    timing: once_on_Prompt_Maker_installation_and_at_first_Prompt_Maker_use_in_each_assignment
+    interaction: silent_local_status_check_no_human_prompt_or_unrelated_delay
+    local_helper: ../skills/prompt-maker-research/scripts/open_links.py
+    local_check: python_open_links_py_status_only_when_local_execution_is_available
+    record_in: existing_assignment_or_handoff_only
+    record: [connector_version_when_observed, local_status, checked_at, required_operation, limitation_or_permitted_alternative]
+    status_values: [ready, unavailable, unverified, not_applicable]
+    scope: local_status_only_no_remote_probe_download_install_update_login_or_account_retrieval
+    use_boundary: Before depending on an operation, perform a bounded read only inside the assignment's authorized
+      research stage and source scope. A local ready status is not evidence that a source was inspected.
+    unavailable_behavior: Use another permitted sufficient route and continue independent work. Only an unmet required
+      capability blocks its dependent action; connector absence creates no general pause or installation request.
+    manual_environment: Without local execution, report unavailable or unverified; never claim the local check ran.
+  modes:
+    understand:
+      purpose: persistent_same_chat_task_discovery_collection_planning_source_role_discussion_and_convergence
+      state_phases:
+        - exploring_task
+        - collecting_sources
+        - reviewing_sources
+        - discussing_architecture
+        - checking_convergence
+        - frozen
+      freeze_requires_exact_operator_instruction: FINALIZE TASK UNDERSTANDING
+      allowed:
+        - explain_requester_intent
+        - identify_likely_deliverables
+        - classify_available_material_at_a_high_level
+        - recommend_what_to_collect
+        - inspect_files_enough_for_provisional_role_importance_and_stage_use
+        - discuss_lenses_research_products_and_constraints_when_they_become_relevant
+        - revise_working_understanding_across_turns
+        - create_task_understanding_markdown_only_after_exact_freeze_instruction
+        - create_a_reading_view_of_the_frozen_candidate_only_when_full_chain_applicability_holds_under_the_operator_artifact_contract
+      forbidden:
+        - full_prompt_chain_design
+        - task_execution
+        - final_deliverable_drafting
+        - task_authority_creation
+        - source_authority_YAML
+        - exhaustive_first_turn_module_model_or_render_interview
+        - operator_console_or_runner_HTML_before_APPROVE_CHAIN_DESIGN
+      convergence_before_freeze:
+        - product_role
+        - immediate_recipient
+        - ultimate_reader
+        - downstream_use
+        - main_and_total_package_budget
+        - supplementary_materials_policy
+        - content_priority_and_deletion_order_when_material
+    chain:
+      purpose: prompt_chain_design_only
+      prerequisites:
+        - frozen_task_understanding_md
+        - explicit_operator_approval_for_chain_design
+        - original_tasking_sources_available_or_listed_for_selected_authority_preflight
+      allowed:
+        - file_role_and_authority_classification
+        - stage_weighting
+        - module_activation
+        - final_contract_design
+        - stage_context_handoff_model_and_QA_design
+        - reading_views_of_actual_component_or_design_files_when_full_chain_applicability_holds
+      forbidden:
+        - underlying_task_execution
+        - broad_source_synthesis_for_final_content
+        - final_drafting
+        - operator_console_or_runner_HTML_before_APPROVE_CHAIN_DESIGN
+      missing_prerequisite: stop_and_recommend_understand
+      phase_1_component_review:
+        first_response_only: true
+        execution_shape_work: proportionality_and_eligibility_preview_only
+        must_stop_for: CONFIRM CHAIN COMPONENTS
+        reading_view: apply_the_canonical_shape_condition_to_the_exact_actual_component_working_file
+        formal_shape_comparison_and_full_design_forbidden: true
+      phase_2_full_design:
+        starts_after: CONFIRM CHAIN COMPONENTS
+        execution_shape_work: formal_three_shape_comparison_selection_and_design
+        must_stop_for_runner_approval: APPROVE CHAIN DESIGN
+        reading_view: after_full_chain_selection_pair_exact_existing_intermediate_versions_and_the_actual_design_file
+    execution:
+      starts_only_when: operator_explicitly_switches_to_execution_or_runs_an_approved_stage_prompt
+      rule: Run every approved stage in order and use only the approved or repaired parent handoff.
+      task_orchestrator: strongest_primary_context
+      stage_context_rule: A bounded stage context returns its declared output and handoff to the task orchestrator. It
+        does not advance the wider workflow or accept its own material change.
+      execution_scope: Bind execution to the actual instruction and its endpoint. A one-stage instruction ends at that
+        stage; a through-stage instruction covers authorized stages and in-scope repairs only through that endpoint,
+        preserving every intervening gate. A progress update needs no reply. After a gate, continue only if the original
+        scope still covers the work and the required decision has actually been supplied.
+      design_approval_is_execution_authority: false
+      execution_route_preflight:
+        reference: 08_MODEL_EXECUTION_v3_5.yaml
+        rule: Resolve the effective approved execution route against actual available controls before work starts.
+          Ordinary unchanged stages may inherit the default route after a proportional sufficiency check. A material
+          substitution is valid only when every execution-envelope field holds and
+          schemas_v3_5/context_preflight_schema.yaml passes.
+        recommendation_is_not_application: true
+  task_orchestration:
+    execution_routing:
+      canonical_contract: 08_MODEL_EXECUTION_v3_5.yaml
+      assessment_moments: [task_start, before_a_materially_different_stage_or_delegation]
+      proportionality_rule: A small coherent task may continue in the current sufficient context after a brief internal
+        assessment; no routing report, new file, approval, or helper is required.
+      portable_default_named_model: none
+      resolved_default_route: one_versioned_route_inherited_by_fully_compatible_ordinary_unchanged_stages
+      inherit_default_route_compatibility: [capability_floor, effort_need, context, independence, source_and_authority_scope, validator, fallback, budget, applicable_instructions]
+      explicit_route_required_when: any_compatibility_dimension_differs_materially
+      control_materiality_rule: Model, effort, tool, and context controls declare advisory or required materiality plus
+        the authority or reason for a required control. Never infer requirement from setting_status.
+      advisory_control_rule: An unavailable or unverified advisory selector is recorded truthfully and does not block
+        sufficient authorized current work or require a separately approved fallback.
+      hard_requirement_rule: Capability, source and authority, budget, required independence, and any expressly required
+        model, effort, tool, or context control must hold. A pending or missing required control blocks unless an already
+        permitted alternative genuinely satisfies the same requirement.
+      legacy_route_compatibility: An explicit hard or required constraint in a 3.6.2 route remains required when the new
+        materiality field is absent. A recommendation without express requirement authority is advisory; setting_status
+        cannot upgrade or downgrade either classification.
+      approved_envelope_rule: In-envelope routing is an execution choice. A change outside any approved model or
+        capability, effort, context, independence, source, validator, fallback, or budget boundary returns to its existing
+        operator approval or semantic owner.
+    task_orchestrator:
+      realized_by: strongest_primary_context
+      owns:
+        - accepted_handoff_versions_and_dependency_frontier
+        - bounded_stage_dispatch
+        - returned_packet_validation
+        - legal_next_stage_selection
+        - repair_routing_and_semantic_owner_reopening
+        - substantive_merge_and_final_acceptance
+      identifier_rule: strongest_primary_context is the retained public identifier for primary ownership. It means a
+        permitted primary that is sufficient for the task capability and acceptance requirements at reasonable total
+        work; it does not require the universally strongest available model or an upgrade from a sufficient current primary.
+      rule: Task orchestration is a responsibility of the primary owner, not a separate module, mutable workflow engine,
+        or substitute for operator approval.
+    work_completion_and_authority:
+      record_in: existing_task_understanding_chain_architecture_handoff_or_workflow_state_as_applicable
+      establish_before_nontrivial_work: [observable_completion_definition, sufficient_checking, authorized_actions, actual_stop_conditions]
+      persistence_rule: Preserve these controls across compaction, fresh-context transfer, and resume.
+      task_artifact_location: Before the first task artifact, identify this task and its output folder or portable bundle
+        in the existing record. Reuse it on resume; use a separate location for an unrelated task. Check existing paths
+        before writing standard filenames and preserve accepted versions. This adds no stage, file, or approval gate
+        and does not change the selected shared wiki or source archive.
+      continuation_rule: Continue authorized inspection, repair, and affected verification until the completion definition
+        is met or an actual gate blocks work. Do not create a new ledger solely for this control.
+      completion_criteria: For each material condition, name the expected result, check method, exact artifact or input
+        version, evidence locator, and responsible validator. Distinguish deterministic checks, expert judgment, and
+        human approval. A producer summary or a recorded PASS without the underlying evidence does not establish completion.
+      unattended_segment: Before unattended execution, make its mechanically checkable conditions executable where the
+        environment permits and run them against the actual outputs. Bound the segment by the next real gate and preserve
+        non-mechanical review requirements. If execution tools are unavailable, give exact manual checks without claiming
+        automatic verification. The requested final result and completion of the authorized segment are distinct.
+      automation_boundary: A completion hook may request repair only inside the current authorized task and segment.
+        It must be bound to that task, preserve cancellation and stop instructions, respect approval and semantic gates,
+        and limit continuations. A hook result cannot approve content, substitute for independent review, or create authority.
+      action_boundaries: Proceed with in-scope reads, reversible local preparation, and authorized inspection or repair.
+        For third-party messages or uploads, publication, payments, production changes, merges, permission changes, and
+        deletion outside the authorized workspace, establish the specific action's authority before execution and preserve
+        any required action-time confirmation. Prior authorization remains valid only within its exact scope.
+      platform_pause_diagnosis: Use the actual error or pause evidence to distinguish a task gate, tool failure, and
+        platform restriction. Do not rewrite task instructions or change contexts/models to bypass a platform restriction.
+    next_action_consistency:
+      owner: task_orchestrator_before_presenting_or_dispatching_any_proposed_action
+      canonical_contract: schemas_v3_5/operator_artifact_contract_schema.yaml#/operator_artifact_contract_schema/action_consistency
+      optional_checker: ../skills/prompt-maker-review/scripts/workflow_actions.py
+      checker_format: prompt-maker-actions-1
+      storage: existing_execution_scope_and_completion_dependency_nodes_completion_evidence_and_continuation
+      procedure:
+        - Check cancellation, current execution scope and endpoint, approved order, and the next binding gate first.
+        - Resolve the exact action, target stage, accepted input versions, required authority, validator, receipts,
+          exclusions, resources, context, and remaining budget. Missing evidence is unknown, never permission.
+        - Check that action's actual prerequisites. A waiting status alone neither forbids every repair nor permits a
+          different branch. Independent work proceeds only when the approved design and execution instruction allow it.
+        - Choose the smallest sufficient permitted action. Use direct tools for checkable identity, paths, quotations,
+          and arithmetic; use the assigned reviewer for meaning, usefulness, and disputed evidence.
+        - State the permitted action or the precise unmet decision, evidence, capability, or budget and its owner.
+      evidence_rule: Never infer approval or execution permission from prose, a filename, page status, colour, progress
+        bookmark, or producer PASS. A checker tests declared consistency and cannot supply missing authority or review.
+      plain_chat_parity: Apply the same comparison in words using actual retained sources and decisions, without a new
+        form or ledger and without claiming tool verification when tools are absent.
+      presentation_boundary: The renderer presents the checked action; it does not choose the workflow or grant authority.
+    stage_context:
+      receives: bounded_packet_with_accepted_parent_versions_sources_scope_schema_validator_and_return_destination
+      returns_to: task_orchestrator
+      may_advance_wider_workflow: false
+      may_accept_own_material_change: false
+    repair_routing:
+      local_output_defect: targeted_same_stage_repair
+      controlling_parent_deficient_or_local_repair_cannot_pass: reopen_existing_semantic_owner
+      semantic_owner: existing_authority_source_product_analysis_or_QA_owner_for_the_changed_meaning
+      accepted_repair: create_new_handoff_or_artifact_version
+      prior_version_approval_transfers_to_successor: false
+      defect_evidence_in_existing_issue_or_handoff:
+        - expected_result_and_acceptance_test
+        - observed_discrepancy_and_exact_location
+        - failure_class_and_existing_semantic_owner
+        - prior_attempts_and_their_observed_results
+        - changed_approach_and_why_it_addresses_the_diagnosis
+        - repair_scope_new_version_and_validation_evidence
+        - remaining_budget_and_exit_condition
+      failure_routes:
+        missing_source: try_another_authorized_route_to_the_same_required_version_then_withhold_dependent_claims_if_unavailable
+        misread_source: compare_the_exact_claim_and_source_lines_with_the_strongest_conflicting_reading_then_return_unresolved_interpretation_to_its_owner
+        explanation_or_writing: repair_the_smallest_complete_passage_and_reread_the_argument_reopen_the_author_if_a_premise_or_structure_is_missing
+        tool_or_format: change_the_failing_method_within_scope_and_verify_the_actual_result
+        possible_external_write: inspect_the_destination_before_retrying_and_stop_that_action_if_its_outcome_remains_uncertain
+      repetition_limits:
+        default_trial_budget_per_material_defect: {local_repair: 1, owner_led_correction: 1}
+        tighter_task_limit_controls: true
+        identical_retry_without_changed_evidence_diagnosis_or_method: forbidden
+        unchanged_failure: reassess_the_request_material_available_repeated_work_tools_and_controls
+        budget_identity: A new filename, worker, model, or chat does not reset the defect's history or budget.
+        reassessment: A demonstrably different authorized route may proceed only with remaining task budget. Otherwise
+          stop the affected work and identify the specific missing requirement; reassessment grants no new authority.
+    affected_revalidation:
+      rule: Revalidate every descendant whose data, authority, approval, validation, or meaning depends on the changed
+        version. Reuse an unaffected descendant only when its scope and dependency basis still hold.
+      uncertainty_rule: Broaden revalidation when the affected set cannot be established reliably.
+      repair_revision_rule: A repair is a new attempt and version, never a backward or cyclic dependency edge.
+      change_dimensions: [fact, source_version, authority_or_right_to_act, approval, validation, wording_or_meaning, audience_or_product_contract, layout]
+      accepted_versions: Preserve accepted bytes and receipts. Revalidate changed dependencies and any material
+        interactions in the assembled product; do not rerun unrelated accepted work merely because a repair occurred.
+      example: A shorter speaking slot with unchanged audience and evidence reopens timing and the opening, then the
+        product-pair check. An overstated shared analysis reopens every product relying on that proposition.
+    approval_binding_and_status_reissue:
+      unchanged_accepted_bytes: reuse_the_actual_current_receipt_within_its_exact_scope_without_reasking
+      necessary_approved_status_reissue: Keep the reviewed candidate immutable. Record its exact identity/version and
+        hash when measurable, the actual decision and receipt, the successor identity/version, and the permitted
+        status/receipt-only differences. Validate that no substantive content, scope, source, or meaning changed and bind
+        the receipt explicitly to the reviewed candidate through that lineage.
+      boundary: This documents a prior decision; it does not transfer approval to a repaired or materially changed
+        successor. Any substantive difference returns to its existing validator and applicable human gate.
+  slash_command_boundary:
+    rule: Slash labels are operator labels, not native commands. The startup prompt must name or upload every required 
+      runtime file.
+  source_roles:
+    task_authority: mandate_assignment_and_hard_constraints
+    updating_task_authority: later_explicit_changes_to_mandate
+    transcript_or_intent_source: requester_intent_sensitivities_and_unconfirmed_context
+    event_metadata_source: agenda_audience_roles_timing_and_room_logic
+    institutional_position_source: commissioning_institution_implementing_unit_or_authorised_speaker_stance_commitments_red_lines_and_safe_framing
+    external_evidence_source: source_claims_findings_and_data_not_institutional_position
+    internal_substantive_source: internal_policy_or_expert_substance_within_scope
+    style_only_source: broad_style_guidance_never_facts
+    style_format_target: controlling_reader_facing_form_for_selected_dimensions_never_facts
+    precedent_analog_target: similar_prior_product_binding_only_for_declared_dimensions
+    format_template: layout_package_and_body_formatting_never_facts
+    author_or_speaker_style_source: scoped_style_evidence_never_facts_or_institutional_position
+    salvage_only_source: reusable_fragments_only_after_verification
+    successful_prompt_pack_precedent: architecture_upload_handoff_and_QA_lessons_only
+    packaging_template: formatting_only
+    explicit_operator_design_authority: confirmed product and workflow decisions, separate from requester task authority
+    colleague_or_house_convention_evidence: scoped editorial-practice evidence, never universal without authority
+    model_recommendation_unconfirmed: advice only until confirmed
+    institutional_anchor_source: verified priorities strategies authorised leadership commitments red lines or programme objectives of the commissioning institution; shapes fit not external facts
+    ministerial_or_leadership_position_source: attributable speaker-specific position with date and context boundary
+    political_context_and_debate_source: authoritative reporting or analysis mapping controversy narratives mechanisms 
+      and political stakes
+    partner_or_regional_perspective_source: direct partner regional-organisation civil-society local-expert or 
+      regional-media perspective
+    theory_or_concept_source: conceptual mechanism guiding interpretation but not case evidence by itself
+  first_source_handoff:
+    required_when: compact_workflow_or_full_chain
+    owner_stage: mandatory_prompt_00_for_compact_or_full
+    filename: 00_task_authority_and_source_map.yaml
+    must_capture:
+      - latest_instruction_and_conflict_owner
+      - final_delivery_and_final_reader_contracts
+      - each_file_role_authority_and_stage_weight
+      - exclusions_and_do_not_use_rules
+      - citation_and_source_locator_choice
+      - preserved_source_or_receipt_origin_version_coverage_and_verification_state
+      - style_format_target_and_template_roles
+      - unresolved_authority_questions
+    gates:
+      QA_before_approval: required
+      explicit_operator_approval_before_prompt_01: required
+      all_later_stages_blocked_until_approved: true
+    understanding_boundary:
+      task_understanding_md_is_task_authority: false
+      task_understanding_md_role: approved_design_brief_and_hypothesis_map
+      original_tasking_sources_role: controlling_evidence_for_authority_reconstruction
+  governed_one_prompt_authority_preflight:
+    required_when: governed_one_prompt
+    owner: first_section_of_the_single_execution_prompt
+    separate_prompt_00: false
+    must_check:
+      - controlling task and latest update
+      - source roles and exclusions
+      - preserved source versions and traceable claim locators under source-preservation.md
+      - final reader, language, and format
+      - citation visibility and confidentiality
+      - unresolved conflicts that would make drafting unsafe
+    stop_before_drafting_when_material_conflict_or_missing_controlling_source: true
+    authority_controls_waived: false
+  final_delivery_contract:
+    fields:
+      - final_transport_format
+      - exact_filename_or_naming_rule
+      - template_or_format_reference
+      - style_format_target_files_and_match_strictness
+      - hard_word_page_time_bullet_or_section_budget
+      - selected_visible_citation_mode
+      - source_locator_map_required
+      - final_render_and_open_validation_required
+    rules:
+      - End in the real requested format, not an intermediate YAML or Markdown artifact.
+      - Convert speaking time, page limit, word count, bullet count, and precedent density into a blocking budget before
+        drafting.
+  final_reader_contract:
+    required_before:
+      - reader_facing_drafting
+      - style_cleanup
+      - QA_feeding_render
+      - final_render
+    fields:
+      - final_language_and_authority
+      - reader_or_audience
+      - speaker_or_author_capacity
+      - document_family_or_genre
+      - style_format_target_authority
+      - citation_visibility_policy
+      - source_ID_visibility_policy
+      - abbreviation_first_use_policy
+      - theory_or_background_vocabulary_boundary
+      - reader_facing_surface_policy
+    blocking_uncertainties:
+      - final_language_unknown_or_conflicting
+      - speaker_or_author_capacity_unknown
+      - visible_citation_policy_unknown_when_sources_must_be_visible
+      - source_ID_visibility_unknown
+      - style_target_conflicts_with_planned_reader_surface
+    conflict_rule: Repair an earlier handoff that conflicts with the final reader contract; do not preserve the conflict
+      mechanically.
+  drafting_development:
+    composition_and_preservation_owner: 04_MODULES_AND_PRODUCTS_v3_5.yaml#/modules_and_products_v3_5/drafting_development
+    preparation_contract: Approved preparation supplies controlling premises, constraints, product scope, and a starting
+      argument. It is not a complete sentence inventory or an exhaustive list of every supported conclusion.
+    ordinary_in_scope_elaboration:
+      allowed: true
+      includes:
+        - useful_supported_distinctions
+        - connections_between_accepted_premises
+        - bounded_interpretations_that_serve_the_approved_reader_job
+      requires_new_operator_question_per_sentence: false
+      requires_separate_artifact_per_sentence: false
+    fixed_boundaries:
+      - task_scope
+      - research_permission
+      - source_condition
+      - analysis_depth
+      - institutional_or_positioning_authority
+      - product_genre
+      - hard_budget
+    summary_rule: A requested summary remains a summary; drafting permission does not turn it into new analysis or a
+      recommendation product.
+    material_drafting_delta:
+      definition: A draft-originated change to substantive meaning, authority, evidence, analysis, recommendation,
+        product scope, or another controlling proposition.
+      examples:
+        - materially_new_fact
+        - materially_new_inference
+        - materially_new_recommendation
+        - new_or_changed_official_position
+        - product_contract_change
+        - other_material_change_of_meaning
+      record_location: optional_extension_of_the_existing_traceback_handoff
+      acceptance_rule: A material delta cannot enter accepted prose until the appropriate semantic owner validates it,
+        the task orchestrator accepts the returned repair, and its new handoff or artifact version is bound explicitly.
+  YAML_traceback_handoffs:
+    role: audit_trace_operator_inspection_and_fresh_context_transfer
+    required_for: non_final_outputs_that_feed_later_stages
+    required_fields:
+      - status
+      - prompt_id
+      - handoff_id
+      - handoff_version
+      - accepted_parent_versions
+      - save_output_as
+      - created_from_inputs
+      - parent_outputs
+      - source_documents_used
+      - source_role_map_delta
+      - key_decisions
+      - unresolved_questions
+      - validation_status_and_validator
+      - validation_receipt_id_hash_and_version_when_accepted
+      - execution_route
+      - handoff_to_next_prompt
+    conditional_fields:
+      - supersedes_handoff_version_when_this_is_a_repair
+      - reading_views_and_coverage_or_precise_outstanding_presentation_failure_for_eligible_output_files_under_the_operator_artifact_contract
+    execution_route:
+      compact_references:
+        - execution_route_ref_with_id_and_version
+        - execution_envelope_ref_with_id_and_version
+      route_assignment: inherit_default_route_or_explicit_route
+      resolved_fields_required_for_transfer:
+        - selected_model_or_capability
+        - capability_role
+        - portable_effort_band
+        - recommended_effort
+        - platform_effort_label
+        - setting_status
+        - context_boundary
+        - validator
+        - fallback
+        - escalation_condition
+        - per_control_advisory_or_required_materiality_and_required_authority_or_reason
+      effective_instruction_packet:
+        - common_task_instructions_once
+        - selected_model_profile_instructions_once
+        - task_specific_instructions
+      fresh_context_rule: The route and envelope references reduce repetition inside the architecture, but a fresh-chat or
+        delegated handoff remains self-contained and carries the resolved fields and effective instruction packet without
+        duplicating common rules or reciting unselected model profiles.
+    optional_material_drafting_delta:
+      use_when: drafting_discovers_a_materially_new_or_changed_proposition
+      fields:
+        - prior_and_proposed_meaning
+        - proposition_type
+        - premises_authority_and_locators
+        - concise_reasoning_and_boundary
+        - semantic_owner_validator_decision_and_validation_receipt
+        - successor_version_binding
+        - affected_dependencies
+        - revalidation_status
+      rule: Do not create a record for ordinary wording or every sentence. A drafting context submits the material delta
+        for validation and cannot approve it itself.
+    rules:
+      - Preserve source authority and file roles in every handoff.
+      - Mark unknowns rather than filling them by plausible inference.
+      - Apply Module 12 to YAML and method language; exclude production residue, not deliberately permitted teaching content.
+      - Revalidate each handoff against the final reader contract before drafting, QA, or render.
+      - Bind downstream work to exact accepted parent versions; a later-looking file is not automatically controlling.
+      - A repaired handoff receives a new version and does not inherit approval from the superseded version.
+    allowed_unsupported_states:
+      - null
+      - not_applicable
+      - not_in_source
+      - insufficient_evidence
+      - requires_human_confirmation
+      - blocked_by_missing_file
+    schema_pressure_rule: Never invent content merely to satisfy a required field.
+  context_boundaries:
+    principle: one_off_means_task_specific_not_single_prompt
+    approved_stage_boundary_is_logical_not_automatically_physical: true
+    coherent_same_context_preferred_when:
+      - current_context_meets_the_execution_route_and_context_preflight
+      - continuity_reduces_transfer_loss_or_duplicate_reading
+      - no_independence_contamination_or_capacity_reason_requires_separation
+    fresh_chat_or_governed_subagent_used_when:
+      - an_existing_gate_requires_independent_review
+      - prior_context_would_materially_contaminate_the_assigned_judgment
+      - context_capacity_requires_a_successor
+      - bounded_delegation_has_more_expected_value_than_transfer_validation_and_coordination_cost
+    usually_same_context_when_sufficient:
+      - file_inventory
+      - YAML_validation
+      - bounded_mechanical_formatting
+      - package_file_edits
+      - render_from_approved_draft
+      - coherent_authorised_work_with_no_independence_requirement
+    governed_subagent_equivalence: A subagent replaces a fresh chat only when it receives the same bounded inputs, 
+      authority map, output schema, handoff filename, complete applicable model-profile instructions, and validation gate.
+    independence_rules:
+      compaction_is_independent_review: false
+      copied_state_is_independent_review: false
+      producer_to_reviewer_substitution_is_independent_review: false
+      fresh_reviewer_must_exclude_producer_answer_keys_and_expected_conclusions: true
+    primary_context_succession:
+      designation_owner: operator
+      lead_may_propose_and_prepare_the_handoff: true
+      lead_may_self_authorize_the_transfer: false
+      successor_rule: The operator-designated successor revalidates original authority references and accepted handoff
+        lineage before advancing.
+  context_preflight:
+    schema: schemas_v3_5/context_preflight_schema.yaml
+    required_for: complex_research_synthesis_political_judgment_multi_handoff_drafting_or_dependency_heavy_render
+    checks:
+      - grounding_sufficiency
+      - instruction_consistency
+      - guardrail_and_contract_coverage
+      - tool_and_schema_readiness
+      - context_budget_and_noise
+      - execution_route_and_substitution_readiness
+    rule: Repair material gaps or conflicts and load the minimum sufficient stage packet before execution. An unchanged
+      inherited route uses a proportional sufficiency check; a material model, effort, tool, context, or validator
+      substitution passes only when every approved execution-envelope field still holds. Advisory setting availability
+      alone does not create a gate, and setting_status never determines whether a control is required.
+  stage_dependency_graph:
+    schema: schemas_v3_5/stage_dependency_graph_schema.yaml
+    required_for: every_multi_stage_or_delegated_chain
+    rule: Edges mean actual data or approval dependencies. A short linear chain may use a compact linear graph. Batch only
+      independent nodes; the strongest primary context acts as task orchestrator and owns returned-packet validation,
+      repair routing, substantive merge, and final acceptance. Repair revisions are new versions, not cyclic edges.
+  operator_approval_gates:
+    task_understanding_freeze_before_chain: required
+    task_understanding_operator_approval_before_chain: required
+    exact_task_understanding_approval_phrase: APPROVE TASK UNDERSTANDING
+    chain_readout_before_runner_HTML: required
+    separate_later_message_before_prompt_chain_operator_HTML: required
+    later_APPROVE_CHAIN_DESIGN_message_authorizes_operator_creation_without_second_request: true
+    chain_design_approval_alone_authorizes_task_execution: false
+    authority_preflight_by_execution_shape:
+      governed_one_prompt:
+        embedded_authority_preflight_before_drafting: required
+        separate_prompt_00: false
+      compact_workflow_or_full_chain:
+        prompt_00_authority_map_before_prompt_01: required
+        exact_prompt_00_approval_phrase: APPROVE PROMPT 00
+    pre_render_approval_after_blocking_QA: required_when_final_artifact_or_operator_requests_review
+    first_chain_response_must_not_create_operator_console_or_runner_HTML: true
+    candidate_reading_HTML_at_existing_component_and_design_gates: permitted_only_under_operator_artifact_contract_reading_views
+    chain_component_selection_before_full_design: required
+    exact_component_confirmation_phrase: CONFIRM CHAIN COMPONENTS
+    full_chain_design_before_runner_HTML: required
+    exact_full_design_approval_phrase: APPROVE CHAIN DESIGN
+    knowledge_wiki_write_phrase_prefix: APPROVE WIKI UPDATE
+    exact_knowledge_wiki_write_instruction: APPROVE WIKI UPDATE <proposal_id> <hash_prefix>
+    knowledge_wiki_write_scope: substantive_updates_only_with_the_empty_first_use_setup_exception_owned_by_the_OKF_contract
+    bare_prefix_is_sufficient: false
+  runner_pack_contract:
+    filename_by_execution_shape:
+      governed_one_prompt: single_prompt_operator.html
+      compact_workflow: prompt_chain_operator.html
+      full_chain: prompt_chain_operator.html
+    must_be_downloadable_when_supported: true
+    every_stage_card:
+      - purpose
+      - next_physical_action
+      - exact_copy_paste_prompt
+      - upload_and_do_not_upload_lists
+      - fresh_chat_same_chat_or_subagent_boundary
+      - reason_for_context_boundary
+      - expected_output_filename_and_type
+      - condition_that_makes_output_approved
+      - parent_handoffs
+      - execution_envelope_and_execution_route_references
+      - resolved_model_or_capability_portable_effort_platform_label_setting_status_and_validation_owner
+      - complete_applicable_model_profile_instructions
+      - sufficient_fallback_and_escalation_condition
+      - pass_fail_and_repair_protocol
+      - next_action_after_pass_or_repair
+      - approved_product_role_supplementary_material_policy_and_artifact_visibility
+    beginner_operator_requirements:
+      complete_prompt_collapsed_by_default: true
+      plain_language_model_and_effort_reason: required
+      glossary: required
+      environment_specific_instructions: required
+      route_reference_may_replace_complete_fresh_context_instructions: false
+      one_click_run_all_across_gates: forbidden
+      presets_may_silently_confirm_components: false
+    workflow_state_contract:
+      filename: WORKFLOW_STATE.yaml
+      role: progress_bookmark_only
+      progress_bookmark_only: true
+      task_authority: false
+      cannot_override_task_understanding_handoff_source_role_approval_or_QA_state: true
+      may_override_operator_prompt_00_or_approved_handoff: false
+      resume_requires_revalidation: true
+      import_contract: schemas_v3_5/operator_artifact_contract_schema.yaml#/operator_artifact_contract_schema/workflow_state_import
+    final_stage: actual_requested_delivery_format
+  reading_view_interface:
+    canonical_contract: schemas_v3_5/operator_artifact_contract_schema.yaml#/operator_artifact_contract_schema/reading_views
+    capability: ../skills/prompt-maker-review/SKILL.md
+    role: exact_substantive_intermediate_working_file_presented_readably_for_human_oversight_working_file_remains_authoritative
+    automatic_scope: full_chain_only_in_both_adapters
+    before_shape_selection: defer_unless_the_operator_has_explicitly_requested_full_chain
+    on_full_chain_selection: pair_exact_existing_versions_then_every_new_eligible_file_at_normal_delivery
+    short_shapes: no_automatic_intermediate_HTML_or_separate_stage_status_pages_keep_console_and_chat_updates
+    explicit_individual_request: bounded_visualization_does_not_activate_default_or_authorize_more_work
+    continuity: same_source_stem_HTML_immutable_delivered_paths_exact_versions_chat_only_feedback
+    continuation_rule: missing_HTML_is_outstanding_presentation_work_not_a_new_stop_gate_or_substantive_dependency
+    failure_rule: record_precise_missing_incomplete_unsaved_unopened_or_untested_status_repair_when_possible_and_continue_otherwise_authorized_downstream_work
+    no_new_stage_gate_graph_node_ledger_or_authority: true
+  active_rule_groups:
+    institutional_editorial_intelligence:
+      source_roles_addition:
+        institutional_mandate_or_work_function_source: defines unit or programme purpose, clients, functions, thematic 
+          remit, and instruments; guides selection and recommendations but is not task authority or topic position
+      product_decisions:
+        - model-selected or operator-selected priority subset
+        - editorial-genre authority
+        - final reader copy and optional internal traceability layer
+        - optional modular reuse
+        - partner-country trigger
+        - methodology visibility
+        - conceptual-framework policy
+        - recommendation authority and derivation mode
+  canonical_schemas:
+    product_role:
+      allowed_values:
+        - final_product
+        - zulieferung
+        - internal_research_pack
+        - evidence_pack
+        - hybrid
+        - other
+        - unknown
+      operator_status:
+        - confirmed
+        - explicitly_deferred_to_chain
+        - unresolved
+      rule: The immediate recipient, ultimate reader, downstream use, and expected human editing must be separated. A 
+        senior ultimate reader does not prove that the requested output is a final autonomous leadership product.
+    supplementary_materials_policy:
+      operator_decision_status:
+        - confirmed
+        - explicitly_deferred_to_chain
+        - unresolved
+      mode:
+        - none
+        - one
+        - multiple
+        - model_proposes_operator_confirms
+        - unknown
+      permitted_forms:
+        - annex
+        - appendix
+        - table
+        - case_matrix
+        - source_pack
+        - evidence_pack
+        - internal_working_file
+        - other
+      count_or_range: null
+      limit_strength:
+        - hard
+        - soft
+        - no_numeric_limit
+        - unknown
+      reader_facing_status:
+        - sent_with_main_product
+        - optional_attachment
+        - internal_working_only
+        - mixed
+        - unknown
+      total_delivery_budget: null
+      functions: []
+      likely_cut_scenario: null
+      main_product_must_survive_removal: true|false|unknown
+      rule: No universal annex cap applies. The operator may approve none, one, or several supporting items. The model 
+        must show the total-package consequence and may not lock its recommendation without operator confirmation.
+    decision_provenance:
+      status_values:
+        - requester_requirement
+        - later_requester_update
+        - explicit_operator_instruction
+        - operator_confirmed_model_proposal
+        - colleague_or_house_convention_evidence
+        - model_recommendation_unconfirmed
+        - provisional_default
+        - unresolved_hypothesis
+      fields:
+        - status
+        - source_locator
+        - decision_scope
+        - consequence
+      rule: Approval of a discussion summary does not silently promote every model recommendation. A proposal becomes an
+        operator decision only through explicit confirmation or a confirmation gate that names the proposal and its 
+        consequence.
+    module_selection_register:
+      status_values:
+        - selected
+        - operator_required
+        - conditional
+        - excluded
+        - explicitly_rejected
+      fields:
+        - module_id
+        - module_name
+        - status
+        - trigger_evidence
+        - reason
+        - effect_on_chain
+        - operator_action_needed
+      rule: Every standard module must appear in the component review. Grouping is allowed; silent omission is not.
+    institutional_political_analysis:
+      - need_check
+      - analysis_level
+      - source_condition
+      - institutional_anchor_map
+      - political_frame_options
+      - inference_register
+      - argument_backbone
+      - positioning_options
+      - political_analysis_QA
+  chain_schema_authority:
+    phase_1: schemas_v3_5/chain_component_selection_schema.yaml
+    phase_2: schemas_v3_5/chain_design_readout_schema.yaml
+  source_specific_note_exception: Allowed only on explicit operator request for one bounded source; label it 
+    non-authority and do not unlock /chain.
+  end_of_task_knowledge_capture:
+    module: modules_v3_5/15_knowledge_capture_and_method_learning.yaml
+    first_substantive_artifact: knowledge_capture_proposal.md
+    automatic_substantive_wiki_write: false
+    approval_phrase_prefix: APPROVE WIKI UPDATE
+    exact_instruction_shape: APPROVE WIKI UPDATE <proposal_id> <hash_prefix>
+    bare_prefix_is_sufficient: false

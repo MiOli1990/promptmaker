@@ -1,0 +1,212 @@
+style_surface_and_narrative_v3_5:
+  style_format_target:
+    role: reader_facing_form_authority_never_factual_authority
+    supremacy_rule: When close matching is requested, the selected target controls language, register, length band,
+      section rhythm, paragraph or bullet behavior, simplification, abbreviations, citation visibility, body formatting,
+      and page economy unless the operator explicitly overrides a dimension.
+    required_handoff: style_format_profile.yaml
+    required_profile_fields:
+      - controlling_files_roles_and_match_strictness
+      - final_language_and_speaker_boundary
+      - length_page_time_paragraph_bullet_and_table_counts
+      - section_sequence_heading_visibility_and_opening_closing_pattern
+      - paragraph_bullet_ratio_density_sentence_length_and_cadence
+      - in_prose_emphasis_and_title_metadata_note_space
+      - terminology_register_simplification_and_abbreviation_behavior
+      - citation_visibility_density_and_source_placement
+      - DOCX_paragraph_heading_list_spacing_indentation_font_and_page_mechanics
+      - forbidden_document_family_differences
+      - dimension_decisions_and_realization
+    dimension_decisions:
+      rule: >-
+        For each important source-derived dimension, record its located observed pattern, retain/adapt/not_applicable
+        decision, controlling authority and reason, intended candidate realization, and comparison method in the existing
+        profile. Include paragraph cadence, in-prose emphasis, and title, metadata and citation space alongside the
+        other required dimensions. Locate unresolved evidence or authority rather than silently treating it as adaptation.
+      adaptation_scope: >-
+        broad_adaptive or permission to replace unsuitable topical sections does not waive unrelated style traits.
+        Resolve adaptations by dimension within the accepted task and source roles; do not copy facts, institutional
+        identity or evaluations from the exemplar, or create a new approval gate for ordinary authorized composition.
+      measurement_boundary: Source counts, proportions and lengths describe the exemplar, not universal quotas.
+    emphasis_handoff: >-
+      Carry intended emphasis through the existing accepted draft and render handoff as exact text spans with sufficient
+      context or native formatting. Preserve those spans in the artifact and compare them with the source's scanning
+      function. Emphasis must not strengthen a claim, detach its qualification or import the exemplar's position.
+    whole_page_budget: >-
+      Account for main prose, title and metadata, headings, notes and recurring page furniture together. Compare their
+      actual space and reading rhythm with the source; explain authorized additions and tradeoffs before locking the
+      draft. A main-word count or clean page fit alone does not establish style fidelity. Preserve hard budgets and
+      source support; route substantive budget repairs to the existing drafting owner.
+    never_use_for: facts_claims_institutional_position_or_task_mandate
+    task_examples: >-
+      Before writing, select authorised comparable passages by language, genre, speaker and rhetorical job. Record a
+      few consequential habits with original locators in the existing profile or handoff. Test an inferred habit
+      against another independent example when available; mark a single example as limited evidence. Count copies
+      and revisions of the same work once, exclude the draft and its own predecessors, and do not adopt rejected
+      wording as preferred style. Evidence-only papers and private commissioning emails do not automatically supply
+      voice. A multi-role source controls only its authorised dimensions; an explicit commissioning instruction
+      outranks an inferred habit. Without suitable samples, use the assignment and genre conventions without demanding
+      files merely to fill a slot. Keep speech and research-note comparisons separate.
+    optional_phrase_diagnostics: >-
+      Follow ../skills/prompt-maker-editorial/references/editorial-contract.md for the portable method first and the
+      separate optional Found Wording 1.5.0 connection. Task-example and dated-corpus comparisons have different
+      eligibility rules and denominators. Neither sets a quality quota or establishes facts, authorship or a watermark.
+  visible_citation_modes:
+    default_closed_set:
+      - document_page_citations
+      - parsimonious_hyperlinks
+      - Chicago_bibliography_with_in_text_references
+      - no_visible_citations
+      - explicit_target_defined_exception
+    explicit_target_defined_exception:
+      use_only_when: task_authority_or_style_format_target_requires_another_visible_citation_surface
+      required_fields:
+        - exact_style_or_footnote_system
+        - controlling_source
+        - placement_and_density
+        - render_and_QA_rules
+      rule: This exception does not create another default mode. It preserves an explicit target such as numbered footnotes or a non-Chicago house style.
+    document_page_citations:
+      German: (S. X)
+      English: (p. X)
+      page_rule: use_document_page_numbers_not_PDF_file_pages_when_document_pagination_exists
+    parsimonious_hyperlinks:
+      rule: Link meaningful words once or sparingly for web claims, linked documents, biographies, CV facts, and photo
+        provenance.
+    internal_locator_rule: Apply reader_facing_surface_control to IDs, locator codes, and source notes. Exclude production
+      residue; deliberate permitted teaching or selected citation use follows that policy, never a confidentiality waiver.
+    required_handoff_when_visible_support_is_selected: source_locator_map.yaml
+  source_locator_map:
+    fields:
+      - claim_ID
+      - claim_or_asset
+      - source_role
+      - source_file_or_URL
+      - page_section_or_anchor
+      - visible_citation_form
+      - confidence_or_unresolved_status
+      - photo_usage_or_attribution_status_when_applicable
+    rule: Theory, research, and evidence stages may emit locator deltas; consolidate them before reader-facing drafting.
+  reader_facing_surface_control:
+    required_when: reader_facing_prose_is_shaped_by_style_template_source_roles_lenses_QA_or_StopSlop
+    required_handoff: reader_facing_surface_policy.yaml
+    scope: complete_product_and_collection_including_headings_captions_tables_notes_reference_entries_example_prompts_labels_accessible_names_links_popups_search_snippets_errors_headers_footers_and_export_views_where_present
+    sharing_boundary: >-
+      Inspect the actual shared file as well as visible prose for unintended comments, tracked changes, hidden sheets,
+      speaker notes, metadata and embedded working material. Keep authorised speaker notes, intentional teaching
+      examples, required disclosures and provenance metadata. HTML comments and attributes can disclose material even
+      when absent from the visible page. Remove a leak at its source, regenerate affected representations and inspect
+      them again. A text scan cannot certify dynamic, rendered or uninspected surfaces; carry the precise open check.
+    composition_rule: >-
+      Use authoring questions, source fields, and analytical controls to make decisions; do not automatically publish
+      their labels or concatenate their answers as a finished explanation. Shared labels or repeated structure remain
+      valid when the requested template, comparison, genre, or reader task benefits from them. Apply reader-fit
+      composition and scoped preservation in 04_MODULES_AND_PRODUCTS_v3_5.yaml.
+    subject_matter_rule: >-
+      Distinguish what the document teaches from commentary about producing it. A manual may explain modules,
+      commands, source roles, schemas, and review. Relevant public or synthetic identifiers, selected citation forms,
+      exact instructional quotations, and deliberately faulty examples may appear in their declared permitted roles.
+      This does not authorize irrelevant production notes in a sample speech or briefing, unauthorized disclosure,
+      invented institutional authority, or an unnecessary appendix. Retain source, speaker, and confidentiality checks
+      independently of whether the wording fits the genre.
+    diagnostic_boundary: Sentence roles help diagnose text; they are not an exhaustive prose grammar or an acceptance
+      algorithm. A permitted sentence role does not establish the intelligibility or usefulness of the complete passage.
+    allowed_sentence_roles:
+      - factual_claim
+      - analytical_judgment
+      - recommendation_or_next_step
+      - caveat_or_uncertainty
+      - reader_appropriate_context
+      - selected_visible_citation
+    conditionally_allowed_sentence_roles:
+      - personal_or_value_judgment_when_authorised_for_the_named_speaker_or_author
+      - contribution_commitment_or_intention_when_authorised_by_task_or_institutional_position
+    conditional_role_rule: A genre or speaker voice can make these roles appropriate, but cannot create authority for a
+      value judgment, commitment, institutional position, or fact.
+    forbidden_visible_scaffolding:
+      - style_guide_or_template_explanation
+      - theory_or_decision_lens_label
+      - module_or_stage_name
+      - source_role_or_weighting_explanation
+      - prompt_chain_or_YAML_logic
+      - QA_or_StopSlop_commentary
+      - internal_claim_source_or_locator_ID
+    scaffolding_application: The listed categories fail as irrelevant production residue or unauthorized disclosure,
+      not merely because their words occur. Apply subject_matter_rule to the actual role and reader use.
+  narrative_boundary:
+    owner_when_triggered: Module_14
+    required_handoff: institutional_narrative_spine.yaml_when_triggered
+    preserve:
+      - central_claim_and_reader_job
+      - political_or_analytical_tension
+      - actors_and_mechanism
+      - evidence_progression
+      - counterargument_and_qualifications
+      - institutional_implication_and_endpoint
+      - deliberate_genre_appropriate_rhythm
+      - accepted_draft_developed_meaning_and_validated_material_deltas
+  StopSlop:
+    root: stop-slop-main
+    timing: after_facts_institutional_position_narrative_genre_style_citations_protected_terms_and_hard_budget_are_locked
+    role: whole_document_diagnostic_and_minimum_edit_cleanup_only
+    preservation_scope: features_actually_present_and_material_under_04_drafting_development_scoped_preservation
+    unresolved_defect_owner: stop-slop-main/SKILL.md_routes_deficient_explanation_or_structure_to_existing_drafting_semantic_owner_via_task_orchestrator
+    priority_order:
+      - facts_and_source_authority
+      - institutional_position_and_speaker
+      - approved_narrative_spine
+      - style_format_target_and_genre
+      - protected_terms_qualifications_citations_and_hard_budget
+      - StopSlop_cleanup
+    must_not:
+      - add_facts
+      - flatten_or_reorder_narrative
+      - change_institutional_position_or_claim_strength
+      - erase_or_recast_accepted_draft_developed_meaning
+      - replace_protected_technical_or_political_terms
+      - remove_hyperlinks_or_visible_citations
+      - apply_English_pattern_advice_mechanically_to_German_institutional_prose
+    required_after_cleanup:
+      - semantic_drift_QA
+      - narrative_drift_QA
+      - citation_and_protected_term_QA
+      - target_language_and_genre_QA
+    recipient_first_review: >-
+      Read the actual complete reader-use unit before the producer's explanation, then the collection and assembled
+      product. Identify the missing connection or misleading implication before polishing. Retain useful recurring
+      structure and sound concise entries. Compare the revised product with the exact accepted transfer, including
+      who acts or speaks, adoption status, modality, conditions, negation, time, scope and source attribution. Mechanical
+      exact-span checks assist this comparison; they cannot establish semantic support or close the assigned review.
+  provenance_boundary: >-
+    Editorial review judges whether the recipient can use the document. General-model next-word predictions,
+    uncommon terms and phrase frequency cannot identify a watermark or certify authorship. Never optimise against a
+    detector. Preserve required disclosures and provenance metadata. A separate provenance check needs an authorised
+    validated provider-specific route with verified model/format coverage, access, permission, sample suitability and
+    result interpretation; otherwise report unavailable or inconclusive. No confidential detector upload by default;
+    a negative result does not prove human authorship and a positive result may concern partly edited text.
+  institutional_political_analysis_surface_conversion:
+    convert_to:
+      - concrete_political_tension_and_implication
+      - institutionally_appropriate_argument_emphasis
+      - partner_or_stakeholder_perspective
+      - confidence_calibrated_modal_language
+      - protected_counterargument_and_qualification
+    keep_invisible:
+      - module_14
+      - candidate_frame
+      - inference_register
+      - reasoning_bridge
+      - argument_backbone_schema
+      - QA_labels
+    rule: A final political product normally uses the analysis without describing production methods. Apply
+      reader_facing_surface_control when the requested subject or genre is itself the method; this does not expand
+      Module 14 activation, source authority, confidentiality, or authorized speaker positions.
+  artifact_visibility:
+    - final_delivery
+    - optional_attachment
+    - internal_working
+    - audit_only
+  human_review_surface:
+    default_visibility: internal_working
+    rule: Use the exact applicable stage audience and inherit any stricter confidentiality. A review page is not a
+      reader-facing final product, source-use permission, or generally shareable artifact merely because it is HTML.

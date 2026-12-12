@@ -1,0 +1,6 @@
+interface:
+  display_name: "Prompt Maker"
+  short_description: "Design governed prompt chains and task workflows"
+  default_prompt: "Use $prompt-maker to help me understand this task before designing a prompt chain."
+policy:
+  allow_implicit_invocation: true

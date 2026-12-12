@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prompt Maker Review"
+  short_description: "Read complete working files and guide manual execution"
+  default_prompt: "Use $prompt-maker-review to present this exact intermediate working file as a complete same-name HTML reading view, within its applicable workflow scope."

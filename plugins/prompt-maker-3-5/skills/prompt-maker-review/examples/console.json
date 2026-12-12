@@ -1,0 +1,307 @@
+{
+  "format_version": "prompt-maker-page-1",
+  "mode": "console",
+  "task": {
+    "id": "illustrative-youth-briefing",
+    "title": "Illustrative youth participation briefing",
+    "requested_artifact": "Synthetic briefing"
+  },
+  "page": {
+    "id": "console-youth-briefing",
+    "version": "1.0",
+    "language": "en",
+    "visibility": "internal_working",
+    "audience": "Illustrative task participants only"
+  },
+  "operator": {
+    "id": "prompt-chain-operator-youth",
+    "version": "1.0",
+    "artifact_type": "prompt_chain_operator",
+    "execution_shape": "compact_workflow",
+    "environment_route": "manual main-chat route",
+    "task_orchestrator": "designated main chat",
+    "bookmark_format_version": "prompt-maker-bookmark-1",
+    "current_stage_id": "Prompt_00",
+    "final_requested_artifact": "Synthetic briefing",
+    "main_chat": "designated main chat",
+    "current_gate": "No existing gate controls this illustrative stage.",
+    "actual_blocker": "None.",
+    "slash_labels_notice": "Slash labels shown in prompts are labels, not native commands.",
+    "accepted_handoff_versions": [
+      {
+        "id": "task-understanding",
+        "version": "1.0"
+      }
+    ],
+    "dependency_frontier": [
+      "Prompt_00 may run from task-understanding version 1.0"
+    ],
+    "instruction_coverage": [
+      {
+        "owner_path_or_id": "illustrative task record",
+        "exact_version_or_hash": "version 1.0; no hash measured",
+        "coverage": "fully_carried_in_accepted_operator_or_handoff",
+        "accepted_carrier_reference_if_reused": "prompt-chain-operator-youth 1.0",
+        "applicable_instructions_complete_and_current": "yes"
+      }
+    ],
+    "completion": {
+      "definition": "Create the labelled synthetic briefing and report its limits.",
+      "sufficient_checks": "Literal source locators and explicit illustrative labels.",
+      "authorized_actions": "Run only this synthetic stage and its listed repair.",
+      "stop_conditions": "Stop on a missing synthetic input or unsupported real-world claim.",
+      "conditions": [
+        {
+          "criterion_id": "C-synthetic-source",
+          "expected_result": "Every claim remains synthetic.",
+          "check_kind": "expert_review",
+          "exact_artifact_or_input_version": "synthetic-notes.txt 1.0",
+          "check_command_or_inspection": "Manual source-to-statement comparison",
+          "evidence_locator": "source-check.json 1.0",
+          "responsible_validator": "task orchestrator",
+          "validator_decision_or_approval_receipt": "not recorded",
+          "result": "not_run"
+        }
+      ]
+    },
+    "workflow_record": {
+      "format_version": "prompt-maker-actions-1",
+      "task_id": "illustrative-youth-briefing",
+      "execution_shape": "compact_workflow",
+      "design": {"id": "illustrative-approved-design", "version": "1.0"},
+      "control": {"state": "active", "evidence_locator": "synthetic execution instruction 1"},
+      "execution_scope": {
+        "stage_ids": ["Prompt_00"],
+        "action_kinds": ["run_stage", "local_repair", "validate", "request_approval", "wait"],
+        "authority_locator": "synthetic execution instruction 1: run Prompt_00 only, within its listed repairs and checks",
+        "remaining_actions": 5
+      },
+      "nodes": [{
+        "stage_id": "Prompt_00",
+        "depends_on": [],
+        "inputs": [{"id": "synthetic-notes.txt", "version": "1.0"}],
+        "output": {"id": "source-check.json", "version": "1.0"},
+        "producer": "task orchestrator",
+        "semantic_owner_stage_id": "Prompt_00",
+        "validator": {"owner": "task orchestrator", "kind": "expert_review", "independent": false},
+        "required_gates": [],
+        "conditions": [{
+          "id": "synthetic-source-access-and-authority",
+          "action_kinds": ["run_stage", "local_repair", "validate"],
+          "result": "pass",
+          "owner": "task orchestrator",
+          "evidence_locator": "synthetic packet 1: exact illustrative input and source-use scope"
+        }]
+      }],
+      "gates": [{
+        "id": "APPROVE_PROMPT_00",
+        "subject": {"id": "source-check.json", "version": "1.0"},
+        "owner": "operator"
+      }],
+      "receipts": [],
+      "defects": [],
+      "changes": []
+    },
+    "additional_details": [
+      {
+        "label": "Package routes",
+        "value": "Current distribution routes are Plugin and Lean."
+      }
+    ]
+  },
+  "stages": [
+    {
+      "id": "Prompt_00",
+      "title": "Check supplied sources",
+      "purpose": "Confirm what the supplied illustrative files can and cannot support.",
+      "status": {
+        "code": "in_progress",
+        "summary": "The synthetic source check is ready to run."
+      },
+      "continuation": {
+        "state": "may_continue",
+        "reason": "This illustrative stage has existing authority to run.",
+        "next_action": "Run the complete prompt in the designated main chat.",
+        "owner": "task orchestrator",
+        "basis": "illustrative accepted design version 1.0, source-check route"
+      },
+      "action": "Stay in the main chat and run the source-check prompt.",
+      "proposed_action": {
+        "kind": "run_stage",
+        "target_stage_id": "Prompt_00",
+        "actor": "task orchestrator",
+        "subject": {"id": "source-check.json", "version": "1.0"},
+        "inputs": [{"id": "synthetic-notes.txt", "version": "1.0"}]
+      },
+      "context": {
+        "kind": "same_chat",
+        "reason": "The main chat retains the illustrative task record."
+      },
+      "inputs": [
+        {
+          "name": "synthetic-notes.txt",
+          "version": "1.0"
+        }
+      ],
+      "exclusions": [
+        {
+          "name": "real institutional sources",
+          "reason": "This demonstrator must not imply real evidence."
+        }
+      ],
+      "prompt": "Check only synthetic-notes.txt. Return supported statements, unknowns, and exact locators. Do not infer approval.",
+      "output": {
+        "filename": "source-check.json",
+        "type": "json",
+        "version": "1.0",
+        "supersedes": "None",
+        "material_delta": "Not applicable to this first illustrative version.",
+        "download_status": "Expected as a manual chat download; saving remains unverified.",
+        "validation_receipt": {
+          "id": "pending-source-check-validation",
+          "version": "1.0",
+          "locator": "To be returned in the designated main chat",
+          "status": "pending; no accepted output yet"
+        }
+      },
+      "blocking_condition": "None; the accepted illustrative design authorizes this stage.",
+      "checks": {
+        "pass": [
+          "Every statement has a supplied synthetic locator."
+        ],
+        "fail": [
+          "A real-world fact or approval is implied."
+        ],
+        "unperformed": [
+          "No real institutional source verification is performed."
+        ]
+      },
+      "repair": {
+        "action": "Remove unsupported statements and rerun this stage.",
+        "route": "Return source-meaning defects to the source owner.",
+        "affected_descendants": [],
+        "unaffected_reuse_basis": "No descendant exists in this one-stage demonstrator."
+      },
+      "execution": {
+        "recommended_model": "Use the permitted sufficient primary.",
+        "selected_model_or_capability": "Current sufficient primary; actual model setting not verified.",
+        "effort": "high",
+        "model_floor_reason": "Source-bound comparison requires careful reading.",
+        "capability_role": "strongest_primary_context",
+        "portable_effort_band": "intensive",
+        "setting_status": "unverified",
+        "observed_platform_effort_label": "Not observed",
+        "route_binding": {
+          "execution_route_id": "default-main-chat-route",
+          "execution_route_version": "1.0",
+          "route_kind": "default",
+          "execution_envelope_ref": "synthetic-envelope 1.0",
+          "route_assignment": "inherit_default_route",
+          "default_execution_route_ref": "default-main-chat-route 1.0",
+          "resolved_effective_route_ref": "default-main-chat-route 1.0",
+          "inheritance_or_assignment_basis": "All compatibility dimensions remain unchanged for Prompt_00."
+        },
+        "route_preflight": {
+          "assessment": "ready",
+          "canonical_context_boundary": "same_chat",
+          "context_boundary_normalization": "already_canonical",
+          "actual_control_or_operator_action_verified": "yes",
+          "current_route_resolution": "applied_planned_route",
+          "accepted_fallback_route_ref": "not_applicable",
+          "control_limitation_and_sufficiency_basis": "Required source access is applied; the unverified effort selector is advisory.",
+          "control_requirements": [
+            {
+              "control": "tools",
+              "value": "read access to synthetic-notes.txt 1.0",
+              "materiality": "required",
+              "required_authority_or_reason": "approved illustrative source boundary",
+              "availability_or_application_status": "applied",
+              "requirement_satisfied": "yes",
+              "sufficiency_basis": "The exact synthetic source is already available to the declared context.",
+              "operator_action": "No action required; retain access to the exact attached source."
+            },
+            {
+              "control": "effort",
+              "value": "high when selectable",
+              "materiality": "advisory",
+              "required_authority_or_reason": "careful comparison preference; no hard authority",
+              "availability_or_application_status": "unverified",
+              "requirement_satisfied": "not_applicable",
+              "sufficiency_basis": "A sufficient current route may continue when the selector is unavailable.",
+              "operator_action": "No blocking action; record the actual setting if observed."
+            }
+          ],
+          "hard_constraints": {
+            "capability_floor_satisfied": "yes",
+            "source_and_authority_scope_satisfied": "yes",
+            "budget_constraints_satisfied": "yes",
+            "required_independence_satisfied": "not_applicable"
+          },
+          "same_route_sufficiency_check": {
+            "required_when": "inherit_default_route_or_same_explicit_route_with_no_material_change",
+            "capability_effort_context_independence_source_authority_validator_fallback_budget_and_instructions_compatible": "yes",
+            "result": "pass"
+          },
+          "substitution_from_approved_route": "no",
+          "material_substitution_check": {
+            "required": "no",
+            "all_execution_envelope_fields_hold": "not_applicable",
+            "envelope_violations": [],
+            "full_context_preflight_result": "not_applicable"
+          },
+          "independence_requirement_preserved": "not_applicable",
+          "common_instruction_set_present_once": "yes",
+          "complete_applicable_profile_instructions_present": "yes",
+          "task_specific_instructions_present": "yes",
+          "fallback_is_documented_permitted_sufficient_accepted_and_current": "not_used",
+          "escalation_condition_and_return_owner_present": "yes"
+        },
+        "fallback": "Stop and return the missing source; do not reconstruct it.",
+        "escalation_condition": "Return unresolved when a required input or authority cannot be satisfied.",
+        "helper_role": "none",
+        "validation_owner": "task orchestrator",
+        "semantic_owner": "source owner",
+        "return_destination": "designated main chat",
+        "instructions": {
+          "common": "Preserve stage order, source roles, and all existing gates.",
+          "selected_model_profile": "Read the complete supplied synthetic source before comparison.",
+          "task_specific": "Use only the supplied illustrative youth-participation notes."
+        }
+      },
+      "source_policies": [
+        {
+          "source": "synthetic-notes.txt version 1.0",
+          "role": "illustrative factual input",
+          "allowed_use": "Support only statements explicitly present in the synthetic file.",
+          "exclusions": "No inference about a real institution, programme, or approval.",
+          "visibility": "internal_working"
+        }
+      ],
+      "handoff": {
+        "accepted_parents": [
+          {
+            "id": "task-understanding",
+            "version": "1.0"
+          }
+        ],
+        "references": [
+          {
+            "id": "handoff-source-check",
+            "version": "1.0",
+            "receipt_locator": "illustrative-only"
+          }
+        ],
+        "prohibited_context": [
+          "No remembered facts about real youth programmes."
+        ]
+      },
+      "additional_details": [
+        {
+          "label": "Illustrative limit",
+          "value": "This stage cannot establish a real institutional position."
+        }
+      ],
+      "reading_views": []
+    }
+  ]
+}

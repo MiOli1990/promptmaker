@@ -1,0 +1,144 @@
+newsletter_style_and_QA_v3_5:
+  product_contract:
+    language: German
+    source_count: exactly_one
+    output_type: one_newsletter_block
+    execution_default:
+      capability_role: strongest_primary_context
+      reasoning_effort: high_for_source_sensitive_judgment_otherwise_risk_proportionate
+      delegation: off_unless_a_bounded_support_task_has_named_validation
+
+  controlled_fields:
+    Region:
+      - Global
+      - Subsahara Afrika
+      - Asien
+      - Lateinamerika/Karibik
+      - Südosteuropa/Kaukasus
+      - Maghreb, Mashrek, Golf
+      - Afrika (Kontinent)
+    Thema:
+      - Governance Allgemein
+      - Demokratie/ polit. Teilhabe/ Rechtsstaatlichkeit
+      - Dezentralisierung, Lokale Gov, Verwaltungsreform
+      - Digital Governance
+    Inhalt:
+      - News
+      - Publikation
+      - Veranstaltung
+    Monat:
+      - Jan
+      - Feb
+      - Mär
+      - Apr
+      - Mai
+      - Jun
+      - Jul
+      - Aug
+      - Sep
+      - Okt
+      - Nov
+      - Dez
+
+  eligibility_preflight:
+    timing: existing_embedded_authority_preflight_before_drafting
+    institutional_context:
+      required: operator_names_commissioning_institution_implementing_organisation_and_relevant_mandate_or_interest
+      role: task_context_not_a_second_factual_source
+      rule: Use the named roles and mandate or interest to test a specific relevance link to the one source. Do not
+        assert an official position, priority, programme, or portfolio fact unless the one source supports it within
+        its actual source role. If the context is absent, ambiguous, or cannot support a bounded link, stop before drafting.
+    source_sufficiency: Check that the one source supports the required fields, meaningful commentary within the fixed
+      budget, and a concrete bounded connection to the operator-named institutional context without invented facts or institutional claims. If not, explain
+      the precise gap and request fuller same-source material or an explicit task-contract change through the existing
+      lifecycle. Do not pad facts, broaden research, lower the budget, or loop through unsupported rewrites.
+    Region:
+      rule: Select an existing controlled value only when it truthfully covers the source's geographic scope. Global requires genuinely global scope; it is not a fallback for an unsupported geography.
+      unsupported_or_ambiguous: Stop and explain the scope mismatch; request an eligible source or an explicit task-contract change through the existing lifecycle. Do not invent a category or broaden the geography.
+    Monat:
+      default_basis: source_publication_or_release_month
+      explicit_alternative: An explicit task instruction may select the source-supported event month instead. Record that basis in the existing preflight, not in the final block.
+      rule: Use the chosen date's month only when supported by the supplied source or its verified same-item metadata. Reading, retrieval, capture, current, and planned newsletter-issue dates are not substitutes.
+      missing_or_ambiguous: Stop and request the missing same-source date or a clarified date basis; do not guess a month or add an unknown value to the controlled list.
+    on_failure: Explain the unresolved eligibility issue instead of producing a final block. Preserve the one-source boundary and resume only after resolution within the approved task contract.
+
+  evidence_rules:
+    allowed:
+      - operator_supplied_URL
+      - operator_supplied_PDF
+      - operator_supplied_text
+      - directly_linked_primary_PDF_needed_to_read_the_same_item
+    forbidden_without_explicit_authorization:
+      - broad_web_search
+      - model_background_knowledge
+      - other_articles_about_the_topic
+      - invented_organization_acronym_country_date_or_implication
+    inaccessible_source: stop_and_request_text_or_PDF
+
+  writing_controls:
+    Betreff:
+      rule: specific_and_source_supported
+    Kommentar:
+      word_range: 100_to_140
+      sentence_range: 2_to_3
+      movement:
+        - concrete_development_finding_or_warning
+        - mechanism_tension_or_relevance
+        - governance_or_donor_significance_when_needed
+      prefer:
+        - specific_actors_and_verbs
+        - clear_stakes
+        - one_useful_source_supported_contrast
+        - human_German_over_bureaucratic_noun_chains
+      avoid:
+        - generic_article_summary
+        - PR_language
+        - inflated_relevance_claims
+        - unexplained_academic_vocabulary
+        - generic_institutional_relevance_labeling
+    Implikation:
+      sentence_count: 1
+      maximum_words: 25
+      rule: Name a concrete connection to the supplied mandate or interest and the one source without inventing an institutional fact or recommendation.
+      reject:
+        - dies_sollte_beobachtet_werden
+        - bietet_wichtige_Erkenntnisse
+        - ist_von_hoher_Relevanz
+        - vague_cooperation_formula
+
+  surface_rules:
+    final_only: true
+    forbid:
+      - markdown_table
+      - bullets
+      - bold
+      - citations_or_links
+      - source_or_claim_IDs
+      - QA_or_prompt_logic
+      - reasoning_lens_or_StopSlop_names
+
+  StopSlop:
+    root: stop-slop-main
+    role: whole_text_cleanup_after_claims_are_locked
+    must_preserve:
+      - facts
+      - qualifications
+      - controlled_values
+      - organization_names
+      - protected_terms
+
+  release_QA:
+    blocking_checks:
+      - named_institutional_context_is_present_and_relevance_link_is_bounded_by_that_context_and_the_one_source
+      - Region_truthfully_matches_source_scope_and_Monat_uses_the_resolved_source_supported_date_basis
+      - every_factual_sentence_supported_by_the_one_source
+      - controlled_fields_use_allowed_values
+      - organization_name_and_abbreviation_are_source_safe
+      - Betreff_is_specific
+      - Kommentar_is_100_to_140_words_and_2_to_3_sentences
+      - Kommentar_explains_mechanism_or_stakes_not_only_topic
+      - Implikation_is_one_sentence_at_most_25_words
+      - Implikation_is_concrete_and_source_supported
+      - no_generic_AI_or_bureaucratic_filler
+      - no_internal_method_or_source_scaffolding_visible
+    on_failure: repair_then_rerun_all_checks

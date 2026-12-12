@@ -1,0 +1,375 @@
+{
+  "product": "Prompt Maker",
+  "version": "3.9.1-portfolio.1",
+  "adapter": "plugin",
+  "method_source": "plugins/prompt-maker-3-5/runtime + skills",
+  "capabilities": [
+    "task_understanding",
+    "chain_design",
+    "governed_execution",
+    "source_grounded_research",
+    "reader_facing_editorial",
+    "qa_and_render",
+    "approved_knowledge_capture",
+    "reading_views"
+  ],
+  "live_knowledge_included": false,
+  "knowledge_mode_default": "wiki_enabled",
+  "members": [
+    {
+      "path": ".codex-plugin/plugin.json",
+      "bytes": 983,
+      "sha256": "2c0f3ced6ffdfa7cb132c7211c678a01185b566ff5046d2319bc39b291022952"
+    },
+    {
+      "path": "ADAPTER.md",
+      "bytes": 8277,
+      "sha256": "69738bef324e9696431bbf5a8804beb877e02aa92dfb664e922d669696540964"
+    },
+    {
+      "path": "runtime/01_RUNTIME_CORE_v3_5.yaml",
+      "bytes": 48043,
+      "sha256": "2e485c4d78be86385a8ddc7d5fb0726de4c8608f9ac7f855e983f73e4fbf24f1"
+    },
+    {
+      "path": "runtime/02_UNDERSTAND_v3_5.md",
+      "bytes": 12144,
+      "sha256": "124207ed8cdbf700340a0dc237bc8f5f3d1f9f7208a9f3ed1074cc71792739cb"
+    },
+    {
+      "path": "runtime/03_CHAIN_v3_5.md",
+      "bytes": 20328,
+      "sha256": "7e284ea2bed896264335e620bc60b27a57137608bb7f2cdec51afba3580f6b71"
+    },
+    {
+      "path": "runtime/04_MODULES_AND_PRODUCTS_v3_5.yaml",
+      "bytes": 30320,
+      "sha256": "c394654e610a6eb5a49c80de5703a1f1bd4ca99db256b63d491503d8885cb635"
+    },
+    {
+      "path": "runtime/05_DECISION_DIVERSITY_LENS_v3_5.md",
+      "bytes": 3885,
+      "sha256": "4f9bb53821e5bceae52764e453240512fb2f90f06b491987a1d50b885a8a3d74"
+    },
+    {
+      "path": "runtime/06_STYLE_SURFACE_VOICE_v3_5.yaml",
+      "bytes": 13946,
+      "sha256": "ac51ffd494e26530afb63345ab84a4db65fb8960b9974f8b4f36301b0954acd3"
+    },
+    {
+      "path": "runtime/07_QA_RENDER_v3_5.yaml",
+      "bytes": 32063,
+      "sha256": "f4c8df10c75c264d33e8a5d65cbb944c897e9d7d0211209e2c7860cf7e011aac"
+    },
+    {
+      "path": "runtime/08_MODEL_EXECUTION_v3_5.yaml",
+      "bytes": 25055,
+      "sha256": "c6411b47497fb91e7e28682fbd03785cf45c0b3d77096386861a4cd167e20f94"
+    },
+    {
+      "path": "runtime/09_FAILURE_BOUNDARIES_v3_5.md",
+      "bytes": 12647,
+      "sha256": "9f109b86ccb18abc9588c4658b658cb06a170f2cc878419e3e9cf42698b786fc"
+    },
+    {
+      "path": "runtime/AGENTS.md",
+      "bytes": 14089,
+      "sha256": "80b4ed7bae4076530cee533dcc221158a8e8e84c163ca4784830975d015ad192"
+    },
+    {
+      "path": "runtime/PORTABLE_PROJECT_INSTRUCTIONS.md",
+      "bytes": 15522,
+      "sha256": "6fdcb922cf0707b9f15aed585588e61480660180d7c32ba5f96fdf0dab7e9013"
+    },
+    {
+      "path": "runtime/README.md",
+      "bytes": 10548,
+      "sha256": "2b1035cf17c1e607b23fa51ed52bdcfbc208a73bf850e54a8d3c0e0c8bb1acbf"
+    },
+    {
+      "path": "runtime/module_catalog_v3_5.yaml",
+      "bytes": 23230,
+      "sha256": "35bfe0c2c2ffc9a30cb7cc57b3f4e17de76b11454a50a461d23432d4ee7149f8"
+    },
+    {
+      "path": "runtime/modules_v3_5/14_institutional_political_einordnung_and_strategic_assessment.yaml",
+      "bytes": 63771,
+      "sha256": "80034283724e9e7d4ce698785927358883657ac322d7c607558560e09ce23e60"
+    },
+    {
+      "path": "runtime/modules_v3_5/15_knowledge_capture_and_method_learning.yaml",
+      "bytes": 18064,
+      "sha256": "72031e380d3771b9e1c8f561def3fd763efc3b1f149014047b9c51bad64045b4"
+    },
+    {
+      "path": "runtime/presets_v3_5.yaml",
+      "bytes": 3649,
+      "sha256": "ab9559315579a8ebf101896998dc1fb57549ba092a2ed2e6f26ae1395a5fd464"
+    },
+    {
+      "path": "runtime/presets_v3_5/newsletter/NEWSLETTER_PROMPT_v3_5.md",
+      "bytes": 3220,
+      "sha256": "260b1bbbbae2bddca4d424ec71204b733afe5b9c4fed17bab7329cbebdd68e3c"
+    },
+    {
+      "path": "runtime/presets_v3_5/newsletter/NEWSLETTER_STYLE_AND_QA_v3_5.yaml",
+      "bytes": 6165,
+      "sha256": "65103c6a53aed26834eb65b2bb469da2ae2d6e3aa5cad4177d9913d8b4265a75"
+    },
+    {
+      "path": "runtime/runtime_manifest.yaml",
+      "bytes": 19228,
+      "sha256": "17b6303aa02b3795c71833b9bd31f4218ca8b9a551f687d7b72ed5b0f12eb80e"
+    },
+    {
+      "path": "runtime/schemas_v3_5/chain_component_selection_schema.yaml",
+      "bytes": 8939,
+      "sha256": "5208f575ec5ee1213b36c6e505d9ba181481fed45359d3fa6653d98135ee75a3"
+    },
+    {
+      "path": "runtime/schemas_v3_5/chain_design_readout_schema.yaml",
+      "bytes": 28757,
+      "sha256": "0343779a26b8094c355ec13849ddd16bc99caf07f05eeda67892d218cb4f0514"
+    },
+    {
+      "path": "runtime/schemas_v3_5/context_preflight_schema.yaml",
+      "bytes": 10022,
+      "sha256": "bedb64966b211a96901582deb97be774aef7e7244580c15b449ed11a1990b149"
+    },
+    {
+      "path": "runtime/schemas_v3_5/execution_shape_selection_schema.yaml",
+      "bytes": 4820,
+      "sha256": "316fc264b58643fa1dca5b8bd089437f343380920cdf710a57d00a0ce594be8f"
+    },
+    {
+      "path": "runtime/schemas_v3_5/operator_artifact_contract_schema.yaml",
+      "bytes": 32324,
+      "sha256": "77c8c4bb9a169d8f44caba5fd928cd500a3b8cca053e9d00bdaca54c90cf9c75"
+    },
+    {
+      "path": "runtime/schemas_v3_5/stage_dependency_graph_schema.yaml",
+      "bytes": 8678,
+      "sha256": "9476ca1c6e533e77746c86a196b9505a2f8da7938a46ef551c057983156906d4"
+    },
+    {
+      "path": "runtime/source-preservation.md",
+      "bytes": 8587,
+      "sha256": "e976215927fceec4fb2e33abe00ae532205f04d1dbff814a131bd536d64919f2"
+    },
+    {
+      "path": "runtime/stop-slop-main/CHANGELOG.md",
+      "bytes": 512,
+      "sha256": "70eba6875f7fc4da682cf3405aae4a583f5f2f837f547905465cb9e8a24a73a9"
+    },
+    {
+      "path": "runtime/stop-slop-main/LICENSE",
+      "bytes": 1091,
+      "sha256": "925f992b0633c0ec4c8dacd9f424b062f3cf8574ccf5a7c3bd4a31bd02c730e6"
+    },
+    {
+      "path": "runtime/stop-slop-main/README.md",
+      "bytes": 972,
+      "sha256": "abb9fa5c95af2261508c1708ccc5109ee5cfb211a681b006e393daa6a796bfd9"
+    },
+    {
+      "path": "runtime/stop-slop-main/SKILL.md",
+      "bytes": 6851,
+      "sha256": "55b3e29696b47ef3ebcaf187ddfd570eb6cc1ba2c6c24585ef18d321190509a6"
+    },
+    {
+      "path": "runtime/stop-slop-main/UPSTREAM_NOTICES.md",
+      "bytes": 553,
+      "sha256": "37189e2b1cffc2de1a1fcd128a69bb5e0147591ae1a7a7d44f773865dff36d0f"
+    },
+    {
+      "path": "runtime/stop-slop-main/references/examples.md",
+      "bytes": 981,
+      "sha256": "8dd8d2b2839090797f0d1bb402b9585ae8fb3f4598c8f2f72549cd2571310a5a"
+    },
+    {
+      "path": "runtime/stop-slop-main/references/narrative-preservation.md",
+      "bytes": 1731,
+      "sha256": "e6c6bd433c4f10e23428cce44682539f31406888605dfaac773923c4327d4aa7"
+    },
+    {
+      "path": "runtime/stop-slop-main/references/patterns.md",
+      "bytes": 2352,
+      "sha256": "dbe4d630f81e8e6f7d2048ace0b467298c24b078ca8fef25d9de9f9800a17949"
+    },
+    {
+      "path": "skills/prompt-maker-editorial/SKILL.md",
+      "bytes": 4501,
+      "sha256": "8130cfb460f0779dce857d66f508f09f2941d25bea3257d5eb980e268433f0f3"
+    },
+    {
+      "path": "skills/prompt-maker-editorial/agents/openai.yaml",
+      "bytes": 287,
+      "sha256": "1acd239b6edf7b6f51c79dbdb6ce8b3c7db2cf14e62f21bc4bac8adf06357460"
+    },
+    {
+      "path": "skills/prompt-maker-editorial/references/editorial-contract.md",
+      "bytes": 12689,
+      "sha256": "3c99e92ddc694a2dac940959f0c9d2029e295543bc6f94ee4d2c9993e52033b5"
+    },
+    {
+      "path": "skills/prompt-maker-editorial/scripts/editorial_checks.py",
+      "bytes": 10076,
+      "sha256": "9d35654fb20605af8b015d68d9adb300995b0fd90d4cc116fb0ad51f5511da99"
+    },
+    {
+      "path": "skills/prompt-maker-knowledge/SKILL.md",
+      "bytes": 5798,
+      "sha256": "3d3b532df68c8ea72beef2f3fb306a17616f2f8bb7cf35b12ec14b17eb1a909b"
+    },
+    {
+      "path": "skills/prompt-maker-knowledge/agents/openai.yaml",
+      "bytes": 310,
+      "sha256": "c575f24367840967384b21e330eea50d51d88eadc427ccfcadfcb3c81394019b"
+    },
+    {
+      "path": "skills/prompt-maker-knowledge/references/obsidian-view.md",
+      "bytes": 5817,
+      "sha256": "68fba374ee95c421090ea063dfa499d192dc00af94f9c0b6abe6d36ccfa90454"
+    },
+    {
+      "path": "skills/prompt-maker-knowledge/references/okf-contract.md",
+      "bytes": 26870,
+      "sha256": "3dc46e049f3de9ec96dacd0f84ca6dea39439aba488c02d9061a6d70232743f1"
+    },
+    {
+      "path": "skills/prompt-maker-knowledge/references/operations.md",
+      "bytes": 11858,
+      "sha256": "3d3276ee3760c5c6fec1584cdf4e044a928cffd51f36a8a32e56dfb7a92dae2c"
+    },
+    {
+      "path": "skills/prompt-maker-knowledge/references/quartz-view.md",
+      "bytes": 5786,
+      "sha256": "7a3e5d45a2c4f69333c5f48d69d39958418c097d0baae623776e5ba6ab968f93"
+    },
+    {
+      "path": "skills/prompt-maker-knowledge/references/tome-attribution.md",
+      "bytes": 2431,
+      "sha256": "61d7c2af7cfac51504ec1ee07973e72bea5482c8a40bd69b4da704b3612419f2"
+    },
+    {
+      "path": "skills/prompt-maker-knowledge/references/wiki-commands.md",
+      "bytes": 7470,
+      "sha256": "4b76c46f7edead9f11c9a3e08cab037afa817c11039e1156e8050ef2a890e446"
+    },
+    {
+      "path": "skills/prompt-maker-knowledge/references/wiki-selection.md",
+      "bytes": 5033,
+      "sha256": "937e42807ad1726bd5bc89954e40c7af0cfd52e16ecbac7ba2e85e83f106decb"
+    },
+    {
+      "path": "skills/prompt-maker-knowledge/scripts/knowledge_tools.py",
+      "bytes": 16968,
+      "sha256": "105c264bf3e16bb2e10f62290040f69e2b9205be45f85c5715438f8224239e05"
+    },
+    {
+      "path": "skills/prompt-maker-research/SKILL.md",
+      "bytes": 5780,
+      "sha256": "1cb60070956ac1ae90e5a5274d62fb2310a66f01b0f340aef360be8ff285e0a4"
+    },
+    {
+      "path": "skills/prompt-maker-research/agents/openai.yaml",
+      "bytes": 273,
+      "sha256": "42a68f4c67795169fdad768bb06bcab1cdcefc0079c4786fd30040ea5cd9b141"
+    },
+    {
+      "path": "skills/prompt-maker-research/references/record-format.md",
+      "bytes": 8210,
+      "sha256": "f343cb17e2f9a474fdad6df1f2bcdd70bf1d954c04d688914bb762a93f4f4338"
+    },
+    {
+      "path": "skills/prompt-maker-research/references/research-contract.md",
+      "bytes": 11275,
+      "sha256": "255727a50ae8d48c229a7d8b0cfa199c1e892168317cd4010c7cfb0722123c8d"
+    },
+    {
+      "path": "skills/prompt-maker-research/scripts/open_links.py",
+      "bytes": 8735,
+      "sha256": "cc176dee56a463e3236dd1f2dd13d3df661d5eb7b31235187f72027f375b35e8"
+    },
+    {
+      "path": "skills/prompt-maker-research/scripts/research_records.py",
+      "bytes": 14820,
+      "sha256": "d59c14598e3dbe15856e1487d37ef1c0b60a003f570948cbff61b2c7fb405bee"
+    },
+    {
+      "path": "skills/prompt-maker-review/LICENSE",
+      "bytes": 1068,
+      "sha256": "871b3c6c64e030c0647ca33543716bdae9511ae2d6a85d6f4ce63783bab52c8f"
+    },
+    {
+      "path": "skills/prompt-maker-review/SKILL.md",
+      "bytes": 8984,
+      "sha256": "61d817efc7f46aadd2241a678a0b52386a0a78d1da043d983bd9e4d847a5b88e"
+    },
+    {
+      "path": "skills/prompt-maker-review/UPSTREAM_NOTICES.md",
+      "bytes": 2538,
+      "sha256": "7b5744b13962b8366c5ef313dc76f5c89d4de86056455a33c64f4b12cbf227eb"
+    },
+    {
+      "path": "skills/prompt-maker-review/agents/openai.yaml",
+      "bytes": 305,
+      "sha256": "b2d47e11b98021638a8933a5ed8c804400b48d8b74d008815b81f241aae5548c"
+    },
+    {
+      "path": "skills/prompt-maker-review/assets/foundation.css",
+      "bytes": 4451,
+      "sha256": "78c0ebcd80734ff242555be3c5cfaba9a5914a6f009e1ab8ef7343f2e722d773"
+    },
+    {
+      "path": "skills/prompt-maker-review/assets/interactions.js",
+      "bytes": 6853,
+      "sha256": "2f1332accb5f55a538942e96d8aa1424f10bec489168624ab879e9237cf02691"
+    },
+    {
+      "path": "skills/prompt-maker-review/assets/reading.css",
+      "bytes": 4160,
+      "sha256": "f26611bf32f0dbdf8b668312ea70a522e4123d0b67d5bb00b72e3b099db1ac4a"
+    },
+    {
+      "path": "skills/prompt-maker-review/examples/console.json",
+      "bytes": 13025,
+      "sha256": "a3d10e5d736d06d942f252d3ee948b650e594e2748a5dc47291f6ee713fae4ff"
+    },
+    {
+      "path": "skills/prompt-maker-review/references/interface-guidance.md",
+      "bytes": 6637,
+      "sha256": "d7131c75dee70d499fc8239f7fb83e3025ca12c699e79665937a99422ff648c2"
+    },
+    {
+      "path": "skills/prompt-maker-review/references/reading-views.md",
+      "bytes": 15693,
+      "sha256": "e9f1a9853d0fa263b03030ae83f1a8b66e3477049a51c18c08bc05d268d93f40"
+    },
+    {
+      "path": "skills/prompt-maker-review/scripts/render.py",
+      "bytes": 84204,
+      "sha256": "c2e9000ad5bd994f5ebab8fbafae0d7d8f9b33df9aa35425217e85b168c8679a"
+    },
+    {
+      "path": "skills/prompt-maker-review/scripts/workflow_actions.py",
+      "bytes": 32159,
+      "sha256": "5a1ef985a3922e23842765e029ee4bcb6329ee9d3fab3cca4bb45c8a7817dd30"
+    },
+    {
+      "path": "skills/prompt-maker/SKILL.md",
+      "bytes": 10035,
+      "sha256": "a11d1afbc623f84b9f81bfd3ea330006c4f3a23e7877767ffb552ef56258bf37"
+    },
+    {
+      "path": "skills/prompt-maker/agents/openai.yaml",
+      "bytes": 265,
+      "sha256": "0a5501785954f68b001c38a21b32fbea9b532cd7d54f4bbc53e97be1c24b0ffc"
+    },
+    {
+      "path": "skills/prompt-maker/references/lifecycle.md",
+      "bytes": 15411,
+      "sha256": "311d8339fb604e173fdf1068b6723f62e75ae9e443c86322226a5cdee8d59e75"
+    }
+  ]
+}

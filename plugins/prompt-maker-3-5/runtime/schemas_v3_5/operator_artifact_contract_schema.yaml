@@ -1,0 +1,441 @@
+operator_artifact_contract_schema:
+  schema_version: 3.5.0
+  purpose: Govern the complete operator console and faithful HTML reading views of intermediate working files without creating another method, state, or approval system.
+  applies_to:
+    single_prompt_operator.html:
+      execution_shape: governed_one_prompt
+      stage_count: one_execution_stage_with_embedded_authority_preflight
+    prompt_chain_operator.html:
+      execution_shape: compact_workflow_or_full_chain
+      stage_count: approved_design
+    <source-stem>.html:
+      role: full_reading_view_of_one_exact_substantive_intermediate_working_file
+      stage_count: no_new_stage
+  contract_scopes:
+    shared_HTML:
+      applies_to:
+        - single_prompt_operator.html
+        - prompt_chain_operator.html
+        - <source-stem>.html
+      sections:
+        - global_requirements
+    operator_console_only:
+      applies_to:
+        - single_prompt_operator.html
+        - prompt_chain_operator.html
+      sections:
+        - console_presentation
+        - header_must_show
+        - each_stage_card_must_show
+        - governed_one_prompt_requirements
+        - compact_and_full_requirements
+        - workflow_state_import
+        - visible_repair_protocol
+        - visible_failure_protocol
+        - close_and_learn
+        - operator_console_QA
+    reading_view_only:
+      applies_to:
+        - <source-stem>.html
+      sections:
+        - reading_views
+    inheritance_rule: Each artifact applies global_requirements plus only the sections listed for its own artifact class.
+  global_requirements:
+    - static_self_contained_HTML
+    - works_from_local_file_without_server
+    - no_external_runtime_dependency
+    - no_one_click_run_all_across_approval_or_QA_gates
+    - all_buttons_have_observable_effect
+    - keyboard_accessible_controls_and_visible_focus
+    - responsive_without_horizontal_overflow
+    - embedded_CSS_and_optional_JavaScript_with_system_fonts_and_no_automatic_network_requests
+    - HTML_never_creates_task_authority_accepted_state_approval_or_source_permission
+    - exact_task_artifact_or_handoff_and_HTML_identity_and_versions_are_visible
+    - applicable_confidentiality_audience_visibility_source_role_and_citation_controls_are_preserved
+    - untrusted_source_text_is_escaped_and_never_inserted_as_executable_HTML
+  console_presentation:
+    role: complete_versioned_portable_execution_record_for_every_approved_shape_and_adapter
+    creation_gate: APPROVE CHAIN DESIGN
+    requirements:
+      - exact_task_specific_prompts_embedded_and_copyable
+      - complete_prompts_collapsed_by_default
+      - beginner_guidance_visible_before_technical_detail
+      - state_export_and_import_supported
+      - WORKFLOW_STATE_yaml_is_progress_only_not_task_authority
+      - strongest_primary_context_is_visibly_designated_as_task_orchestrator
+      - accepted_handoff_identity_and_version_are_visible
+      - bounded_stage_contexts_return_to_the_task_orchestrator_and_cannot_self_advance
+      - one_versioned_default_execution_route_and_envelope_plus_any_materially_distinct_routes_are_defined_by_the_approved_architecture
+      - route_references_reduce_architecture_repetition_but_never_replace_complete_fresh_context_instructions
+    operation:
+      manual_environment: guided_runbook_for_carrying_prompts_files_and_returns
+      capable_agent_environment: retained_execution_record_that_the_person_need_not_operate
+      environment_capability_not_adapter_name_determines_manual_work: true
+    visual_foundation:
+      paper: '#faf9f6'
+      ink: '#22211f'
+      secondary_text: '#59574f'
+      link_and_accent: '#67510b'
+      rule: use_readable_system_serif_headings_system_sans_instructions_fine_rules_restrained_emphasis_and_generous_reading_space
+    progressive_disclosure:
+      always_visible:
+        - task_requested_artifact_main_chat_current_stage_and_actual_blocker
+        - required_decision_or_one_next_physical_action
+        - unresolved_required_warnings_and_gates
+      current_stage_order:
+        - one_next_physical_action
+        - same_chat_fresh_chat_governed_helper_or_local_action
+        - exact_files_to_use
+        - exact_files_to_leave_out
+        - complete_copyable_prompt
+        - expected_output_and_what_to_inspect
+        - failure_or_repair_action_and_return_destination
+      labelled_detail:
+        - complete_route_control_and_model_profile_instructions
+        - instruction_coverage
+        - accepted_versions_dependencies_evidence_and_validators
+      review_link_rule: link_existing_exact_reading_views_only_when_applicable_under_reading_views_never_invent_pages_for_short_shapes
+  header_must_show:
+    - product_or_task_name
+    - execution_shape
+    - environment_route
+    - final_requested_artifact
+    - current_stage_and_gate
+    - designated_task_orchestrator
+    - current_accepted_handoff_versions_and_dependency_frontier
+    - knowledge_setup_and_selected_reuse_metadata_only_when_wiki_integration_or_actual_reuse_applies_no_Lean_default_wiki_panel
+    - applicable_instruction_owner_coverage_using_context_preflight_owner_version_carriage_and_completeness_fields_shared_once_and_expanded_for_fresh_packets
+    - observable_completion_definition_sufficient_checks_authorized_actions_and_actual_stop_conditions
+    - material_completion_conditions_distinguish_mechanical_checks_expert_review_and_human_approval_with_version_bound_evidence_and_validator
+    - plain_language_statement_that_slash_labels_are_not_native_commands
+  each_stage_card_must_show:
+    - stage_id_and_plain_language_purpose
+    - one_next_physical_action
+    - same_chat_fresh_chat_or_governed_helper
+    - plain_language_reason_for_context_boundary
+    - exact_files_to_use_or_upload
+    - exact_files_to_exclude
+    - recommended_model_and_effort
+    - reason_for_model_floor
+    - inherited_default_route_or_explicit_execution_route_and_envelope_reference
+    - selected_model_or_capability_and_capability_role
+    - portable_effort_band
+    - observed_platform_effort_label_and_setting_status
+    - advisory_or_required_materiality_for_model_effort_tool_and_context_controls_and_authority_or_reason_for_each_required_control
+    - exact_operator_selection_action_when_the_setting_status_requires_it
+    - common_instructions_selected_model_profile_instructions_and_task_specific_instructions_once_each_inside_every_fresh_or_delegated_prompt
+    - sufficient_permitted_fallback_and_escalation_condition
+    - subagent_or_helper_role_and_validation_owner_when_used
+    - semantic_owner_and_task_orchestrator_return_destination
+    - accepted_parent_artifact_identities_and_versions
+    - complete_copyable_prompt
+    - expected_output_filename_and_type
+    - output_version_and_superseded_version_when_any
+    - optional_material_delta_extension_when_material_meaning_changes
+    - validation_receipt_id_hash_and_version_for_every_accepted_output
+    - output_must_be_downloadable_when_environment_supports_it
+    - pass_indicators
+    - fail_indicators
+    - blocking_approval_or_QA_condition
+    - repair_action
+    - local_repair_or_upstream_semantic_owner_route
+    - affected_descendants_to_revalidate_and_reuse_basis_for_unaffected_work
+    - next_action_after_pass
+  governed_one_prompt_requirements:
+    - first_prompt_section_checks_task_authority_latest_update_source_roles_exclusions_final_reader_language_format_citation_visibility_and_confidentiality
+    - stop_before_drafting_on_material_conflict_or_missing_controlling_source
+    - source_factual_style_surface_StopSlop_and_final_QA_controls_remain_binding
+    - final_output_is_the_real_requested_artifact_not_an_intermediate_handoff
+  compact_and_full_requirements:
+    - Prompt_00_is_first_runnable_stage
+    - Prompt_01_and_later_are_visibly_locked_until_APPROVE_PROMPT_00
+    - every_handoff_names_authorized_parents_and_prohibited_context
+    - every_stage_return_names_the_task_orchestrator_destination
+    - no_bounded_stage_context_can_accept_its_own_material_change_or_advance_the_wider_workflow
+    - context_preflight_and_dependency_status_are_visible_when_triggered
+    - ordinary_default_route_inheritance_unlocks_after_a_proportional_same_route_sufficiency_check
+    - material_route_substitution_unlocks_only_when_every_execution_envelope_field_holds_and_full_context_preflight_passes
+    - primary_chat_succession_is_operator_designated_and_requires_original_authority_and_accepted_handoff_lineage_revalidation
+    - parallel_controls_unlock_only_graph_independent_stages
+    - final_render_is_locked_until_all_blocking_QA_passes
+  action_consistency:
+    purpose: Check one proposed action against declared prerequisites before presenting it as available.
+    structured_record: operator.workflow_record
+    record_version: prompt-maker-actions-1
+    declarations: [task_id, execution_shape, design, control, execution_scope, nodes, gates, receipts, defects, changes]
+    action: stage.proposed_action or stage.continuation.proposed_action
+    bind: [kind, target_stage_id, actor, subject, inputs]
+    identity: Require the exact id and version and match any recorded hash. Check receipt origin, owner and scope.
+    validation_basis: Match input_versions to the reviewed inputs, check_kind to the named validator and validity to current.
+    output_acceptance: >-
+      A gate declared in its own producer's required_gates and naming that output identity defaults to
+      scope output_acceptance. Check its exact current subject and approval for direct and transitive
+      consumers, including when a parent validation receipt exists. A stale gate or approval cannot be skipped
+      because a descendant's own bytes are unchanged. Gates declared against another subject remain explicit
+      requirements of their declaring node. Set scope stage_action for permission specific to an earlier
+      action that must not propagate as output acceptance. These declarations describe existing decisions
+      and add no approval requirement. Candidate validation, correction and a request for its own decision
+      retain the existing exemption from that decision while checking their other prerequisites.
+      The reserved APPROVE_PROMPT_00 prerequisite for later substantive stages applies regardless of gate scope.
+    presentation_repair_inputs: >-
+      Bind repair_presentation to the exact target subject and the node's recorded inputs, with no additions,
+      omissions or substitutions. The subject identifies the working file being presented. The recorded inputs
+      preserve its source basis even for a historical version. Presentation recovery still checks its own
+      authority, conditions, producer, defect and budget. It does not execute the substantive stage or require
+      unrelated substantive approvals or current-parent acceptance. A missing companion creates no new gate.
+    open_defects: >-
+      Declare unresolved defects, with prior attempts. Preserve closed history in the existing repair record.
+      A fresh run cannot disguise a failed retry. A request for approval does not require the approval it seeks.
+      Check every other prerequisite before asking. Check or correct the exact candidate before its own approval.
+    enforcement: >-
+      Check every structured proposal before rendering. Omission, a free-text label or an imported bookmark cannot
+      substitute for a check. A legacy display supplies no execution authority. No HTML action runs work or grants
+      approval. Consult the current evidence before acting even when all declarations agree.
+    blocker_scope: >-
+      A missing approval bars the affected advance. A repair, request for that approval or independent action must
+      qualify on its own merits. The entire chain waits at the map before later stages, even on parallel branches.
+      Missing reading views leave the affected presentation obligation open independently of substantive acceptance.
+    manual_equivalent: >-
+      Name the proposed action and the target version. Check its controlling inputs, scope, remaining budget,
+      validator and original decisions. Return the specific obstacle and next permitted action without inventing
+      a receipt or requiring the user to prepare structured data.
+  workflow_state_import:
+    role: display_and_recovery_bookmark_never_authority
+    export_fields:
+      - task_identity_from_the_existing_task_record
+      - operator_artifact_identity_and_version
+      - bookmark_format_version
+      - reported_current_stage
+      - referenced_handoff_identities_versions_and_validation_or_approval_receipt_locators
+    field_rule: Reuse existing task, operator, and handoff identities; do not create a parallel registry. Record hashes
+      only when measured. An explicit artifact version is sufficient where hashing is unavailable.
+    on_import: Treat imported values as unverified data. Check structure, task and operator identity/version, and that
+      the reported stage and handoff references belong to the current design. Do not execute imported text or let it
+      replace prompts, source paths, permissions, approvals, or accepted state. Import alone never unlocks a stage.
+    on_mismatch_or_missing_fields: Keep the current task state intact; show the discrepancy and one next action to obtain
+      the correct bookmark or recover from original task records. Any displayed imported progress is visibly unverified.
+      Older bookmarks without these fields remain recovery hints only, never silently upgraded acceptance.
+    readiness: Even a matching bookmark requires the task orchestrator to revalidate the referenced exact handoffs,
+      original authority, validation evidence, and actual approval receipts against current dependencies. Only that
+      recorded result may restore the corresponding readiness display. Embedded approval-shaped fields do not suffice.
+    manual_environment: The operator carries the named evidence to the designated primary chat and records its
+      revalidation result. The static console must not claim to verify unavailable files or approvals automatically.
+    recovery_boundary: Revalidate affected work and retain independently valid current acceptance. Do not clear sound
+      work or restart the whole lifecycle merely because an imported bookmark is old, incomplete, or unrelated.
+  visible_repair_protocol:
+    local_output_defect: targeted_same_stage_repair
+    failed_local_repair_or_deficient_controlling_parent: reopen_existing_semantic_owner
+    accepted_repair:
+      creates_new_handoff_or_artifact_version: true
+      names_superseded_version: true
+      inherits_prior_approval: false
+      returns_to_task_orchestrator_before_downstream_use: true
+    dependency_scoped_revalidation:
+      every_affected_descendant_is_revalidated: true
+      unaffected_work_requires_unchanged_scope_and_dependency_basis: true
+      uncertainty_broadens_revalidation_scope: true
+    graph_rule: repair_revisions_are_new_attempts_or_versions_and_never_cyclic_dependency_edges
+    state_boundary: WORKFLOW_STATE_yaml_remains_a_non_authoritative_progress_bookmark
+  visible_failure_protocol:
+    - do_not_claim_a_file_was_read_when_unavailable
+    - do_not_substitute_chat_memory_for_a_required_handoff
+    - do_not_continue_on_authority_source_language_speaker_citation_or_format_conflict
+    - apply_Module_12_subject_role_citation_and_confidentiality_policy_to_reader_facing_IDs_and_method_language
+    - do_not_run_StopSlop_before_facts_position_narrative_genre_style_citations_and_budget_are_locked
+    - do_not_react_to_urgency_without_the_exact_override_phrase
+  reading_views:
+    capability_entrypoint: ../../skills/prompt-maker-review/SKILL.md
+    source_of_truth: exact_existing_working_file_version_status_sources_and_applicable_acceptance_record
+    role: same_substantive_intermediate_file_presented_readably_for_humans_never_an_extra_final_recipient_deliverable
+    contract_inheritance: global_requirements_and_reading_views_only_never_operator_console_only_sections
+    applicability:
+      automatic_by_shape:
+        full_chain: true
+        compact_workflow: false
+        governed_one_prompt: false
+      unselected_shape: defer_automatic_companions
+      explicit_full_chain_request: establishes_applicability_without_early_formal_shape_selection
+      when_full_chain_selected: pair_exact_existing_intermediate_versions_then_new_deliveries
+      when_switched_to_shorter_shape: preserve_historical_pairs_and_stop_automatic_new_companions
+      explicit_individual_file_request: bounded_visualization_under_the_same_fidelity_safety_and_authority_rules
+      individual_request_activates_workflow_default: false
+      choose_longer_shape_to_activate_HTML: forbidden
+      automatic_stage_status_pages_for_any_shape: false
+      package_rule: same_applicability_in_Plugin_and_Lean_full_chain_is_not_the_retired_Full_distribution
+    coverage:
+      inventory_owner: existing_output_files_returned_artifacts_and_QA_handoff_record_not_a_new_registry
+      classify_by: substantive_content_and_human_oversight_need_not_filename_extension_or_stage_whitelist
+      required: every_created_or_materially_revised_substantive_intermediate_file_including_multiple_files_from_one_stage
+      included_families:
+        - finalized_task_understanding_and_existing_component_or_design_records
+        - task_authority_source_maps_product_contracts_and_commissioning_profiles
+        - every_theory_institutional_or_task_specific_lens_file
+        - research_boundary_plans_extractions_comparisons_evidence_maps_and_syntheses
+        - political_analysis_inference_registers_narrative_spines_and_positioning_options
+        - style_source_and_outline_files_working_drafts_and_substantive_QA_or_repair_findings
+        - enabled_substantive_knowledge_proposals_and_approved_stage_outputs
+        - substantive_findings_or_decisions_inside_logs_JSON_or_other_mixed_files
+      utility_only_files: no_automatic_standalone_view_for_machine_only_checksums_logs_manifests_scripts_or_cache
+      raw_external_sources: preserve_originals_under_source_preservation_not_silently_rewrite_as_working_outputs
+      final_document: retain_requested_format_and_render_checks_no_automatic_extra_recipient_HTML_edition
+      no_manufactured_working_files_or_stages: true
+    state_and_execution_boundary:
+      workflow_state_import_or_export: forbidden
+      WORKFLOW_STATE_yaml_read_write_or_update: forbidden
+      executable_stage_prompt_or_complete_effective_packet: not_inherited_from_the_console_contract_but_preserve_it_as_source_content_when_the_working_file_itself_contains_it
+      route_envelope_or_instruction_coverage_detail: source_content_only_never_executable_state
+      authoritative_handoff_or_operator_replacement: forbidden
+      authority_acceptance_and_source_permission_from_HTML: forbidden
+    timing:
+      condition: applicability_holds_and_exact_working_file_version_has_been_written_and_is_readable
+      normal_checkpoint: pair_each_eligible_file_when_shared_at_its_normal_delivery_checkpoint
+      completed_file_delivered_during_stage: pair_now_without_waiting_for_stage_or_task_completion
+      task_understanding: candidate_only_after_FINALIZE_TASK_UNDERSTANDING_then_apply_shape_condition
+      pre_freeze_exception: explicitly_requested_bounded_single_identified_source_note_only_when_full_chain_applies_or_its_individual_view_is_explicitly_requested
+      pre_freeze_exception_authorizes: no_task_understanding_freeze_cross_source_synthesis_chain_design_execution_console_or_extra_planning_files
+      exploratory_conversation_autosaves_tool_calls_and_gates_without_substantive_file: chat_update_only_no_manufactured_HTML
+      status_only_source_reissue: new_exact_source_version_and_companion_no_inherited_approval
+    required_content:
+      - complete_substantive_source_content_including_appendices_table_rows_footnotes_dates_numbers_quotations_dissent_open_points_and_qualifications
+      - human_labels_that_explain_structured_values_and_their_relationships_without_replacing_the_source_meaning
+      - source_roles_claim_to_source_links_scope_temporal_and_institutional_status_in_context
+      - exact_source_filename_identity_version_actual_status_and_reading_revision_visible_in_document_and_print
+      - measured_hash_when_available_otherwise_truthful_verification_basis_without_invented_measurement
+      - substantive_check_evidence_and_unperformed_or_unresolved_checks_when_present_in_the_source
+    fidelity:
+      read_complete_source_first: true
+      coverage_map: source_section_or_passage_to_HTML_section_or_anchor_in_existing_production_or_QA_record
+      summary_raw_Markdown_dump_source_link_hidden_JSON_or_recovery_appendix_alone_satisfies: false
+      optional_orientation: supplementary_never_replaces_complete_reading_content
+      explanatory_composition: >-
+        Present the complete substantive meaning in connected plain language appropriate to the human reader.
+        Explain structured labels and their relationships; copying every key or merely replacing underscores
+        with spaces is not an explanation. Preserve protected quotations, quantities, dates, identities,
+        operative commands and each actual evidence or acceptance state. Rewording a role label must not
+        promote material into verified fact, official position or approval.
+      reading_hierarchy: >-
+        Lead with what the file establishes or proposes, its task application and material limits. Put routine
+        execution identifiers and verification detail in subordinate reference notes, while retaining exact
+        source identity and keeping material uncertainty, conditions and dependencies beside the meaning they limit.
+        Explain the full substantive file; an overview followed only by unexplained technical data is insufficient.
+      structured_values: preserve_nested_arrays_inherited_scope_and_false_zero_null_missing_unverified_distinctions
+      relationships: preserve_claim_source_qualification_parent_child_and_disagreement_relationships
+      institutional_boundary: attributed_statement_analyst_interpretation_and_missing_or_contested_evidence_remain_distinct
+      visuals: only_source_supported_relationships_with_any_illustrative_inference_labelled
+      meaning_changing_labels_reordering_or_visuals: remove_or_route_to_existing_semantic_owner_and_bind_repaired_source_version
+      format_coverage: preserve_substantive_text_hierarchy_lists_tables_notes_and_meaningful_images_in_eligible_non_Markdown_working_files
+      partial_view_labelled_complete: forbidden
+    visibility:
+      default: internal_working
+      rule: inherit_a_stricter_applicable_classification_and_never_widen_audience_because_the_copy_is_HTML
+    versioning:
+      filename_pattern: <source-stem>.html
+      source_version_and_reading_revision_required: true
+      source_version_suffix: retain_if_present_in_source_stem
+      location: existing_authorized_task_version_reading_bundle_with_collision_safe_source_and_revision_directories
+      delivered_path_immutable: true
+      HTML_only_repair: new_reading_revision_directory_bound_to_same_exact_source_preserve_earlier_pair_and_delivered_links
+      changed_source_or_status: new_source_version_directory_and_bound_companion_no_inherited_approval
+      distinct_same_stem_sources: separate_identity_directories_never_silent_original_rename_or_overwrite
+      same_basename_equivalent_exports: may_share_complete_HTML_only_when_both_exact_source_versions_and_render_specific_differences_are_bound
+      different_basename_exports: each_requires_its_own_matching_HTML_even_when_complete_content_is_reused
+      already_HTML_source: fulfils_rule_if_it_meets_the_contract_otherwise_same_name_derivative_in_separate_immutable_reading_path
+      chaptered_source: same_name_HTML_entry_with_substantive_content_and_complete_linked_chapters_inside_same_bundle
+      exact_source_copy: permitted_only_with_preservation_copy_authority_bind_original_authority_and_verified_copy_identity
+      mutable_current_shortcut: labelled_mutable_never_used_as_evidence_bound_delivery_link
+      earlier_3_8_0_pages: preserve_as_historical_outputs_do_not_rename_or_rewrite
+    feedback:
+      destination: existing_ChatGPT_or_Codex_conversation_only
+      forms_comment_collectors_copy_feedback_packets_approval_widgets_and_submission_paths: forbidden
+      section_anchors: permitted_to_identify_a_passage_when_commenting_in_chat
+      later_chat_feedback: existing_source_version_repair_acceptance_and_dependency_rules
+    implementation:
+      preferred_route: source_aware_direct_composition_using_bundled_Visual_Explainer_guidance_and_native_semantic_HTML
+      universal_block_schema_or_rendering_engine: not_required
+      optional_basic_Markdown_fallback: may_preserve_complete_basic_content_but_is_not_proof_of_visual_explanation_or_semantic_fidelity
+      field_dump_fallback_status: outstanding_presentation_repair_when_the_reader_must_decode_the_schema_to_understand_the_file
+      native_headings_prose_lists_tables_links_and_details_preferred: true
+      core_content_readable_without_JavaScript: true
+      source_language_and_requested_language: preserved_in_complete_content_and_interface_including_RTL_when_applicable
+      untrusted_source_text: escaped_literal_text_never_executable_HTML
+      allowed_local_link_root: explicit_already_authorized_task_version_reading_bundle
+      local_link_check: normalize_decode_and_resolve_reject_traversal_junction_symlink_escape_and_out_of_root_targets
+      analytics_submissions_remote_images_fonts_scripts_and_private_source_uploads: forbidden
+      unsafe_source_links: retain_source_text_and_truthfully_explain_link_availability_never_execute
+      responsive_tables: preserve_programmatic_column_header_cell_associations_never_hide_only_headers_with_display_none
+      print: source_identity_version_hash_when_measured_and_reading_revision_visible_with_disclosures_closed_without_orphan_footer
+      live_wiki: viewing_or_copying_a_note_never_authorizes_HTML_write_include_exact_live_mutation_in_existing_knowledge_proposal_if_requested
+    continuation:
+      adds_pause_or_substantive_dependency: false
+      missing_or_failed_HTML: record_precise_outstanding_presentation_failure_repair_when_possible_and_continue_otherwise_authorized_downstream_work
+      missing_HTML_invalidates_accepted_source: false
+      missing_HTML_blocks_otherwise_authorized_downstream_work: false
+      requested_reading_package_complete_with_missing_or_incomplete_views: false
+      substantive_source_QA_safety_and_actual_human_approval_gates: remain_binding_in_their_existing_scope
+      delivery: short_chat_update_with_each_HTML_link_first_and_exact_source_alongside_it
+      no_new_dependency_graph_node_gate_approval_phrase_ledger_or_engine: true
+    QA:
+      owner: ../07_QA_RENDER_v3_5.yaml#/QA_and_render_v3_5/reading_view_QA
+      fail_if:
+        - automatic_companions_are_imposed_on_compact_one_prompt_or_unselected_shapes
+        - exploratory_Understand_creates_an_unrequested_file_or_premature_brief_beyond_the_narrow_source_note_exception
+        - any_substantive_intermediate_file_is_missing_its_companion_without_precise_outstanding_status
+        - summary_or_literal_dump_is_claimed_as_complete_visual_reading
+        - technically_complete_content_requires_internal_schema_knowledge_to_understand_its_meaning_application_evidence_or_limits
+        - a_comprehension_claim_relies_only_on_hashes_field_coverage_or_the_producers_assertion
+        - source_content_qualification_relationship_or_institutional_status_is_omitted_or_changed
+        - HTML_claims_or_changes_authority_acceptance_source_permission_or_workflow_state
+        - reading_view_has_feedback_collection_export_approval_or_submission_controls
+        - source_identity_version_actual_status_or_reading_revision_is_not_bound
+        - delivered_path_bytes_are_overwritten_or_distinct_sources_collide
+        - source_text_or_links_execute_untrusted_content_or_escape_explicit_bundle_root
+        - HTML_widens_audience_or_adds_unapproved_live_wiki_content
+        - missing_HTML_is_used_as_a_new_substantive_gate_or_hidden_execution_dependency
+        - a_page_claims_copy_save_open_link_or_browser_QA_success_without_observing_it
+  close_and_learn:
+    substantive_close_and_learn_optional: true
+    enabled_user_experience: propose_named_retrieval_candidates_and_useful_capture_with_reasons_at_relevant_moments
+    no_declined_candidate_repetition: true
+    lean_default: no_wiki_panel_setup_questions_or_capture_prompt
+    actual_reuse_handoff: complete_selected_material_or_accessible_exact_version_plus_role_scope_sources_freshness_and_unresolved_checks
+    saved_workflow: proposed_architecture_input_only_not_execution_authority
+    first_use_setup:
+      required_for_wiki_enabled_lifecycles: true
+      lean_default: not_applicable_lean_no_setup_or_wiki_prompt
+      timing: before_Understand
+      existing_readable_wiki: visible_noop_without_file_change
+      verified_absent_or_designated_empty: empty_index_and_log_only
+      unavailable_or_unverified: record_pending_without_blocking_unrelated_Understand_work_or_claiming_absence
+      ordinary_ChatGPT: when_root_is_established_or_declared_new_return_complete_starter_files_with_persistence_unconfirmed_otherwise_preserve_existing_or_pending_status
+      task_stage_or_task_authority: false
+    first_substantive_output: knowledge_capture_proposal.md
+    automatic_substantive_wiki_write: false
+    approval_shape: APPROVE WIKI UPDATE <proposal_id> <hash_prefix>
+  operator_console_QA:
+    permitted_route_choice:
+      - lower_cost_model_or_effort_when_it_meets_the_full_capability_envelope_validation_and_acceptance_standard
+    fail_if:
+      - any_visible_button_has_no_visible_or_download_effect
+      - a_stage_card_omits_uploads_exclusions_output_pass_fail_repair_or_next_action
+      - operator_can_cross_a_blocking_gate_with_one_click
+      - imported_progress_changes_current_authority_or_unlocks_a_stage_without_current_evidence_revalidation
+      - wrong_task_old_version_or_malformed_bookmark_silently_replaces_current_task_state
+      - one_prompt_operator_contains_a_separate_Prompt_00
+      - compact_or_full_operator_allows_Prompt_01_before_Prompt_00_approval
+      - a_bounded_stage_context_can_self_advance_or_accept_its_own_material_change
+      - a_stage_is_assigned_below_its_required_capability_or_acceptance_floor
+      - source_authority_budget_or_required_independence_constraint_is_downgraded_or_unsatisfied
+      - a_model_or_effort_recommendation_is_displayed_as_applied_without_verified_control
+      - control_requirement_is_inferred_from_setting_status
+      - an_unavailable_or_unverified_advisory_effort_selector_blocks_sufficient_current_authorized_work_or_forces_a_separately_approved_fallback
+      - a_pending_or_missing_required_control_passes_without_an_already_permitted_alternative_that_genuinely_satisfies_the_requirement
+      - an_ordinary_stage_inherits_the_default_route_when_any_compatibility_dimension_differs_materially
+      - a_material_route_substitution_passes_when_any_execution_envelope_field_or_full_context_preflight_fails
+      - an_independent_review_route_reuses_the_producer_context_answer_key_or_expected_conclusions
+      - a_fresh_or_delegated_prompt_provides_only_a_route_reference_instead_of_the_resolved_route_and_complete_effective_instructions
+      - a_fresh_or_delegated_prompt_duplicates_common_or_selected_profile_instructions_or_recites_unselected_profiles
+      - a_repair_overwrites_an_accepted_version_or_inherits_its_approval
+      - an_affected_descendant_is_reused_without_revalidation
+      - unaffected_work_is_reused_without_an_unchanged_scope_and_dependency_basis
+      - static_HTML_requires_a_missing_script_font_or_network_resource
+      - mobile_or_desktop_layout_clips_controls_or_prompt_text

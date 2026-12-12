@@ -1,0 +1,6 @@
+interface:
+  display_name: "Prompt Maker Knowledge"
+  short_description: "Browse, read, index, and update your policy wiki"
+  default_prompt: "Use $prompt-maker-knowledge to show or search my wiki, read a note, or prepare a reviewed source-linked addition or update."
+policy:
+  allow_implicit_invocation: true

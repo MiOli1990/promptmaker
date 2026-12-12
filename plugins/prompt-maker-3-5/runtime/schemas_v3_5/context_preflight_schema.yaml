@@ -1,0 +1,153 @@
+context_preflight:
+  status: pass | repair_required | blocked
+  task_or_stage_id: null
+  grounding_sufficiency:
+    controlling_sources_present: []
+    missing_material_sources: []
+    preserved_sources_or_receipts: []
+    missing_or_incomplete_preservation: []
+    preservation_owner: source-preservation.md
+    source_roles_clear: yes | no | uncertain
+    assessment: sufficient | repair_required | blocked
+  instruction_consistency:
+    current_authority_sources: []
+    conflicts_detected: []
+    stale_or_superseded_handoffs: []
+    assessment: consistent | repair_required | blocked
+  guardrail_and_contract_coverage:
+    applicable_instruction_owners:
+      - owner_path_or_id: null
+        exact_version_or_hash: null
+        coverage: read_current_owner | fully_carried_in_accepted_operator_or_handoff | read_required_before_work
+        accepted_carrier_reference_if_reused: null
+        applicable_instructions_complete_and_current: yes | no | uncertain
+    final_reader_contract_locked: yes | no | not_yet_applicable
+    confidentiality_boundary_locked: yes | no | not_applicable
+    approval_boundary_clear: yes | no
+    required_QA_defined: yes | no
+    assessment: sufficient | repair_required | blocked
+  tool_and_schema_readiness:
+    required_tools: []
+    available_tools: []
+    required_schemas: []
+    unavailable_or_unverified: []
+    optional_research_connector_readiness:
+      check_when: once_on_Prompt_Maker_installation_and_at_first_Prompt_Maker_use_in_each_assignment
+      interaction: silent_local_only_no_human_prompt_or_unrelated_delay
+      local_status: ready | unavailable | unverified | not_applicable
+      local_status_evidence: null
+      required_operation_and_permitted_alternative: null
+      check_scope: local_status_only_no_download_install_update_login_or_remote_probe
+      absence_blocks_only_an_unmet_required_capability: true
+      local_execution_unavailable: report_unverified_or_unavailable_without_claiming_execution
+    assessment: ready | repair_required | blocked
+  proposed_action_consistency:
+    canonical_contract: schemas_v3_5/operator_artifact_contract_schema.yaml#/operator_artifact_contract_schema/action_consistency
+    workflow_record_reference: null
+    proposed_action_reference: null
+    target_stage_and_exact_subject: null
+    actual_execution_instruction_and_endpoint: null
+    required_conditions_versions_validators_and_receipts: []
+    missing_or_unknown_evidence: []
+    checker_or_manual_comparison: not_run | declared_record_check | manual_comparison
+    evidence_locator: null
+    result: allowed | blocked | unverified
+    required_action_owner_or_precise_blocker: null
+    assessment: ready | repair_required | blocked
+  context_budget_and_noise:
+    minimum_context_packet: []
+    excluded_context: []
+    packet_measurement:
+      estimated_input_tokens: null
+      estimation_method: tokenizer | character_estimate | platform_report | unknown
+      context_capacity_or_practical_limit: null
+      reserved_output_tokens: null
+      safety_margin_tokens: null
+      estimated_total_after_load: null
+      capacity_status: within_margin | near_limit | exceeds_margin | unknown
+    fresh_context_or_subagent_needed: yes | no
+    reason: null
+    assessment: acceptable | repair_required | blocked
+  execution_route_and_substitution_readiness:
+    execution_envelope_ref: null
+    route_assignment: inherit_default_route | explicit_route
+    execution_route_ref: inherit_default_route | exact_route_id_and_version | null
+    resolved_effective_route_ref: null
+    actual_model_or_capability: null
+    portable_effort_band: routine | deliberate | intensive
+    platform_effort_label: null
+    setting_status: applied | operator_selection_required | automatic_or_unavailable | unverified
+    canonical_context_boundary: same_chat | fresh_chat | governed_subagent | local_execution
+    context_boundary_normalization: already_canonical | normalized_legacy | invalid_or_unresolved
+    actual_control_or_operator_action_verified: yes | no | unavailable | uncertain
+    current_route_resolution: applied_planned_route | operator_selection_applied | accepted_sufficient_fallback_route | unresolved
+    accepted_fallback_route_ref: null | not_applicable
+    control_limitation_and_sufficiency_basis: null
+    control_requirements:
+      - control: model | effort | tools | context
+        value: null
+        materiality: advisory | required
+        required_authority_or_reason: null
+        availability_or_application_status: applied | available | operator_selection_required | automatic_or_unavailable | unavailable | unverified | not_applicable
+        requirement_satisfied: yes | no | not_applicable | uncertain
+        sufficiency_basis: null
+    hard_constraints:
+      capability_floor_satisfied: yes | no | uncertain
+      source_and_authority_scope_satisfied: yes | no | uncertain
+      budget_constraints_satisfied: yes | no | uncertain
+      required_independence_satisfied: yes | no | not_applicable | uncertain
+    same_route_sufficiency_check:
+      required_when: inherit_default_route_or_same_explicit_route_with_no_material_change
+      capability_effort_context_independence_source_authority_validator_fallback_budget_and_instructions_compatible: yes | no | uncertain
+      result: pass | repair_required | blocked | not_applicable
+    substitution_from_approved_route: no | yes
+    material_substitution_check:
+      required: yes | no
+      all_execution_envelope_fields_hold: yes | no | uncertain | not_applicable
+      envelope_violations: []
+      full_context_preflight_result: pass | repair_required | blocked | not_applicable
+    independence_requirement_preserved: yes | no | not_applicable | uncertain
+    common_instruction_set_present_once: yes | no | not_applicable
+    complete_applicable_profile_instructions_present: yes | no
+    task_specific_instructions_present: yes | no | not_applicable
+    fallback_is_documented_permitted_sufficient_accepted_and_current: yes | no | not_used | uncertain
+    escalation_condition_and_return_owner_present: yes | no
+    assessment: ready | repair_required | blocked
+  repairs_required: []
+  existing_defect_history_and_remaining_budget_reference: null
+  validator:
+    owner: null
+    capability_role: strongest_primary_context | bounded_analytical_support | deterministic_mechanical_support | fresh_independent_reviewer
+    minimum_capability: strongest_primary_context_for_judgment_or_fresh_independent_reviewer_for_claimed_independence_or_deterministic_mechanical_support_for_strictly_replayable_checks
+  next_action: null
+  consistency_invariants:
+    - every_applicable_normative_owner_must_be_read_or_fully_carried_in_a_current_version_bound_accepted_operator_or_handoff_before_substantive_work
+    - read_required_before_work_is_a_pending_delivery_state_and_prevents_overall_pass_until_the_owner_is_actually_read
+    - an_owner_path_heading_profile_ID_or_summary_alone_does_not_establish_instruction_coverage
+    - missing_stale_or_uncertain_applicable_instruction_coverage_prevents_overall_pass
+    - overall_status_pass_requires_every_child_assessment_to_be_sufficient_consistent_ready_or_acceptable
+    - any_child_blocked_requires_overall_status_blocked
+    - any_child_repair_required_or_nonempty_repairs_required_prevents_overall_pass
+    - capacity_status_exceeds_margin_requires_blocked
+    - unknown_capacity_requires_a_conservative_packet_decision_and_visible_note
+    - inherit_default_route_requires_the_same_route_sufficiency_check_to_pass_and_every_compatibility_dimension_to_be_yes
+    - material_substitution_requires_all_execution_envelope_fields_hold_yes_and_full_context_preflight_pass
+    - any_material_substitution_envelope_violation_or_unpreserved_required_independence_requires_blocked
+    - any_unsatisfied_capability_source_authority_budget_or_required_independence_constraint_requires_blocked
+    - fresh_or_delegated_context_requires_common_instructions_selected_profile_instructions_and_task_specific_instructions_once_not_only_a_route_reference
+    - setting_status_applied_requires_verified_actual_control
+    - control_materiality_is_declared_directly_and_never_inferred_from_setting_status
+    - a_legacy_3_6_2_explicit_hard_or_required_constraint_remains_required_when_materiality_is_absent_and_a_recommendation_without_express_requirement_authority_is_advisory
+    - a_required_control_names_its_authority_or_reason_and_cannot_pass_while_pending_missing_unavailable_or_unverified_unless_an_already_permitted_alternative_genuinely_meets_the_same_requirement
+    - an_already_permitted_alternative_satisfies_a_required_control_only_when_the_exact_route_and_sufficiency_basis_are_recorded
+    - unavailable_or_unverified_advisory_effort_does_not_block_a_sufficient_current_authorized_route_or_require_a_separately_approved_fallback
+    - accepted_fallback_resolution_requires_its_exact_route_reference_and_a_nonempty_control_limitation_and_sufficiency_basis_when_a_fallback_is_actually_used
+    - context_boundary_must_be_canonical_or_legacy_normalized_before_a_material_substitution_all_envelope_fields_check_can_be_yes
+    - do_not_repeat_a_passing_complete_check_without_changed_input_failure_or_unresolved_concern
+    - preflight_checks_only_the_sources_controls_and_conditions_required_for_the_exact_proposed_action_not_every_waiting_branch
+    - overall_pass_for_an_action_requires_its_actual_prerequisites_and_receipts_and_never_comes_from_a_waiting_status_or_prose_instruction
+    - missing_or_unknown_prerequisite_evidence_prevents_the_affected_action_from_being_reported_allowed
+    - cancellation_pause_execution_endpoint_and_hard_budget_remain_binding_across_repairs_and_resume
+    - optional_connector_absence_adds_no_gate_when_another_permitted_route_meets_the_required_capability
+    - local_connector_status_is_not_source_inspection_and_never_authorizes_a_remote_probe_or_new_research_stage
+    - defect_attempt_history_remaining_budget_and_accepted_lineage_are_revalidated_on_resume_and_never_reset_by_a_new_context

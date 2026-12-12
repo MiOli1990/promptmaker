@@ -1,0 +1,219 @@
+module_catalog_v3_5:
+  purpose: Human-readable discovery projection of the authoritative runtime registry within the derived Prompt Maker 3.9.1-portfolio.1 edition.
+  authority: runtime_manifest.yaml
+  operator_rule: The model recommends modules after task understanding. The operator may invoke, require, exclude, or question any module by keyword.
+  status_rule: Every module must be visible in chain component selection as selected, operator_required, conditional, excluded, or explicitly_rejected.
+  reserved_module_ids: ["11"]
+  modules:
+    - id: "00"
+      name: Core controls
+      plain_summary: Keeps the model in the correct mode, makes the strongest primary context the task orchestrator, and
+        protects approvals, authority, versioned handoffs, repair routing, and stop gates.
+      use_when: Always for prompt design and governed execution.
+      do_not_use_when: Never excluded.
+      typical_inputs: [task_understanding.md, original tasking sources, approval receipts]
+      typical_outputs: [mode locks, approval gates, versioned handoff and stage-return rules, repair routing]
+      trigger_keywords: [core controls, approvals, mode lock, handoffs, no shortcuts]
+      codex_invocation: "Require Module 00 core controls. Preserve every approval and stop gate."
+      chatgpt_invocation: "Activate core controls: do not execute outside the approved mode; preserve authority order, approval gates, handoff integrity, and fail-hard behavior."
+      failure_if_missing: The model may draft early, skip a gate, or treat an unapproved artifact as controlling.
+      history_reason: Added after staged chains were compressed or executed before design was approved.
+    - id: "01"
+      name: Task understanding
+      plain_summary: Helps the operator work out what the requester needs before any prompt architecture is frozen.
+      use_when: The request, products, source collection, research, lenses, or reader needs are not fully settled.
+      do_not_use_when: Never. A fixed preset such as the Newsletter module may make task understanding brief, but it does not bypass the normal approval lifecycle.
+      typical_inputs: [email, transcript, agenda, task note, attached or locally accessible files]
+      typical_outputs: [task_understanding.md]
+      trigger_keywords: [understand, clarify task, what should I collect, discuss files, explore products]
+      codex_invocation: "Enter /understand using the supplied task files. Read them; do not ask me to rewrite them."
+      chatgpt_invocation: "Enter task-understanding mode. Read the uploaded task files, explain the assignment, lead a progressive discussion, and do not design or execute yet."
+      failure_if_missing: The chain may solve the wrong task or force technical choices before the operator understands their consequences.
+      history_reason: Strengthened after one-response YAML readouts replaced the collaborative task-design process.
+    - id: "02"
+      name: Source authority and weighting
+      plain_summary: Separates what defines the assignment from what supplies facts, institutional priorities, theory, style, format, or salvage material.
+      use_when: Any files, websites, transcripts, templates, prior drafts, or generated outputs exist.
+      do_not_use_when: Only a truly source-free transformation is requested.
+      typical_inputs: [original tasking, later updates, internal documents, public sources, style references, templates]
+      typical_outputs:
+        - embedded_authority_preflight_result_for_governed_one_prompt
+        - 00_task_authority_and_source_map.yaml_for_compact_or_full
+        - document_weighting_by_stage
+        - source_locator_map.yaml_when_triggered
+      trigger_keywords: [source authority, file roles, source weights, importance, evidence hierarchy, citations]
+      codex_invocation: "Use Module 02. Classify every file by authority, permitted use, prohibited use, stage weight, and citation role."
+      chatgpt_invocation: "Activate source-authority control. Distinguish task authority, factual evidence, institutional anchors, theory/context, style/format targets, templates, and salvage-only material."
+      failure_if_missing: Style examples may become fact sources, intermediate assumptions may become authority, or weak evidence may dominate synthesis.
+      history_reason: Present from the earliest method after mixed source packs produced flattened or institutionally wrong outputs.
+    - id: "03"
+      name: Module activation and execution shape
+      plain_summary: "Selects the smallest reliable operation: one governed prompt, a compact workflow, or a full chain."
+      use_when: Designing prompts or deciding which controls and stages are proportionate.
+      do_not_use_when: Never excluded during /chain.
+      typical_inputs: [approved task understanding, module catalog, source-role hypotheses]
+      typical_outputs: [component selection, execution_shape_selection, approved architecture]
+      trigger_keywords: [chain, prompt pack, one prompt, compact workflow, full chain, modules]
+      codex_invocation: "Use Module 03: preview shape eligibility during component review, then after component confirmation compare all three execution shapes before recommending one."
+      chatgpt_invocation: "Review every module and preview shape eligibility. After component confirmation, compare a governed one prompt, compact workflow, and full chain and recommend the smallest design that still passes all triggered controls."
+      failure_if_missing: Small tasks may be overbuilt, while complex tasks may be forced into an unsafe single prompt.
+      history_reason: Added when the growing method needed explicit activation and later expanded to make one-prompt work first-class.
+    - id: "04"
+      name: Decision diversity gate
+      plain_summary: Tests several plausible process or framing choices before the model commits to the most obvious one.
+      use_when: Architecture, weighting, lens design, research depth, product form, narrative, or QA strategy has several credible options.
+      do_not_use_when: The choice is deterministic and alternatives would not change the result.
+      typical_inputs: [decision question, candidate strategies, constraints]
+      typical_outputs: [candidate comparison and selected approach]
+      trigger_keywords: [decision diversity, compare approaches, alternative architectures, avoid mode collapse]
+      codex_invocation: "Run Module 04 for this decision. Compare 2-5 viable candidates and select using task-specific evidence."
+      chatgpt_invocation: "Before choosing, compare 2-5 plausible approaches by strength, risk, source needs, product fit, and failure mode. Do not reward novelty for its own sake."
+      failure_if_missing: The model may repeat a familiar chain even when the task calls for a different structure.
+      history_reason: Added after successful precedents pulled new tasks into the wrong familiar architecture.
+    - id: "05"
+      name: Product controls
+      plain_summary: Defines what a speech, Sachstand, briefing, factsheet, report, or other final product must do for its reader.
+      use_when: A reader-facing product is requested.
+      do_not_use_when: The task only creates an internal extraction or machine artifact.
+      typical_inputs: [product request, reader needs, length or time budget, examples]
+      typical_outputs: [final-reader contract, section priorities, deletion order, total-package budget]
+      trigger_keywords: [speech, speaking points, Sachstand, briefing, report, factsheet, summary, product contract]
+      codex_invocation: "Use Module 05 for the named product and lock its reader, purpose, hard budget, genre, and deletion order."
+      chatgpt_invocation: "Activate product controls. Define the reader, use, language, genre, length/time budget, mandatory content, optional content, and what should be cut first. Treat this as a controlling starting contract, not a requirement to pre-author every sentence; allow supported in-scope development during drafting."
+      failure_if_missing: Correct evidence may become the wrong genre, wrong length, or an unusable background report.
+      history_reason: Added after deep but overlong outputs ignored speaking time, page limits, and internal product conventions.
+    - id: "06"
+      name: Commissioning context and reader baseline
+      plain_summary: Clarifies who receives the work first, who ultimately reads it, how it will be edited, and what the reader already knows.
+      use_when: The product is a contribution, Zulieferung, research pack, hybrid package, or will be integrated by another person or unit.
+      do_not_use_when: Immediate recipient, final reader, and use are identical and already clear.
+      typical_inputs: [commissioning email, workflow explanation, reader profile]
+      typical_outputs: [commissioning-context contract]
+      trigger_keywords: [Zulieferung, recipient, final reader, downstream use, editing, package]
+      codex_invocation: "Use Module 06 to separate immediate recipient, ultimate reader, integration owner, and expected editing."
+      chatgpt_invocation: "Activate commissioning-context control. Clarify who receives the work, who ultimately uses it, what each already knows, and how the contribution will be edited or combined."
+      failure_if_missing: The output may overexplain, underexplain, or duplicate material another person is meant to add.
+      history_reason: Added when a final-looking product and an internal contribution required different density and packaging.
+    - id: "07"
+      name: Patch and version control
+      plain_summary: Limits changes to the approved scope, versions accepted repairs, reopens the right semantic owner,
+        and proves that unrelated behavior did not change.
+      use_when: Revising Prompt Maker, an existing prompt pack, a template, or any accepted artifact.
+      do_not_use_when: The task creates a wholly new artifact with no preservation requirement.
+      typical_inputs: [baseline, approved change list, regression tests]
+      typical_outputs: [patch plan, successor handoff or artifact version, affected-revalidation plan, intended-only diff audit, regression report]
+      trigger_keywords: [patch, revise, update version, only these changes, regression]
+      codex_invocation: "Use Module 07. Preserve the baseline, implement only approved changes, and run intended-only diff QA."
+      chatgpt_invocation: "Activate patch discipline. State the approved change scope, preserve every unaffected rule, route a failed local repair back to its semantic owner, create a new accepted version, and revalidate affected dependencies."
+      failure_if_missing: A narrow repair may silently remove established safeguards or alter unrelated outputs.
+      history_reason: Added after small YAML repairs caused broad regressions across modules and operators.
+    - id: "08"
+      name: QA and review
+      plain_summary: Builds blocking factual, compliance, product-fit, style, citation, and render checks around the task.
+      use_when: Any high-stakes, reader-facing, sourced, rendered, or reusable output is planned.
+      do_not_use_when: Only for disposable low-risk internal experimentation.
+      typical_inputs: [approved handoffs, source map, draft, style profile, final contract]
+      typical_outputs: [QA report, typed material-delta decision, repair instructions, version-bound acceptance receipt]
+      trigger_keywords: [QA, review, fact check, adversarial check, regression, acceptance]
+      codex_invocation: "Use Module 08 and separate factual/compliance QA from reader-facing product QA."
+      chatgpt_invocation: "Activate blocking QA. Verify facts and source roles separately from genre, reader fit, style, citations, length, and final-format quality. Validate material drafting changes by proposition type; repair locally or reopen the semantic owner, version the accepted result, and rerun affected checks."
+      failure_if_missing: A polished artifact may remain wrong, unsupported, off-style, or visibly unlike the requested document family.
+      history_reason: Expanded after outputs passed content review but failed colleague-visible rhetoric and formatting tests.
+    - id: "09"
+      name: Confidentiality, tools, and research
+      plain_summary: Controls public searching, internal material, personal data, tool use, and research scope.
+      use_when: Internal, confidential, personal, current, web-based, or tool-dependent material exists.
+      do_not_use_when: All material is public, supplied, stable, and no tools or research are needed.
+      typical_inputs: [data classification, research questions, allowed tools and domains]
+      typical_outputs: [research contract, confidentiality boundary, tool plan]
+      trigger_keywords: [confidentiality, web research, deep research, current facts, tools, personal data]
+      codex_invocation: "Use Module 09. Define the data boundary, authorized research, source priorities, and prohibited disclosure."
+      chatgpt_invocation: "Activate confidentiality and research controls. State what may enter public queries, which sources are authorized, how current facts will be verified, and when the task must stop."
+      failure_if_missing: Internal information may leak into searches, or current claims may rely on stale model knowledge.
+      history_reason: Added when structurally good chains still failed through the wrong environment, disclosure boundary, or research scope.
+    - id: "10"
+      name: DOCX, render, and packaging
+      plain_summary: Produces the actual requested Word, PDF, slide, or packaged artifact and checks it visually.
+      use_when: Final format, template matching, page limits, hyperlinks, footnotes, or visual fidelity matter.
+      do_not_use_when: Plain text or a structured handoff is the final requested artifact.
+      typical_inputs: [approved draft, format template, style profile, citation policy]
+      typical_outputs: [DOCX or requested artifact, render QA, package checks]
+      trigger_keywords: [DOCX, Word, PDF, slides, template, render, layout, hyperlinks]
+      codex_invocation: "Use Module 10. Build from the actual template when supplied, render every page, and block delivery on visual mismatch."
+      chatgpt_invocation: "Activate final-format control. End in the real requested file type, preserve the approved template and citation surface, and inspect the rendered result before delivery."
+      failure_if_missing: The workflow may stop at Markdown or produce a Word file that does not match the expected document family.
+      history_reason: Added after substantive outputs failed because the final Word structure, hyperlinks, or template were wrong.
+    - id: "12"
+      name: Reader-facing surface control
+      plain_summary: Separates useful reader-facing explanation from production residue, while allowing permitted method teaching and protecting confidentiality.
+      use_when: Internal controls, lenses, source maps, QA, or StopSlop shape reader-facing prose.
+      do_not_use_when: The final artifact is itself an internal machine-readable audit record.
+      typical_inputs: [final-reader contract, internal handoffs, style profile]
+      typical_outputs: [reader_facing_surface_policy.yaml, contamination QA]
+      trigger_keywords: [reader-facing surface, hide scaffolding, no source IDs, institutional voice]
+      codex_invocation: "Use Module 12's task- and role-sensitive surface policy. Keep irrelevant production notes out; retain permitted method teaching without weakening confidentiality."
+      chatgpt_invocation: "Apply the Module 12 surface policy to all reader-visible content, including assembled text. Distinguish teaching the method from production commentary and preserve source, speaker, citation and confidentiality boundaries."
+      failure_if_missing: The final product may reveal source IDs, methodology language, or awkward phrases such as 'institutional reading logic.'
+      history_reason: Added after internal evidence and process scaffolding leaked into colleague-facing documents.
+    - id: "13"
+      name: Evidence integrity and scaling
+      plain_summary: Maps large or comparative source packs, controls parallel work, and validates branch merges.
+      use_when: Sources are long, numerous, comparative, changing, delegated, or require stable claim-level locators.
+      do_not_use_when: A small bounded packet fits one reliable context.
+      typical_inputs: [source inventory, dependency graph, extraction schema]
+      typical_outputs: [report maps, source-specific extracts, dependency graph, validated merge]
+      trigger_keywords: [large source pack, comparative reports, dependency graph, parallel research, source map]
+      codex_invocation: "Use Module 13. Map before extraction, define dependencies, and validate every delegated branch before merge."
+      chatgpt_invocation: "Activate evidence-integrity controls. Split large sources by real dependency, use shared extraction schemas, preserve locators, and validate branch consistency before synthesis."
+      failure_if_missing: Large packets may be skimmed, non-comparable metrics may be merged, or independent outputs may conflict silently.
+      history_reason: Added after long-document and multi-index tasks lost coverage, denominators, or source identity.
+    - id: "14"
+      name: Institutional political Einordnung and strategic assessment
+      plain_summary: Builds a task-specific, evidence-backed institutional interpretation when facts alone are not enough.
+      use_when: A commissioning-institution-facing task requires political judgment, strategic relevance, an argument backbone, implications, or authorized positioning options.
+      do_not_use_when: The commissioning institution is merely the audience and the task asks only for factual description.
+      typical_inputs: [existing task context including boss tasking, sources, samples, reader and product constraints, research boundary, and operator decisions]
+      typical_outputs: [concise inferred module_14_plan; approved narrative or argument handoff when selected]
+      trigger_keywords: [institutional lens, leadership lens, institutional priorities, political Einordnung, strategic assessment, argument backbone]
+      codex_invocation: "Give Module 14 the existing task context. Infer whether political analysis is needed, its depth, source condition, research need, authority boundary, and product role; show me the concise recommendation, not an internal configuration form."
+      chatgpt_invocation: "From the boss request, supplied files, samples, and delivery context, infer whether facts are enough. If not, recommend the necessary political-analysis depth and evidence path in plain language, distinguish official positions from analysis, and keep the method behind the reader-facing prose."
+      failure_if_missing: Analysis may become generic, politically empty, or attribute a model-created line to the commissioning institution.
+      history_reason: Evolved from early institutional-lens controls after external reports were mistaken for the institution's own position.
+    - id: "15"
+      name: Knowledge capture and method learning
+      plain_summary: Reuses relevant knowledge and proposes useful policy or advisory assets for the wiki, without automatic substantive writes.
+      use_when: Enabled knowledge can improve this task, or a lens, research package, workflow, accepted output, or lesson can help future work.
+      do_not_use_when: Lean has no explicit wiki opt-in, reuse adds no value, or retention cannot protect confidentiality.
+      typical_inputs: [task question, wiki index, relevant notes, sources, accepted assets, human edits, QA evidence]
+      typical_outputs: [selected reuse recommendation, knowledge_capture_proposal.md, approved wiki note]
+      trigger_keywords: [learn, capture lesson, update wiki, reusable example, before and after]
+      codex_invocation: "Use relevant wiki material with its sources and limits. Propose worthwhile reusable assets at acceptance; wait for proposal-bound approval before any substantive wiki write."
+      chatgpt_invocation: "Lean defaults to no wiki. If I explicitly opt in, use supplied relevant notes and propose useful captures with their evidence and limits; never claim persistence without verification."
+      failure_if_missing: Useful lessons remain trapped in one task, or unreviewed model preferences enter project memory.
+      history_reason: Added to turn accepted work and human corrections into controlled reusable knowledge.
+  cross_cutting_controls:
+    - name: Task orchestration and repair routing
+      explanation: The strongest primary context tracks accepted handoff versions and dependencies, validates stage
+        returns, chooses the legal next stage, and routes local repair or upstream semantic reopening. It is not a new
+        module or state engine.
+      invocation: "Use the strongest primary context as task orchestrator. Make each bounded stage return its packet; version accepted repairs and revalidate affected dependencies."
+    - name: Bounded drafting development
+      explanation: Drafting may form useful supported distinctions, connections, and bounded interpretations inside the
+        approved task and product controls without a new question or artifact for each sentence. Material meaning changes
+        require typed validation and a successor handoff version.
+      invocation: "Allow ordinary supported in-scope development during drafting. Return material changes of meaning through the optional traceback-handoff delta for validation and versioned acceptance."
+    - name: Task-specific lens
+      explanation: A sourced analytical viewpoint created for one task. It may be as specific as a minister's position on youth participation or a ministry's priorities for a country.
+      invocation: "Add a task-specific lens for [actor/topic/question]. Recommend the source base, stage use, and reader-facing boundary."
+    - name: Style and format profile
+      explanation: Measures the document family the final output must resemble. It controls style and format, never facts.
+      invocation: "Create style_format_profile.yaml from the supplied accepted example or template before drafting."
+    - name: Source locator map
+      explanation: Maps page citations, web hyperlinks, bibliography entries, or asset provenance before drafting.
+      invocation: "Create source_locator_map.yaml using the selected visible citation mode before drafting."
+    - name: Narrative design
+      explanation: Selects a coherent substantive movement before line editing. It is especially important for speeches and political analysis.
+      invocation: "Create and approve the task-specific narrative spine before drafting; keep theory and method vocabulary internal unless the genre needs it."
+    - name: StopSlop
+      explanation: A final minimum-edit cleanup for formulaic AI language. It follows approved facts, narrative, institutional voice, terminology, citations, and style.
+      invocation: "Run StopSlop only after substantive and style controls are locked; reject edits that flatten meaning or narrative."

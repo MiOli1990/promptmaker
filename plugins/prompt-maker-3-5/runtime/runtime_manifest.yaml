@@ -1,0 +1,335 @@
+prompt_maker_runtime:
+  runtime_version: 3.9.1-portfolio.1
+  edition: portfolio_derivative
+  derived_from_runtime_version: 3.9.1
+  release_version_source: active_package_or_plugin_manifest_generated_from_repository_VERSION
+  method_generation: 3.9
+  status: derived_portfolio_method_runtime
+  canonical_registry: true # authoritative registry within this derived edition
+  authority_rule: this_manifest_and_its_referenced_method_files_are_the_single_method_source
+  execution_adapters:
+    Lean:
+      transport: grouped_upload_files_with_manual_handoffs_when_a_fresh_chat_is_needed
+      knowledge_mode_default: lean_no_wiki
+      wiki_opt_in_mode: manual_opt_in
+    Plugin:
+      transport: bundled_runtime_with_governed_Codex_contexts_or_subagents
+      knowledge_mode_default: wiki_enabled
+    Claude:
+      transport: plugin_runtime_with_Claude_manifest_and_adapter
+      capability_profile: Plugin
+      knowledge_mode_default: wiki_enabled
+      unavailable_features: use_the_manual_equivalent_or_report_the_specific_missing_capability
+    invariant: same_method_capabilities_modules_gates_QA_and_outputs
+  operator_interface: supplied_by_execution_adapter
+  slash_labels_are_not_native_commands: true
+  optimization_objective: required_quality_with_economical_total_execution_validation_and_repair
+  model_execution_contract: 08_MODEL_EXECUTION_v3_5.yaml
+  lightweight_routing_assessment: at_task_start_and_before_materially_different_work
+  named_model_profiles: conditional_on_selection_not_personal_defaults
+  primary_role_compatibility: strongest_primary_context_is_legacy_ownership_identifier_not_a_strongest_model_requirement
+  control_requirements: advisory_preferences_do_not_override_hard_task_requirements
+  settings_rule: recommendations_are_not_applied_platform_settings
+  urgency_override_exact_phrase: OVERRIDE WITH URGENCY!
+  specialist_instruction_owners:
+    rule: For an activated capability, cover every listed owner before substantive work under the core instruction_coverage
+      rule. Paths are relative to this manifest; Lean resolves source-preservation.md through its canonical heading in
+      01_CORE_METHOD.md and the listed skill/reference owners through their headings in 05_SKILLS_AND_CONTRACTS.md.
+    source_preservation:
+      trigger: any_task_source_used_in_any_adapter_including_Lean_without_wiki
+      files:
+        - source-preservation.md
+      optional_tool_owner: ../skills/prompt-maker-knowledge/references/operations.md
+    lifecycle:
+      trigger: new_Prompt_Maker_lifecycle_or_changed_phase_approval_or_repair_boundary
+      files:
+        - ../skills/prompt-maker/SKILL.md
+        - ../skills/prompt-maker/references/lifecycle.md
+    reading_views:
+      trigger: full_chain_substantive_intermediate_file_delivery_or_explicit_individual_visualization_request
+      files:
+        - ../skills/prompt-maker-review/SKILL.md
+        - schemas_v3_5/operator_artifact_contract_schema.yaml
+    research:
+      trigger: approved_research_stage_or_explicit_use_of_Prompt_Maker_research_capability
+      files:
+        - ../skills/prompt-maker-research/SKILL.md
+        - ../skills/prompt-maker-research/references/research-contract.md
+    editorial:
+      trigger: approved_editorial_stage_or_explicit_use_of_Prompt_Maker_editorial_capability
+      files:
+        - ../skills/prompt-maker-editorial/SKILL.md
+        - ../skills/prompt-maker-editorial/references/editorial-contract.md
+    knowledge:
+      trigger: wiki_enabled_lifecycle_setup_or_selective_reuse_or_capture_or_explicit_knowledge_request
+      files:
+        - ../skills/prompt-maker-knowledge/SKILL.md
+        - ../skills/prompt-maker-knowledge/references/okf-contract.md
+  entrypoints:
+    wiki_commands:
+      use_when: explicit_show_search_read_index_update_or_check_request
+      load:
+        - ../skills/prompt-maker-knowledge/SKILL.md
+        - ../skills/prompt-maker-knowledge/references/okf-contract.md
+        - ../skills/prompt-maker-knowledge/references/wiki-commands.md
+      load_when_named_or_preapproved_wiki: ../skills/prompt-maker-knowledge/references/wiki-selection.md
+      load_when_show_or_Obsidian_requested: ../skills/prompt-maker-knowledge/references/obsidian-view.md
+      load_when_Quartz_requested: ../skills/prompt-maker-knowledge/references/quartz-view.md
+      optional_local_tools: ../skills/prompt-maker-knowledge/references/operations.md
+      preferred_human_viewer: Obsidian_opens_exact_existing_OKF_Markdown_folder_as_vault_without_conversion_or_duplicate_wiki
+      Obsidian_open_helper: read_only_encoded_open_or_choose_vault_URI_preparation_never_new_append_prepend_or_overwrite
+      Obsidian_nested_OKF_metadata: inspect_in_source_mode_never_flatten_for_visual_property_editor
+      Obsidian_native_write: external_change_never_claimed_as_Prompt_Maker_approved_and_invalidates_affected_pending_baseline
+      Quartz_status: optional_researched_route_not_installed_or_functioning_adapter
+      index_and_update: prepare_exact_proposal_then_apply_only_after_existing_proposal_bound_approval
+      no_implicit_Lean_wiki_lifecycle_or_task_restart: true
+    first_use_knowledge_setup:
+      use_before: Understand_in_wiki_enabled_or_manual_opt_in_lifecycle
+      lean_default: skip_without_loading_knowledge_owners_or_asking_root_questions_with_status_not_applicable_lean
+      load:
+        - modules_v3_5/15_knowledge_capture_and_method_learning.yaml
+        - ../skills/prompt-maker-knowledge/SKILL.md
+        - ../skills/prompt-maker-knowledge/references/okf-contract.md
+      default_target_when_workspace_known: user_task_workspace/.prompt-maker/knowledge
+      existing_readable_wiki_behavior: skip_creation_and_modify_nothing
+      verified_absent_or_clearly_designated_empty_behavior: create_only_empty_index_md_and_log_md
+      ordinary_ChatGPT_behavior: establish_existing_or_new_when_needed_then_emit_complete_starter_files_for_declared_new_root_and_record_persistence_unconfirmed
+      unavailable_or_unverified_is_absent: false
+      unresolved_setup_blocks_unrelated_Understand_work: false
+      task_stage_or_task_authority: false
+      changes_Prompt_00_or_other_task_gates: false
+    understand:
+      starts_after: knowledge_mode_resolved_and_applicable_setup_status_recorded_including_not_applicable_lean_pending_or_unavailable
+      load:
+        - 01_RUNTIME_CORE_v3_5.yaml
+        - 02_UNDERSTAND_v3_5.md
+        - source-preservation.md
+      persistence: same_chat_until_FINALIZE_TASK_UNDERSTANDING
+      candidate_handoff: task_understanding.md_with_status_awaiting_operator_approval
+      candidate_reading_view: after_FINALIZE_TASK_UNDERSTANDING_if_full_chain_already_explicitly_requested_otherwise_defer_until_full_chain_selection
+      approval_phrase: APPROVE TASK UNDERSTANDING
+      approved_handoff_status: approved_for_chain_design
+      forbidden:
+        - full_chain_design
+        - task_execution
+        - task_authority_creation
+        - operator_console_or_runner_HTML_before_APPROVE_CHAIN_DESIGN
+    chain:
+      prerequisite:
+        - task_understanding_md_with_approved_for_chain_design_status_and_APPROVE_TASK_UNDERSTANDING_receipt
+        - original_tasking_sources_for_selected_authority_preflight
+      load:
+        - 01_RUNTIME_CORE_v3_5.yaml
+        - 03_CHAIN_v3_5.md
+        - 04_MODULES_AND_PRODUCTS_v3_5.yaml
+        - 08_MODEL_EXECUTION_v3_5.yaml
+        - schemas_v3_5/chain_component_selection_schema.yaml
+        - module_catalog_v3_5.yaml
+        - presets_v3_5.yaml
+      load_for_phase_2_design:
+        - schemas_v3_5/chain_design_readout_schema.yaml
+        - schemas_v3_5/execution_shape_selection_schema.yaml
+        - schemas_v3_5/operator_artifact_contract_schema.yaml
+      load_if_triggered:
+        decision_diversity: 05_DECISION_DIVERSITY_LENS_v3_5.md
+        reader_surface_or_StopSlop: 06_STYLE_SURFACE_VOICE_v3_5.yaml
+        QA_or_render: 07_QA_RENDER_v3_5.yaml
+        measured_failure_boundary: 09_FAILURE_BOUNDARIES_v3_5.md
+        political_analysis: modules_v3_5/14_institutional_political_einordnung_and_strategic_assessment.yaml
+        knowledge_capture: modules_v3_5/15_knowledge_capture_and_method_learning.yaml
+      phase_1_stop: CONFIRM CHAIN COMPONENTS
+      phase_2_stop: APPROVE CHAIN DESIGN
+      candidate_reading_views:
+        component_selection: exact_actual_component_file_only_when_full_chain_applicability_already_holds_otherwise_defer
+        complete_design: if_full_chain_selected_pair_exact_existing_intermediate_files_and_actual_design_file
+        compact_or_one_prompt: no_automatic_reading_or_stage_status_pages
+        do_not_create_operator_console_or_runner_before_design_approval: true
+      execution_shapes:
+        governed_one_prompt:
+          operator_artifact: single_prompt_operator.html
+          authority_preflight: embedded
+          separate_Prompt_00: false
+        compact_workflow:
+          operator_artifact: prompt_chain_operator.html
+          mandatory_first_execution_stage: Prompt_00
+          prompt_00_output: 00_task_authority_and_source_map.yaml
+          prompt_00_approval_phrase: APPROVE PROMPT 00
+          prompt_01_blocked_until_prompt_00_approval: true
+        full_chain:
+          operator_artifact: prompt_chain_operator.html
+          mandatory_first_execution_stage: Prompt_00
+          prompt_00_output: 00_task_authority_and_source_map.yaml
+          prompt_00_approval_phrase: APPROVE PROMPT 00
+          prompt_01_blocked_until_prompt_00_approval: true
+      Newsletter: governed_one_prompt_preset
+    retrieve_knowledge:
+      use_when: wiki_enabled_Understand_has_enough_task_context_or_later_material_reuse_need
+      contract: ../skills/prompt-maker-knowledge/references/okf-contract.md
+      lean_default: disabled_unless_explicit_wiki_opt_in
+      method: selective_read_then_concrete_pull_or_adapt_recommendation_with_source_roles_versions_and_checks
+      adoption_gate: existing_task_source_lens_or_architecture_owner_no_new_gate
+    learn:
+      use_after: accepted_milestone_for_candidates_normally_batch_at_close_or_explicit_capture_request
+      lean_default: no_capture_prompt_standalone_export_only_when_explicitly_requested
+      earlier_capture: explicit_request_or_approved_knowledge_stage_no_chain_reordering
+      load:
+        - modules_v3_5/15_knowledge_capture_and_method_learning.yaml
+        - ../skills/prompt-maker-knowledge/references/okf-contract.md
+      first_substantive_artifact: knowledge_capture_proposal.md
+      automatic_substantive_wiki_write: false
+      approval_phrase_prefix: APPROVE WIKI UPDATE
+      exact_instruction_shape: APPROVE WIKI UPDATE <proposal_id> <hash_prefix>
+      bare_prefix_is_sufficient: false
+      live_storage: explicitly_designated_root_or_user_task_workspace_dot_prompt_maker_knowledge_under_first_use_contract
+      no_filesystem_behavior: return_complete_path_addressed_update_bundle
+    reading_views:
+      use_at: each_substantive_intermediate_file_delivery_in_full_chain_or_explicit_individual_visualization_request
+      load:
+        - ../skills/prompt-maker-review/SKILL.md
+        - schemas_v3_5/operator_artifact_contract_schema.yaml
+      canonical_contract: schemas_v3_5/operator_artifact_contract_schema.yaml#/operator_artifact_contract_schema/reading_views
+      source: complete_exact_existing_working_file_version_status_sources_and_qualifications
+      shape_unselected: defer_unless_full_chain_explicitly_requested_then_pair_existing_versions_on_full_chain_selection
+      compact_or_one_prompt: no_automatic_reading_or_stage_status_pages
+      naming: same_source_stem_HTML_with_immutable_source_version_and_reading_revision_paths
+      coverage_owner: existing_output_files_returned_artifacts_and_QA_handoff_record
+      feedback: existing_chat_only_no_HTML_feedback_or_approval_controls
+      default_visibility: internal_working_or_stricter_applicable_classification
+      adds_stage_gate_authority_state_or_pause: false
+      unavailable_route: precise_outstanding_presentation_failure_repair_when_possible_and_continue_otherwise_authorized_downstream_work
+  quality_and_context:
+    primary_context: permitted_sufficient_primary_for_task_authority_institutional_judgment_narrative_merge_and_final_QA
+    task_orchestrator: strongest_primary_context
+    task_orchestrator_realization:
+      Lean: primary_ChatGPT_chat
+      Plugin: root_or_strongest_primary_Codex_context
+      governed_one_prompt: same_single_primary_context
+    task_orchestrator_owns:
+      - accepted_handoff_versions_and_dependency_frontier
+      - bounded_stage_dispatch_and_return_validation
+      - legal_next_stage_selection_and_repair_routing
+      - substantive_merge_and_final_acceptance
+    bounded_stage_returns_to_task_orchestrator: true
+    bounded_stage_may_self_advance_or_accept_own_material_change: false
+    supporting_contexts: best_fit_only_for_independent_bounded_work_with_declared_validation
+    Lean_isolation: operator_moves_complete_handoff_packets_when_independence_contamination_capacity_or_useful_delegation_requires_a_fresh_chat
+    Plugin_isolation: Codex_may_instantiate_governed_subagents_or_fresh_contexts
+    context_preflight_schema: schemas_v3_5/context_preflight_schema.yaml
+    stage_dependency_graph_schema: schemas_v3_5/stage_dependency_graph_schema.yaml
+    batch_only_independent_nodes: true
+    primary_context_owns_substantive_validation_and_final_merge: true
+    repairs:
+      local_output_defect: targeted_same_stage_repair
+      deficient_parent_or_failed_local_repair: reopen_existing_semantic_owner
+      accepted_repair: new_handoff_or_artifact_version_without_inherited_approval
+      revalidation: affected_dependencies_with_scope_broadened_when_uncertain
+      graph_rule: new_attempt_and_version_never_cyclic_edge
+  module_order:
+    - 00_core_controls
+    - 01_front_door_task_design
+    - 02_source_authority_and_weighting
+    - 03_module_activation_and_archetypes
+    - 04_decision_diversity_gate
+    - 05_product_speech_sachstand_briefing
+    - 06_commissioning_context_and_reader_baseline
+    - 07_patch_workflow
+    - 08_qa_and_review
+    - 09_confidentiality_tools_research
+    - 10_docx_render_packaging
+    - 12_reader_facing_surface_control
+    - 13_evidence_integrity_and_scaling
+    - 14_institutional_political_einordnung_and_strategic_assessment
+    - 15_knowledge_capture_and_method_learning
+  reserved_module_ids:
+    - "11"
+  modules:
+    00_core_controls:
+      trigger: always
+      rules_file: 01_RUNTIME_CORE_v3_5.yaml
+    01_front_door_task_design:
+      trigger: fuzzy_or_incomplete_task
+      rules_file: 02_UNDERSTAND_v3_5.md
+    02_source_authority_and_weighting:
+      trigger: every_generated_chain
+      rules_file: 04_MODULES_AND_PRODUCTS_v3_5.yaml
+    03_module_activation_and_archetypes:
+      trigger: chain_design
+      rules_file: 03_CHAIN_v3_5.md
+    04_decision_diversity_gate:
+      trigger: multiple_plausible_process_or_product_paths
+      rules_file: 05_DECISION_DIVERSITY_LENS_v3_5.md
+    05_product_speech_sachstand_briefing:
+      trigger: reader_facing_product
+      rules_file: 04_MODULES_AND_PRODUCTS_v3_5.yaml
+    06_commissioning_context_and_reader_baseline:
+      trigger: recipient_reader_downstream_use_budget_or_supporting_material_is_material
+      rules_file: 04_MODULES_AND_PRODUCTS_v3_5.yaml
+    07_patch_workflow:
+      trigger: revision_or_runtime_change
+      rules_file: 04_MODULES_AND_PRODUCTS_v3_5.yaml
+    08_qa_and_review:
+      trigger: material_quality_or_delivery_risk
+      rules_file: 07_QA_RENDER_v3_5.yaml
+    09_confidentiality_tools_research:
+      trigger: sensitive_material_or_research
+      rules_file: 04_MODULES_AND_PRODUCTS_v3_5.yaml
+    10_docx_render_packaging:
+      trigger: exact_format_or_rendered_artifact
+      rules_file: 07_QA_RENDER_v3_5.yaml
+    12_reader_facing_surface_control:
+      trigger: internal_controls_shape_reader_facing_prose
+      rules_file: 06_STYLE_SURFACE_VOICE_v3_5.yaml
+    13_evidence_integrity_and_scaling:
+      trigger: changing_high_risk_large_comparative_prior_AI_or_complex_chain
+      rules_file: 04_MODULES_AND_PRODUCTS_v3_5.yaml
+    14_institutional_political_einordnung_and_strategic_assessment:
+      trigger: task_specific_institutional_political_judgment_argument_or_positioning_need
+      rules_file: modules_v3_5/14_institutional_political_einordnung_and_strategic_assessment.yaml
+      public_interface: modules_v3_5/14_institutional_political_einordnung_and_strategic_assessment.yaml#/module_14_institutional_political_einordnung_and_strategic_assessment_v3_5/external_interface
+      accepts: task_context
+      returns: module_14_plan
+      caller_rule: infer_question_depth_source_condition_research_authority_evidence_narrative_and_blocking_QA_do_not_ask_operator_to_configure_internals
+    15_knowledge_capture_and_method_learning:
+      trigger: wiki_enabled_setup_retrieval_or_reusable_work_or_explicit_knowledge_request
+      rules_file: modules_v3_5/15_knowledge_capture_and_method_learning.yaml
+      automatic_substantive_wiki_write: false
+      live_storage_inside_release_or_plugin_cache: forbidden
+  editorial_contract:
+    composition_and_preservation_owner: 04_MODULES_AND_PRODUCTS_v3_5.yaml#/modules_and_products_v3_5/drafting_development
+    reader_fit_and_acceptance_owner: 07_QA_RENDER_v3_5.yaml#/QA_and_render_v3_5
+    surface_owner: 06_STYLE_SURFACE_VOICE_v3_5.yaml#/style_surface_and_narrative_v3_5/reader_facing_surface_control
+    narrative_owner_when_triggered: Module_14
+    style_format_target_supremacy: true
+    drafting_development:
+      allowed: supported_distinctions_connections_and_bounded_interpretations_within_approved_contract
+      no_question_or_artifact_per_sentence: true
+      may_not_expand: [task_scope, research_permission, source_condition, analysis_depth, institutional_or_positioning_authority, genre, hard_budget]
+      material_change: optional_traceback_handoff_delta_with_typed_validation_and_successor_version
+    StopSlop_role: downstream_whole_document_minimum_edit_diagnostic
+    StopSlop_unresolved_defect_route: existing_drafting_semantic_owner_via_task_orchestrator_under_stop-slop-main_SKILL
+    StopSlop_must_preserve:
+      - facts
+      - institutional_position
+      - narrative
+      - genre
+      - protected_terms_and_qualifications
+      - citations_and_links
+      - hard_budget
+    obsolete_personal_English_style_module_present: false
+  absent_by_design:
+    - module_11_reserved_no_implementation
+    - deprecated_personal_English_style_module
+    - historical_version_notes
+    - private_QA_fixtures
+  adapter_semantics:
+    declared_capability_parity: true
+    Lean_difference: upload_friendly_grouping_and_manual_chat_transport
+    Plugin_difference: Codex_native_context_and_subagent_transport
+    all_execution_shapes_supported: true
+    all_modules_and_presets_supported: true
+    knowledge_capture_supported_in_all_adapters: true
+    knowledge_defaults_differ: Lean_is_off_unless_explicitly_enabled_Plugin_is_enabled
+    supplied_sources_and_explicit_note_exports_do_not_enable_a_Lean_wiki: true
+    reading_views_supported_in_all_adapters: true
+    automatic_reading_views: full_chain_only
+    manual_console_operation_depends_on_actual_environment_capability_not_adapter_name: true

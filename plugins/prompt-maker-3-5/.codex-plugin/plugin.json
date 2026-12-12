@@ -1,0 +1,29 @@
+{
+  "name": "prompt-maker-3-5",
+  "version": "3.9.1-portfolio.1",
+  "description": "Derived portfolio edition of Prompt Maker 3.9.1 for source-heavy professional and institutional work.",
+  "author": {
+    "name": "Miguel"
+  },
+  "keywords": [
+    "prompt-design",
+    "research",
+    "ministerial-writing",
+    "quality-assurance",
+    "knowledge-capture"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Prompt Maker Portfolio Edition",
+    "shortDescription": "Portfolio edition: source-grounded workflows",
+    "longDescription": "Prompt Maker helps users understand a task, design a governed staged workflow, control source authority and context, produce reader-ready outputs, and capture approved reusable learning.",
+    "developerName": "Miguel",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write",
+      "Interactive"
+    ],
+    "defaultPrompt": "Help me understand this task before designing a governed prompt chain."
+  }
+}

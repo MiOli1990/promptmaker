@@ -1,0 +1,500 @@
+prompt_chain_design_readout_schema:
+  schema_version: 3.5.0
+  purpose: Phase 2 complete chain design after CONFIRM CHAIN COMPONENTS.
+  required_sections:
+    human_first_response:
+      status: null
+      task_readiness_check: approved_task_understanding_and_original_tasking_present | not_ready_use_understand
+      component_confirmation_receipt: confirmed | missing
+      what_I_understand: null
+      imported_understand_decisions: []
+      visible_module_choice_overrides: []
+      visible_questions_asked_before_yaml: []
+      default_inferences_stated_before_yaml: []
+      task_input_missing_or_placeholder: false
+      stale_context_inference_used: false
+    mode_lock:
+      active_mode: prompt_chain_design_only
+      task_execution_allowed: false
+      final_deliverable_drafting_allowed: false
+      runner_pack_generation_allowed_now: false
+    carried_first_use_knowledge_setup:
+      knowledge_mode: wiki_enabled | lean_no_wiki | manual_opt_in
+      resolved_root: null
+      setup_status: existing_readable_noop | initialized_empty_local | starter_bundle_persistence_unconfirmed | unavailable_or_unverified | target_conflict_pending | not_applicable_lean
+      persistence_evidence: null
+      selected_reuse: []
+      reuse_item_contract: exact_note_version_role_original_source_locators_scope_freshness_gaps_and_adoption_status_when_used
+      task_authority: false
+      changes_Prompt_00_or_task_gates: false
+    execution_scope_and_completion:
+      observable_completion_definition: []
+      sufficient_checking: []
+      material_completion_criteria:
+        - criterion_id: null
+          expected_result: null
+          check_kind: deterministic | expert_review | human_approval
+          exact_artifact_or_input_version: null
+          check_command_or_inspection: null
+          evidence_locator: null
+          responsible_validator: null
+          validator_decision_or_approval_receipt: null
+          result: not_run | pass | fail | blocked
+      unattended_segment_when_applicable:
+        authorized_scope_and_current_gate: null
+        executable_mechanical_checks: []
+        expert_and_human_gates_preserved: []
+        stop_cancellation_and_resume_boundary: null
+        automation_availability: verified | unavailable | not_used
+      authorized_actions: []
+      execution_instruction_and_endpoint:
+        authority_locator: null
+        authorized_stage_ids: []
+        authorized_action_kinds: []
+        endpoint: null
+        remaining_actions: null
+        tighter_task_limits: []
+        intervening_gates: []
+        continuation_after_a_gate: only_when_the_actual_decision_is_recorded_and_original_scope_still_covers_the_action
+      action_consistency:
+        canonical_contract: schemas_v3_5/operator_artifact_contract_schema.yaml#/operator_artifact_contract_schema/action_consistency
+        optional_checker: ../skills/prompt-maker-review/scripts/workflow_actions.py
+        format_version: prompt-maker-actions-1
+        record_location: existing_operator_workflow_record_and_stage_proposed_action_or_continuation_proposed_action
+        check_when: before_presenting_or_dispatching_the_proposed_action
+        result_at_design_time: not_run
+        explicit_prerequisites: [accepted_input_versions, actual_authority, scope, order, gate_receipts, validator, conditions, capability, resources, budget]
+        missing_evidence: unknown
+        evidence_scope: declared_records_only_not_source_truth_or_approval
+        manual_parity: compare_the_same_action_and_actual_prerequisites_in_words_without_tools_or_new_forms
+      actual_stop_conditions_and_existing_gates: []
+      storage_rule: keep_in_this_existing_architecture_and_its_handoffs_or_workflow_state_no_separate_ledger
+    understanding_authority_boundary:
+      task_understanding_file: task_understanding.md
+      operator_approval_confirmed: true
+      required_approval_receipt: APPROVE TASK UNDERSTANDING
+      task_understanding_is_task_authority: false
+      original_tasking_sources_available_for_authority_preflight: []
+    authority_preflight:
+      selected_execution_shape: governed_one_prompt | compact_workflow | full_chain
+      governed_one_prompt:
+        applies_when: selected_execution_shape_is_governed_one_prompt
+        mode: embedded_in_single_execution_prompt
+        separate_prompt_00: false
+        QA_required: true
+        required_checks:
+          - task_authority
+          - source_roles
+          - conflicts
+          - current_assignment
+          - final_reader
+          - output_language
+          - output_format
+        stop_before_drafting_on_material_conflict: true
+      compact_or_full_workflow:
+        applies_when: selected_execution_shape_is_compact_workflow_or_full_chain
+        mode: separate_first_execution_stage
+        stage_id: '00'
+        purpose: reconstruct_and_lock_task_authority_source_roles_conflicts_and_current_assignment
+        required_inputs: []
+        output_file: 00_task_authority_and_source_map.yaml
+        QA_required: true
+        explicit_operator_approval_before_prompt_01: true
+        later_stages_blocked_until_approved: true
+    file_read_receipt:
+      - file_or_source: null
+        status: read | inspected | registered_not_opened | unavailable
+        scope_read: null
+        role_hypothesis: null
+        limitations: []
+    task_understanding:
+      assignment: null
+      final_product_type: null
+      intended_reader_or_user: null
+      language: null
+      final_transport_format: null
+      latest_instruction_source: null
+    provisional_source_role_classification_for_authority_preflight_design: {}
+    document_weighting_by_stage:
+      - source_or_source_class: null
+        authority_weight: controlling | highest | high | contextual | optional | style_only | omit
+        stages: []
+        authorised_use: []
+        prohibited_use: []
+    conflict_detection_and_handoff_revalidation_plan:
+      task_conflicts_to_test: []
+      source_conflicts_to_test: []
+      handoff_revalidation_points: []
+      conflict_owner: operator | embedded_authority_preflight | Prompt_00 | named_stage | source_hierarchy
+      stop_conditions: []
+    module_choice_handling:
+      component_selection_file_or_receipt: null
+      selected_modules: []
+      conditional_modules_resolved: []
+      excluded_modules: []
+      overrides_with_visible_reason: []
+    module_14_plan:
+      activation:
+        status: selected | conditional | excluded
+        reason: null
+      political_question: null
+      analysis_depth: factual_context | political_einordnung | strategic_assessment | positioning_options | argument_backbone | proposed_argument_or_position | none
+      source_condition:
+        initial: rich_institutional_corpus | mixed_packet | sparse_packet | supplied_sources_only | no_usable_evidence | uncertain
+        current: supplied_only | researched_mixed_evidence_base | researched_rich_evidence_base | insufficient_evidence | uncertain
+        named_core_sources: []
+      research_decision:
+        needed: true | false | uncertain
+        permitted: true | false | uncertain
+        consequential_gaps: []
+      authority_boundary:
+        allowed_institutional_status: facts_only | attributed_positions | model_analysis | positioning_options | proposed_operator_authorised_line
+        prohibited_stronger_status: null
+      product_shape:
+        reader_facing_role: factual_context | interpretation | strategic_line | argument_backbone | options | none
+        internal_traceability_required: true | false
+      evidence_requirements:
+        required_source_roles: []
+        claim_support_and_locator_standard: null
+        currentness_or_verification_needs: []
+        unresolved_gaps_that_limit_depth: []
+      narrative_handoff:
+        destination_product_or_stage: null
+        reader_facing_function: null
+        required_elements: []
+        protected_boundaries: []
+      blocking_QA:
+        required_checks: []
+        block_on: []
+      blocking_unknowns: []
+    final_delivery_contract: {}
+    final_reader_contract: {}
+    proactive_design_decisions:
+      - decision: null
+        needed: yes | no | uncertain
+        reason: null
+        stage_strategy: none | same_prompt | single_yaml_stage | map_then_yaml | multi_prompt_yaml_chain
+    task_specific_lenses: []
+    custom_workstreams: []
+    decision_diversity_gate_check: {}
+    stage_decision_diversity_trigger_plan: []
+    planning_risk_register: {}
+    chain_sizing:
+      complexity: low | medium | high | extreme
+      prompt_count_estimate: null
+      minimum_viable_chain: []
+      expansion_triggers: []
+      dependency_map_required: yes | no
+    context_preflight_plan:
+      canonical_schema: schemas_v3_5/context_preflight_schema.yaml
+      stages_requiring_preflight: []
+      likely_grounding_or_instruction_risks: []
+      context_packet_strategy: null
+    stage_dependency_graph:
+      canonical_schema: schemas_v3_5/stage_dependency_graph_schema.yaml
+      required: yes | no
+      graph_artifact: stage_dependency_graph.yaml | not_applicable
+      parallel_safe_groups: []
+      merge_owner: null
+    execution_shape_selection:
+      canonical_schema: schemas_v3_5/execution_shape_selection_schema.yaml
+      governed_one_prompt: {}
+      compact_workflow: {}
+      full_chain: {}
+      recommended_shape: governed_one_prompt | compact_workflow | full_chain
+      operator_artifact: single_prompt_operator.html | prompt_chain_operator.html
+      binding_approval_gate: APPROVE CHAIN DESIGN
+    capability_effort_and_context_routing_plan:
+      canonical_contract: 08_MODEL_EXECUTION_v3_5.yaml
+      execution_adapter: lean | plugin | other
+      default_capability_role: strongest_primary_context
+      default_effort: null
+      quality_objective: best_reliable_output
+      economy_objective: economical_sufficient_route_for_required_acceptance
+      context_routing_default: best_fit_capability_role_with_declared_validation
+      bounded_support_assignments: []
+      assessment_applied_at_task_start_and_material_route_changes: true
+      named_model_default: none
+      default_execution_route_ref: null
+      execution_envelope:
+        envelope_id: null
+        envelope_version: null
+        permitted_models_or_capability_based_selection: []
+        minimum_capability: null
+        allowed_portable_effort_bands: [routine, deliberate, intensive]
+        permitted_context_boundaries: []
+        independence_requirement: none | fresh_independent_context | task_specific
+        source_and_authority_scope: []
+        validator_requirements: []
+        allowed_fallback: list_of_approved_fallbacks | no_fallback
+        budget_constraints: list_of_constraints | no_numeric_budget
+        semantic_absence_reasons: {}
+      execution_routes:
+        - execution_route_id: null
+          execution_route_version: null
+          route_kind: default | explicit_material_difference
+          execution_envelope_ref: null
+          applies_to_stage_ids: []
+          selected_model_or_capability: null
+          capability_role: strongest_primary_context | bounded_analytical_support | deterministic_mechanical_support | fresh_independent_reviewer
+          portable_effort_band: routine | deliberate | intensive
+          recommended_effort: low | standard | medium | high | extra_high | xhigh | max | ultra | highest_available | not_applicable
+          platform_effort_label: null
+          setting_status: applied | operator_selection_required | automatic_or_unavailable | unverified
+          context_boundary: same_chat | fresh_chat | governed_subagent | local_execution
+          applicable_model_profile: Astra | Sol | Luna | other_or_unavailable_model
+          common_instruction_set_ref: prompt_maker_common_execution_v1
+          complete_applicable_profile_instructions: []
+          control_requirements:
+            - control: model | effort | tools | context
+              value: null
+              materiality: advisory | required
+              required_authority_or_reason: null
+          validator: null
+          fallback: null | no_fallback
+          escalation_condition: null
+          semantic_absence_reasons: {}
+      control_preflight:
+        canonical_schema: schemas_v3_5/context_preflight_schema.yaml
+        required_before_execution: true
+        recommendation_or_prompt_text_counts_as_applied_control: false
+        unchanged_inherited_route_check: proportional_same_route_sufficiency
+        material_substitution_check: all_execution_envelope_fields_and_full_context_preflight
+        repeat_complete_check_only_after_changed_input_failure_or_unresolved_concern: true
+      substitution:
+        material_change_inside_envelope_only_when_every_field_holds_and_full_preflight_passes: true
+        producer_to_reviewer_substitution_satisfies_independence: false
+        outside_envelope_route: existing_operator_approval_or_semantic_owner
+      substantive_validation_owner: strongest_primary_context
+      final_merge_owner: strongest_primary_context
+      fresh_independent_review_owner: fresh_independent_reviewer
+      fallback_if_preferred_context_unavailable: continue_current_sufficient_route_for_advisory_preference_or_use_already_permitted_sufficient_alternative_or_return_to_existing_owner_for_hard_failure
+    task_orchestration_plan:
+      role: task_orchestrator
+      role_definition: strongest_primary_context_that_controls_accepted_handoff_lineage_and_workflow_advancement
+      context_mapping:
+        governed_one_prompt: single_primary_context
+        compact_or_full_lean: primary_ChatGPT_chat
+        compact_or_full_plugin: root_or_strongest_primary_Codex_context
+      accepted_handoff_lineage:
+        version_bound: true
+        accepted_parent_versions_required_before_dispatch: true
+        WORKFLOW_STATE_yaml_is_authority: false
+      stage_return_contract:
+        bounded_stage_context_returns_to_task_orchestrator: true
+        bounded_stage_context_may_self_advance: false
+        task_orchestrator_validates_return_and_selects_legal_next_stage: true
+      repair_routing:
+        local_output_defect: targeted_same_stage_repair
+        controlling_parent_defect_or_failed_local_repair: reopen_existing_semantic_owner
+        accepted_repair_requires_new_handoff_or_artifact_version: true
+        prior_version_approval_inherited: false
+        repair_revision_may_create_dependency_cycle: false
+        diagnostic_record: expected_result_observation_location_owner_prior_attempts_changed_approach_next_check_version_evidence_and_exit_in_existing_issue_or_handoff
+        trial_attempt_limits: {local_repair: 1, reopen_owner: 1}
+        tighter_task_limit_controls: true
+        identical_failed_retry_allowed: false
+        new_file_model_worker_or_chat_resets_history_or_budget: false
+        reassessment: different_authorized_route_only_with_remaining_task_budget_otherwise_stop_affected_work
+      approval_status_reissue:
+        unchanged_accepted_bytes_reuse_actual_scoped_receipt: true
+        required_when_reissue_is_necessary:
+          - exact_reviewed_candidate_identity_and_version
+          - candidate_hash_when_measured
+          - actual_operator_decision_scope_and_receipt
+          - exact_approved_status_successor_identity_and_version
+          - metadata_only_diff_check_and_validation_evidence
+          - explicit_receipt_to_reviewed_candidate_lineage
+        substantive_successor_approval_inherited: false
+      optional_material_delta_extension:
+        included_only_for_material_change_of_meaning: true
+        required_fields:
+          - prior_and_proposed_meaning
+          - proposition_type
+          - premises_authority_and_locators
+          - reasoning_and_boundary
+          - validator_decision_and_validation_receipt
+          - version_binding_and_supersession
+          - affected_dependencies
+          - revalidation_status
+      dependency_scoped_revalidation:
+        affected_descendants_reopened: true
+        unaffected_work_reused_only_when_scope_and_dependency_basis_still_hold: true
+        uncertainty_broadens_revalidation_scope: true
+        change_dimensions: [fact, source_version, authority, approval, validation, wording_or_meaning, audience_or_product_contract, layout]
+        material_assembled_product_interactions_rechecked: true
+        accepted_versions_and_receipts_preserved: true
+    operator_experience_plan:
+      canonical_contract: schemas_v3_5/operator_artifact_contract_schema.yaml
+      execution_environment: local_folder | manual_chat | undecided
+      guided_view_default: true
+      advanced_prompts_collapsed_by_default: true
+      stage_card_required_fields:
+        - purpose
+        - next_physical_action
+        - context_boundary_and_plain_language_reason
+        - exact_files_to_use
+        - exact_files_to_exclude
+        - expected_output_filename_and_type
+        - approval_condition
+        - pass_indicators
+        - fail_indicators
+        - repair_action
+        - next_action
+        - checked_proposed_action_bound_to_exact_target_subject_inputs_scope_and_actual_receipts
+        - model_and_effort_reason
+        - inherited_default_route_or_explicit_execution_route_and_envelope_reference
+        - resolved_model_or_capability_portable_band_platform_label_and_setting_status
+        - per_control_advisory_or_required_materiality_and_required_authority_or_reason
+        - common_selected_profile_and_task_specific_instructions_once_for_fresh_or_delegated_context
+        - validator_fallback_and_escalation
+      glossary_required: true
+      one_click_run_all_across_gates: forbidden
+      workflow_state:
+        filename: WORKFLOW_STATE.yaml
+        role: progress_bookmark_only
+        task_authority: false
+        revalidation_on_resume: required
+        import_contract: schemas_v3_5/operator_artifact_contract_schema.yaml#/operator_artifact_contract_schema/workflow_state_import
+    reading_view_delivery_plan:
+      canonical_contract: schemas_v3_5/operator_artifact_contract_schema.yaml#/operator_artifact_contract_schema/reading_views
+      capability: ../skills/prompt-maker-review/SKILL.md
+      applies_to_all_adapters: true
+      automatic_applicability: full_chain_only_or_existing_explicit_full_chain_request
+      compact_or_one_prompt: no_automatic_reading_or_stage_status_pages
+      actual_environment_capability_determines_download_attachment_or_local_file_route: true
+      default_visibility: internal_working_or_stricter_applicable_classification
+      existing_output_files_inventory_is_coverage_owner: true
+      when_full_chain_selected: pair_exact_existing_substantive_intermediate_versions_then_each_new_delivered_file
+      content_coverage: every_substantive_file_including_multiple_lens_files_working_drafts_and_substantive_checks
+      final_document: preserve_requested_format_no_automatic_extra_recipient_HTML_edition
+      feedback: chat_only_no_HTML_feedback_or_approval_controls
+      presentation_dependency_or_new_gate: false
+      failure_route: record_precise_outstanding_presentation_failure_repair_when_possible_and_continue_otherwise_authorized_downstream_work
+      graph_node_gate_approval_ledger_or_state_engine: false
+    proposed_chain_architecture:
+      chain_type: governed_one_prompt | compact_workflow | full_chain
+      dependency_sequence: null
+      stages:
+        - id: null
+          purpose: null
+          semantic_owner: null
+          task_orchestrator: null
+          authorised_inputs: []
+          do_not_upload: []
+          required_parent_handoffs: []
+          accepted_parent_versions: []
+          depends_on: []
+          dependency_basis_and_early_start_counterfactual: []
+          may_run_in_parallel_with: []
+          context_boundary: same_chat | fresh_chat | governed_subagent | local_execution
+          context_preflight_required: true | false
+          execution_adapter: lean | plugin | other
+          route_assignment: inherit_default_route | explicit_route
+          execution_envelope_ref: null
+          execution_route_ref: inherit_default_route | exact_route_id_and_version | null
+          capability_role: strongest_primary_context | bounded_analytical_support | deterministic_mechanical_support | fresh_independent_reviewer
+          recommended_effort: low | standard | medium | high | extra_high | xhigh | max | ultra | highest_available | not_applicable
+          why_this_floor_is_needed: null
+          isolated_context_use: yes | no
+          validation_owner: null
+          merge_owner: null
+          return_to_task_orchestrator: true
+          self_advance_allowed: false
+          output_version: null
+          supersedes_version: null
+          repair_route_if_local_validation_fails: targeted_same_stage_repair | reopen_existing_semantic_owner
+          affected_revalidation_plan: []
+          fallback_if_unavailable: null
+          output_files: []
+          reading_views: []
+          reading_coverage_or_precise_outstanding_failure: []
+          reading_fields_rule: bind_each_eligible_output_file_to_exact_source_version_status_reading_revision_and_immutable_same_stem_HTML_path_or_content_based_exclusion_reason_under_reading_views
+          QA_gate: null
+          blocked_until: null
+          action_scoped_conditions: []
+    required_traceback_and_render_controls: {}
+    end_of_task_knowledge_capture_plan:
+      module_status: selected | conditional | excluded | explicitly_rejected
+      trigger_to_reassess: enabled_mode_accepted_milestone_or_explicit_capture_request
+      lean_default: excluded_without_capture_prompts
+      batching: normally_at_close_earlier_only_when_explicit_or_approved_knowledge_stage
+      first_substantive_artifact: knowledge_capture_proposal.md
+      automatic_substantive_wiki_write: false
+      approval_phrase_prefix: APPROVE WIKI UPDATE
+      exact_instruction_shape: APPROVE WIKI UPDATE <proposal_id> <hash_prefix>
+      bare_prefix_is_sufficient: false
+    prompt_files_to_create_after_approval:
+      - single_prompt_operator.html | prompt_chain_operator.html
+    chain_design_candidate_reading_view:
+      create_when: full_chain_applicability_holds_and_actual_complete_design_working_file_is_delivered
+      source: this_exact_complete_design_candidate_version
+      decision_owner_and_gate: operator_at_APPROVE_CHAIN_DESIGN
+      does_not_unlock_operator_console_or_execution: true
+    operator_approval_gate:
+      operator_console_or_runner_pack_created_now: false
+      approval_required_before_operator_console_or_runner_pack: true
+      required_phrase: APPROVE CHAIN DESIGN
+      separate_later_approval_message_authorizes_operator_creation: true
+      second_create_operator_request_required: false
+      chain_execution_authorized_by_design_approval_alone: false
+  completion_evidence_invariants:
+    - At design time, prospective execution checks remain not_run. Approval of the architecture is not approval of a future output.
+    - A deterministic pass requires evidence from the actually executed check bound to the criterion and exact artifact/input version.
+    - An expert_review pass requires the named authorized reviewer's actual assessment bound to the criterion and exact
+      artifact/input version; preserve independent-review separation whenever required by the task.
+    - A human_approval pass requires the actual human approval receipt within its scope and for the exact artifact/input version.
+    - An automated checker or unreviewed producer assertion cannot establish an expert_review or human_approval pass.
+    - Missing evidence, the wrong validator or version, a failed check, or an unmet real gate cannot be reported as pass.
+    - Completion of an unattended authorized segment does not establish acceptance of the final task or authorize the next gated segment.
+    - A reading view preserves these statuses from exact evidence and cannot create, upgrade, or replace any of them.
+    - A proposed action is checked against its own prerequisites, exact target and subject, actual decisions, authorized
+      range and remaining budget before presentation or dispatch. A waiting status alone cannot decide every action.
+    - A cancellation or explicit pause controls the whole affected instruction scope; a permitted repair or independent
+      branch cannot bypass it. A progress update needs no reply and never expands execution permission.
+    - A required approved-status reissue preserves the reviewed candidate, binds the actual receipt through explicit
+      lineage and validates permitted metadata-only differences; substantive successors need their own acceptance.
+  routing_invariants:
+    - Before nontrivial execution, this architecture or its existing handoff or workflow state records an observable
+      completion definition, sufficient checking, authorized actions, and actual stop conditions; no separate ledger is
+      created solely for these controls.
+    - Define one versioned default route and envelope plus each materially distinct execution route once. Fully compatible
+      ordinary unchanged stage nodes use inherit_default_route; materially different nodes name an explicit route.
+    - The default route reference and every explicit stage route reference resolve to the exact route and envelope version
+      approved in this design.
+    - A recommended effort value is a compatibility field and remains separate from the portable effort band, observed
+      platform effort label, and setting status.
+    - A fresh-chat or delegated packet expands its effective route into common instructions, the selected model profile,
+      and task-specific instructions once each so that the receiving context is self-contained without profile recital.
+    - Ordinary unchanged inheritance requires compatible capability, effort, context, independence, source and authority,
+      validator, fallback, budget, and applicable instructions plus a proportional sufficiency check.
+    - A material substitution stays inside the approved envelope only when every envelope field holds and full context
+      preflight passes.
+    - No named model is a portable default, and no model or effort recommendation is represented as an applied setting
+      without actual control evidence.
+    - Chain-design approval requires a resolved nonempty execution-envelope ID and version and concrete values for every
+      required envelope field.
+    - Chain-design approval requires the default route and every explicit material route to have a resolved ID, version,
+      exact envelope reference, valid stage coverage, resolved controls, validator, fallback, escalation condition, and
+      nonempty instructions applicable to its selected model profile.
+    - Model, effort, tool, and context controls declare advisory or required materiality. A required control names its
+      authority or reason, and setting_status never determines materiality.
+    - A legacy 3.6.2 explicit hard or required constraint remains required even when the new materiality field was absent;
+      a recommendation without express requirement authority is advisory. Local-only privacy, source and authority,
+      budget, capability, and independent-review separation cannot be silently weakened.
+    - Unavailable or unverified advisory effort does not block sufficient authorized current work or require a separately
+      approved fallback. A pending or missing required control blocks unless an already permitted alternative genuinely
+      satisfies the requirement. Capability, source and authority, budget, and required independence always remain hard.
+    - Null, empty, unknown, and schema placeholder values cannot satisfy approval or the all-envelope-fields-hold check.
+      A semantically valid not_applicable, no_fallback, or no_numeric_budget value is allowed only with one concise reason
+      for that field; concrete values need no field-by-field rationale.
+    - Every stage inherits the valid default route or names a valid explicit route, all references resolve to the exact
+      approved version, and no route names a nonexistent or contradictory stage.
+    - strongest_primary_context remains the public capability-role identifier for task-orchestrator ownership by a
+      permitted sufficient primary; it does not impose a universal strongest-model choice or forced upgrade.
+    - Canonical emitted context boundaries are same_chat, fresh_chat, governed_subagent, and local_execution. Normalize
+      legacy same_thread and local_folder_same_session inputs through 08_MODEL_EXECUTION_v3_5.yaml before approval or
+      all-envelope-fields-hold evaluation.
+  execution_shape_authority:
+    schema: schemas_v3_5/execution_shape_selection_schema.yaml
+    hard_rule: The readout must use that schema rather than a legacy single-prompt-exception block.

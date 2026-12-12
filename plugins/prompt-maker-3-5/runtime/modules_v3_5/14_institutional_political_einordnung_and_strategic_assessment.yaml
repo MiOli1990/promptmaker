@@ -1,0 +1,1092 @@
+module_14_institutional_political_einordnung_and_strategic_assessment_v3_5:
+  source_of_truth: this_module_implementation_with_public_external_interface
+  status: task_triggered_after_visible_need_check
+  module_family: adaptive_political_analysis_narrative_recommendation_argument_and_positioning
+  purpose: Build a task-specific political Einordnung, strategic assessment, argument backbone, or set of 
+    positioning options for a commissioning institution from source-backed premises. The module supplies a method, not a fixed institutional view. It may use 
+    supplied priorities of the commissioning institution, authorised leadership speeches, policy documents, theory sources, reporting, and stakeholder 
+    perspectives, or commission targeted research when the supplied packet is sparse.
+  external_interface:
+    accepts:
+      task_context:
+        - original_tasking_and_later_authoritative_updates
+        - supplied_sources_with_provisional_source_roles
+        - samples_with_style_or_genre_roles
+        - product_reader_speaker_language_format_and_length_constraints
+        - confidentiality_and_research_constraints
+        - confirmed_operator_decisions_and_material_unresolved_conflicts
+    returns:
+      module_14_plan:
+        activation:
+          status: selected|conditional|excluded
+          reason: null
+        political_question: null
+        analysis_depth: factual_context|political_einordnung|strategic_assessment|positioning_options|argument_backbone|proposed_argument_or_position|none
+        source_condition:
+          initial: rich_institutional_corpus|mixed_packet|sparse_packet|supplied_sources_only|no_usable_evidence|uncertain
+          current: supplied_only|researched_mixed_evidence_base|researched_rich_evidence_base|insufficient_evidence|uncertain
+          named_core_sources: []
+        research_decision:
+          needed: true|false|uncertain
+          permitted: true|false|uncertain
+          consequential_gaps: []
+        authority_boundary:
+          allowed_institutional_status: facts_only|attributed_positions|model_analysis|positioning_options|proposed_operator_authorised_line
+          prohibited_stronger_status: null
+        product_shape:
+          reader_facing_role: factual_context|interpretation|strategic_line|argument_backbone|options|none
+          internal_traceability_required: true|false
+        evidence_requirements:
+          required_source_roles: []
+          claim_support_and_locator_standard: null
+          currentness_or_verification_needs: []
+          unresolved_gaps_that_limit_depth: []
+        narrative_handoff:
+          destination_product_or_stage: null
+          reader_facing_function: null
+          required_elements: []
+          protected_boundaries: []
+        blocking_QA:
+          required_checks: []
+          block_on: []
+        blocking_unknowns: []
+    invariants:
+      - Infer the plan from task_context; do not ask the operator to configure Module 14 fields.
+      - Research need and research permission remain separate.
+      - Initial source condition is recorded before research and never overwritten.
+      - Samples control only their authorised style or genre dimensions, never facts or institutional position.
+      - Analysis, options, proposed lines, and verified adopted positions remain distinct.
+      - The concise plan is confirmed only through the existing CONFIRM CHAIN COMPONENTS gate.
+  implementation_boundary:
+    rule: Everything below the external interface is Module 14 implementation detail. Callers consume module_14_plan
+      and do not configure its need-check fields, artifact inventory, frame method, inference register, narrative method,
+      stage pattern, or QA subchecks.
+    compiles_privately:
+      - proportionate_compact_standard_or_expanded_stage_pattern
+      - source_gap_and_research_work
+      - evidence_frame_inference_counterargument_and_scenario_records
+      - narrative_derivation_mechanics_and_recommendation_derivation
+      - detailed_political_analysis_QA_subchecks_and_execution
+  core_principles:
+    source_grounded_not_source_confined: Every factual premise and attributable position needs support, but the final 
+      analytical proposition may be a transparent cross-source inference that no single source states verbatim.
+    adaptive_not_fixed: The module does not carry a permanent topic position, ideology, priority list, or stock 
+      argument. It constructs the relevant analytical frame from the current task, available sources, authorised 
+      research, reader, speaker or author capacity, and final genre.
+    politically_useful_not_safe_but_empty: The module must identify concrete tensions, interests, perceptions, 
+      mechanisms, risks, second-order effects, strategic choices, or positioning implications when the evidence supports
+      them. Generic statements that a topic is important for governance, partnerships, or the rules-based order do not 
+      pass.
+    institutional_boundary: Analysis may align with verified priorities or commitments of the commissioning institution, but it must not 
+      invent, overstate, or silently announce an official position of the commissioning institution, implementing organisation, government, regional body, or authorised speaker.
+    creativity_boundary: Candidate frames may be diverse and non-obvious. Reward a distinction or connection only when
+      it is supported, task-useful, and within the approved political question, analysis depth, source condition,
+      authority boundary, genre, and budget. Novelty alone is never a selection reason and never overrides task authority,
+      source quality, legal or factual accuracy, institutional fit, or genre.
+    reasoning_visibility_boundary: Preserve concise premise-to-inference bridges, counterarguments, and confidence in 
+      internal handoffs. Do not expose hidden chain-of-thought or internal module language in the reader-facing product.
+    source_condition_transition_integrity: Preserve the source condition at task entry and record every authorised 
+      research or extraction step that changes the usable evidence base. A sparse packet may become a researched mixed 
+      evidence base, but it must not be relabelled as if a rich corpus had been supplied from the start.
+    named_source_priority: Sources named by task authority or the operator remain the core evidence set unless they fail
+      authority, currentness, relevance, or usability checks. Targeted research supplements consequential gaps and does 
+      not silently displace the named core sources.
+  need_check:
+    run_for:
+      - commissioning-institution-facing Sachstand, briefing, speech, speaking points, background note, analysis, or strategy product
+      - implementing-organisation product written for a commissioning institution or in that institution's authorised author or speaker capacity
+      - product whose usefulness depends on explaining political relevance rather than facts alone
+    explicit_triggers:
+      - Einordnung
+      - Einschätzung
+      - Bewertung
+      - Kontroversen
+      - Bedeutung
+      - Relevanz
+      - Risiken
+      - Auswirkungen
+      - Ausblick
+      - Handlungsoptionen
+      - Positionierung
+      - Argumentationslinie
+      - political analysis
+      - strategic assessment
+      - implications for the relevant government, commissioning institution, implementing organisation, partner countries, or multilateral cooperation
+      - speech or speaking-points request requiring a political thesis or argument backbone
+    implicit_triggers:
+      - conflict_between_verified_commitments_and_observed_or_announced_behaviour
+      - politically_different_treatment_of_comparable_cases
+      - contested_partner_or_regional_narratives
+      - geopolitical_or_power_asymmetry
+      - likely_effect_on_partner_dialogue_or_the_relevant_government_credibility
+      - second_order_effects_for_development_cooperation
+      - actor_incentives_or_political_economy_shape_outcomes
+      - institutional_resilience_or_multilateral_credibility_risk
+      - source_packet_contains_commissioning_institution_priorities_leadership_speeches_and_external_analysis_that_need_synthesis
+      - factual_summary_would_meet_the_words_of_the_task_but_leave_the_reader_without_a_useful_judgment
+    do_not_activate_full_module_for:
+      - formatting_only
+      - direct factual extraction with no analytical use
+      - administrative email or scheduling task
+      - final rendering from an already approved draft
+      - single-source summary where the operator explicitly excludes analysis
+    output:
+      filename: institutional_political_einordnung_need_check.yaml
+      fields:
+        commissioning_institution_facing_product: true|false|uncertain
+        explicit_analysis_request: []
+        implicit_analysis_signals: []
+        recommended_analysis_level: 
+          factual_context|political_einordnung|strategic_assessment|positioning_options|argument_backbone|proposed_argument_or_position|none|uncertain
+        full_module_needed: yes|no|uncertain
+        reason: null
+        confirmation_route: existing_CONFIRM_CHAIN_COMPONENTS_only
+        separate_module_14_gate: false
+        political_question: null
+        research_authorisation: public_research_allowed|supplied_sources_only|internal_only|uncertain
+        source_condition: 
+          rich_institutional_corpus|mixed_packet|sparse_packet|supplied_sources_only|no_usable_evidence|uncertain
+        positioning_or_recommendation_authorised: yes|no|uncertain
+        initial_source_condition: 
+          rich_institutional_corpus|mixed_packet|sparse_packet|supplied_sources_only|no_usable_evidence|uncertain
+        current_evidence_base: 
+          supplied_only|researched_mixed_evidence_base|researched_rich_evidence_base|insufficient_evidence|uncertain
+        source_condition_transition_log: []
+        named_core_sources: []
+    gate: The full module remains selected, conditional, or excluded in the /chain component register and may not be 
+      silently activated or suppressed after component confirmation.
+  analysis_levels:
+    factual_context:
+      job: Select and connect facts and attributable positions without a material independent judgment.
+      reader_facing_permission: default_allowed
+    political_einordnung:
+      job: Explain why the facts matter politically, which tensions they expose, how actors or partners may interpret 
+        them, and which implications follow.
+      reader_facing_permission: default_allowed_when_requested_or_triggered
+    strategic_assessment:
+      job: Assess actor incentives, likely developments, conditions, second-order effects, institutional consequences, 
+        and material risks.
+      reader_facing_permission: allowed_with_confidence_and_scenario_boundaries
+    positioning_options:
+      job: Develop several institutionally plausible lines, with advantages, risks, trade-offs, red lines, and evidence 
+        needs.
+      reader_facing_permission: requires_task_or_operator_authorisation
+    argument_backbone:
+      job: Build the thesis, institutional anchors, mechanism, supporting premises, counterargument, qualification, and 
+        product-specific narrative spine for a speech, note, or briefing.
+      reader_facing_permission: internal_handoff_by_default
+    proposed_argument_or_position:
+      job: Select and build a proposed political line or position from authorised institutional anchors, evidence, 
+        theory, and analysis.
+      reader_facing_permission: requires_explicit_task_or_operator_authorisation
+      status_rule: Mark as proposed or operator-authorised. It is not an existing official position unless authoritative
+        sources establish it.
+  source_conditions:
+    rich_institutional_corpus:
+      examples:
+        - strategy or priorities PDF from the commissioning institution
+        - speeches or interviews by authorised leaders
+        - official positions of the relevant government or regional body
+        - programme or portfolio material
+        - several external articles or analytical reports
+      method:
+        - extract institutional priorities, commitments, red lines, vocabulary, and unresolved tensions separately
+        - map external facts, debates, partner perspectives, actor incentives, and theory separately
+        - build candidate political frames that connect the two layers without treating priorities as proof of external 
+          facts
+    mixed_packet:
+      examples:
+        - task description plus some official sources and several news or analysis pieces
+      method:
+        - classify source roles
+        - identify missing institutional anchors, actor positions, partner perspectives, and counterevidence
+        - commission only the research needed to close consequential gaps
+    sparse_packet:
+      examples:
+        - task description plus two or three news articles
+        - vague request for controversies or relevance
+      method:
+        - derive a provisional analytical question from task authority
+        - map claims and gaps in supplied articles
+        - design targeted research on current facts, official positions, stakeholder narratives, partner perspectives, 
+          incentives, comparable cases, and counterarguments
+        - keep all frames provisional until research handoffs pass QA
+    supplied_sources_only:
+      examples:
+        - the operator supplies priorities, speeches, articles, or reports but prohibits external research
+        - confidentiality or tool constraints limit the evidence base to authorised local material
+      method:
+        - classify and map the supplied evidence by role before frame generation
+        - record consequential evidence gaps and perspectives that cannot be checked
+        - generate only frames whose premises are supported by the authorised packet
+        - lower confidence, narrow scope, or return insufficient_evidence when a material bridge cannot be supported
+        - never fill gaps from model memory or present missing partner perspectives, current facts, or counterevidence 
+          as checked
+    no_usable_evidence:
+      method:
+        - do not improvise a position
+        - state the missing evidence categories
+        - request or conduct authorised research before frame selection
+    no_research_authorised:
+      status: compatibility_alias_for_supplied_sources_only
+      method: Apply the supplied_sources_only protocol.
+    transition_rule: Record initial_source_condition before research. Each later change belongs in 
+      source_condition_transition_log with the gap closed, source role added, authority, date, and resulting 
+      current_evidence_base. Never overwrite the initial condition.
+  source_role_extensions:
+    institutional_anchor_source:
+      use: Verified priorities, strategies, leadership commitments, policy objectives, red lines, and preferred vocabulary of the commissioning institution.
+      boundary: Shapes institutional fit and argument selection; does not prove external facts or mandate a conclusion.
+    ministerial_or_leadership_position_source:
+      use: Attributable statements by the relevant minister, state secretary, leadership figure, or authorised 
+        institutional voice.
+      boundary: Preserve speaker, date, context, and scope; do not generalise one speech into a permanent 
+        institution-wide position without support.
+    political_context_and_debate_source:
+      use: Quality reporting, expert analysis, think-tank work, academic analysis, and documented controversy.
+      boundary: Maps arguments, narratives, criticism, and mechanisms; does not replace primary sources for official 
+        measures or positions.
+    partner_or_regional_perspective_source:
+      use: Statements and analysis from partner governments, regional organisations, civil society, local experts, and 
+        regional media.
+      boundary: Do not infer partner perceptions solely from commissioning-institution or third-country accounts when direct partner or regional perspectives 
+        are available.
+    theory_or_concept_source:
+      use: A mechanism or conceptual backbone that helps explain the issue, such as credibility, double standards, 
+        political economy, securitisation, or institutional resilience.
+      boundary: A theory guides interpretation; it is not evidence that a mechanism operates in the current case.
+    programme_or_portfolio_source:
+      use: Verified development-policy objectives, instruments, partners, and implementation constraints.
+      boundary: Do not relabel thematic or geographic overlap as direct programme relevance.
+    internal_expert_or_colleague_assessment_source:
+      use: Task-specific professional judgment about political salience, likely reader knowledge, institutional 
+        practice, partner dialogue, implementation constraints, or plausible analytical angles.
+      boundary: Treat it as scoped expert input and a hypothesis generator, not automatic factual authority or 
+        institution-wide convention. Verify factual premises independently, preserve who supplied the judgment and in what 
+        context, and do not generalise beyond the relevant team, task, or product family without support.
+    official_fact_or_measure_source:
+      use: Primary or authoritative evidence for current facts, dates, laws, measures, mandates, procedures, and 
+        attributable official positions.
+      boundary: Controls factual and legal propositions; it does not by itself determine political meaning or the 
+        preferred line of the commissioning institution.
+  research_design:
+    categories_to_test:
+      - current_facts_and_timeline
+      - official_commissioning_institution_national_regional_or_other_relevant_positions
+      - authorised_leadership_priorities_and_language
+      - actor_interests_incentives_and_constraints
+      - partner_country_and_regional_perspectives
+      - political_and_media_debate
+      - theory_or_conceptual_mechanisms
+      - comparable_cases_and_precedents
+      - implementation_and_development_policy_spillovers
+      - internal_expert_or_colleague_judgments_and_their_verification_needs
+      - counterarguments_disconfirming_evidence_and_legal_or_factual_differences
+      - comparative_measurement_reconciliation
+      - political_trajectory_and_intervention_windows
+    rules:
+      - Use official or primary sources for facts, measures, mandates, and attributable positions.
+      - Use diverse authoritative secondary sources for controversy, mechanisms, interpretation, and debate mapping.
+      - Include direct partner or regional voices when partner perception is material.
+      - Research must be task-neutral and confidentiality-safe.
+      - Current or unstable claims require a stated cut-off and final currentness check.
+      - Do not force every commissioning-institution priority, leadership line, supplied article, theory source, or colleague hypothesis into
+        the selected argument.
+      - Use internal expert or colleague judgment to identify hypotheses, tacit constraints, and likely political 
+        salience; independently verify factual premises and preserve its scoped status.
+      - Record why a source or frame was omitted when it appeared relevant but failed currentness, authority, 
+        proportionality, or fit.
+    required_research_plan_fields:
+      - research_question
+      - evidence_category
+      - why_the_gap_is_consequential
+      - preferred_source_types
+      - direct_partner_or_regional_sources_needed
+      - currentness_requirement
+      - confidentiality_boundary
+      - stop_condition
+      - planned_output_handoff
+      - initial_source_condition
+      - current_evidence_base
+      - named_core_source_status
+      - measurement_comparability_if_triggered
+      - trajectory_or_intervention_window_if_triggered
+    stop_rule: Stop expanding research when the material gaps that could change the selected frame are closed or 
+      explicitly marked unresolved. Do not accumulate sources merely to increase apparent depth.
+  adaptive_stage_patterns:
+    compact:
+      use_when: One bounded analytical question, modest source packet, low source conflict, and no positioning options.
+      stages:
+        - political_context_map_and_inference_register
+      outputs:
+        - institutional_political_einordnung_map.yaml
+        - institutional_narrative_spine.yaml_when_reader_facing_narrative_is_triggered
+    standard:
+      use_when: Multiple source roles, politically sensitive inference, or product needs a clear argument backbone.
+      stages:
+        - institutional_anchors_and_issue_map
+        - candidate_frames_and_counterarguments
+        - selected_einordnung_and_product_application
+        - narrative_spine_selection_before_reader_facing_drafting_when_triggered
+      outputs:
+        - institutional_anchor_and_issue_map.yaml
+        - institutional_political_frame_options.yaml
+        - institutional_inference_register.yaml
+        - institutional_political_einordnung.yaml
+        - institutional_argument_backbone.yaml_when_needed
+        - institutional_narrative_spine.yaml_when_reader_facing_narrative_is_triggered
+    expanded:
+      use_when: Sparse evidence requiring research, several contested actor perspectives, high political sensitivity, or
+        explicit positioning options.
+      stages:
+        - supplied_source_map_and_gap_analysis
+        - institutional_anchor_research_or_extraction
+        - external_issue_actor_and_partner_perspective_research
+        - candidate_frame_generation
+        - inference_and_counterargument_validation
+        - selected_assessment_argument_backbone_or_positioning_options
+        - narrative_spine_selection_before_reader_facing_drafting_when_triggered
+        - independent_adversarial_QA
+      outputs:
+        - institutional_political_source_and_gap_map.yaml
+        - institutional_anchor_map.yaml
+        - institutional_external_political_context_map.yaml
+        - institutional_political_frame_options.yaml
+        - institutional_inference_register.yaml
+        - institutional_political_einordnung.yaml
+        - institutional_argument_backbone.yaml_when_needed
+        - institutional_positioning_options.yaml_when_authorised
+        - institutional_narrative_spine.yaml_when_reader_facing_narrative_is_triggered
+        - institutional_political_analysis_QA.yaml
+    selection_rule: Choose the smallest pattern that can preserve source roles, research sufficiency, inferential 
+      integrity, counterarguments, and product fit. Do not choose the compact pattern merely to reduce prompt count.
+  frame_generation:
+    integration_with_verbalized_sampling:
+      reference: ../05_DECISION_DIVERSITY_LENS_v3_5.md
+      rule: Reuse the small candidate-set method for substantive political frames after evidence mapping. This is 
+        distinct from the process-level decision-diversity gate. Candidate frames are hypotheses, not evidence.
+      output_name: political_frame_diversity_check
+      candidate_count: 3_default_2_for_narrow_question_4_to_5_for_high_stakes_multi_frame_analysis
+    candidate_frame_families:
+      - consistency_credibility_and_double_standard_risk
+      - partner_perception_postcolonial_or_regional_critique
+      - geopolitical_power_alliance_and_multilateral_tension
+      - actor_incentives_and_political_economy
+      - institutional_resilience_and_operational_effects
+      - development_policy_and_programme_spillovers
+      - civic_space_partner_and_implementation_risk
+      - precedent_signalling_and_rules_based_order
+      - distributional_effects_and_who_bears_costs
+      - communication_optics_and_reputational_risk
+      - custom_task_specific_frame
+    required_candidate_fields:
+      - frame_id
+      - analytical_question
+      - central_proposition
+      - source_backed_premises
+      - mechanism_or_reasoning_bridge
+      - affected_actors
+      - partner_or_regional_perspective
+      - institutional_anchor_or_tension
+      - counterargument_or_material_difference
+      - evidence_gap
+      - confidence
+      - political_sensitivity
+      - product_fit
+      - theory_or_mechanism_support
+      - disconfirming_evidence_considered
+      - causal_or_comparative_boundary
+    selection_priority:
+      - explicit_task_and_operator_instruction
+      - source_support_and_currentness
+      - institutional_fit_without_inventing_position
+      - reader_and_speaker_need
+      - partner_and_actor_relevance
+      - explanatory_power
+      - proportionality_to_genre_and_length
+      - originality
+    originality_rule: Reward originality only when it is a supported, task-useful distinction or connection. Novelty
+      alone is not a selection reason.
+  inference_register:
+    required_for:
+      - every material cross-source synthesis
+      - every analytical implication that no source states directly
+      - every causal or mechanism claim
+      - every scenario or forecast
+      - every positioning option
+      - every comparison carrying a double-standard or consistency implication
+    schema:
+      inference_id: null
+      proposition: null
+      classification: 
+        cross_source_synthesis|analytical_inference|mechanism_claim|scenario|normative_extension_from_priorities|strategic_recommendation|rhetorical_synthesis|positioning_option
+      source_backed_premises: []
+      premise_locators: []
+      reasoning_bridge: null
+      scope_conditions: []
+      institutional_anchor: null
+      affected_actors: []
+      partner_or_regional_perspective: null
+      material_differences_or_counterargument: null
+      alternative_explanation: null
+      counterevidence_considered: []
+      temporal_and_causal_boundary: null
+      confidence: high|medium|low|insufficient
+      political_sensitivity: high|medium|low
+      reader_facing_wording: null
+      caveat_required: null
+      prohibited_stronger_wording: null
+      institutional_status: 
+        existing_official_position|attributable_leadership_emphasis|operator_authorised_proposed_line|analytical_judgment_only|positioning_option|unresolved
+      source_locator_deltas: []
+      normative_or_value_judgment: null
+      research_gap_remaining: null
+    rules:
+      - The reasoning bridge must be concise and auditable, not hidden chain-of-thought.
+      - A source locator attaches to each premise, not to the inference as if a source stated it verbatim.
+      - Low-confidence analysis may appear only when the genre permits uncertainty and the caveat is useful.
+      - Insufficient evidence blocks reader-facing use.
+      - A normative extension from priorities must identify the value premise and explain why it is an extension rather 
+        than existing policy.
+      - A mechanism claim must distinguish evidence that the mechanism exists generally from evidence that it operates 
+        in the current case.
+      - Rhetorical synthesis may simplify structure but may not strengthen certainty, remove a counterargument, or 
+        convert analysis into official position.
+  drafting_insight_reconciliation:
+    purpose: Reconcile a material political insight discovered during drafting without enlarging the public interface or
+      treating preparation as a complete inventory of possible supported conclusions.
+    register: existing_inference_register
+    second_inference_register: forbidden
+    ordinary_supported_elaboration:
+      allowed: true
+      requires_new_operator_question_or_separate_artifact_per_sentence: false
+    material_insight_definition: A draft-originated political proposition that materially changes analysis,
+      recommendation, positioning, institutional status, or the narrative meaning passed to the product.
+    required_path:
+      - classify_the_proposition_under_the_existing_inference_register
+      - record_source_backed_premises_and_premise_locators
+      - record_concise_reasoning_scope_counterargument_boundaries_confidence_and_institutional_status
+      - run_the_existing_applicable_inference_institutional_positioning_and_political_QA_gates
+      - return_the_candidate_and_validation_result_to_the_task_orchestrator
+      - bind_acceptance_to_a_new_handoff_or_artifact_version_and_revalidate_affected_dependencies
+    semantic_owner_routing:
+      bounded_inference_from_unchanged_accepted_premises: named_Module_14_validator_then_return_to_task_orchestrator
+      new_source_or_changed_source_condition: existing_research_or_source_owner
+      new_main_frame_thesis_or_mechanism: existing_Module_14_analysis_owner
+      new_recommendation_or_institutional_position: existing_positioning_or_institutional_authority_owner
+      changed_analysis_level_or_product_contract: existing_task_or_product_authority_owner
+    drafting_context_may_self_accept: false
+    public_interface_change: none
+  argument_backbone:
+    create_when:
+      - speech_or_speaking_points_need_a_political_thesis
+      - briefing_or_note_needs_a_clear_argument_line
+      - supplied_institutional_priorities_and_leadership_sources_must_be_connected_to_external_evidence
+      - operator_requests_position_or_argument_basis
+    schema:
+      central_thesis: null
+      institutional_anchors: []
+      problem_definition: null
+      political_tension: null
+      mechanism: null
+      supporting_premises: []
+      partner_or_stakeholder_perspective: null
+      development_policy_relevance: null
+      counterargument: null
+      response_or_boundary: null
+      positioning_space: []
+      narrative_arc_or_section_jobs: []
+      protected_qualifications: []
+      source_locator_links: []
+      speaker_or_author_capacity: null
+      audience_problem: null
+      theory_or_mechanism_basis: null
+      evidence_sequence: []
+      likely_objection_or_resistance: null
+      call_to_action_or_positioning_function: null
+      lines_not_to_cross: []
+      confidence_and_uncertainty: null
+    product_adaptation:
+      speech: Convert the backbone into a coherent message arc and speaker-appropriate lines; do not read out the 
+        analytical schema.
+      sachstand: Convert it into a concise Einordnung that distinguishes facts, positions, and analysis.
+      briefing: Convert it into implications, risks, options, and decision points.
+      speaking_points: Convert it into short claims with supporting rationale and protected caveats.
+      strategy_note: Convert it into diagnosis, choices, trade-offs, and implementation implications.
+  positioning_options:
+    create_only_when:
+      - task_authority_requests_recommendations_or_positioning
+      - operator_explicitly_authorises_positioning_options
+      - final_product_is_an_options_or_strategy_product
+    required_fields:
+      - option
+      - institutional_fit
+      - supporting_anchors
+      - intended_effect
+      - advantages
+      - risks_and_tradeoffs
+      - partner_reception
+      - legal_or_policy_boundary
+      - evidence_gap
+      - reversibility_or_conditions
+    rule: Present options as options unless task authority or a verified current source establishes an adopted position.
+      Do not convert the selected analytical frame into an official recommendation by default.
+  required_handoffs:
+    always:
+      - institutional_political_einordnung_need_check.yaml
+    when_full_module_selected:
+      - one of institutional_political_einordnung_map.yaml or the standard or expanded handoff set
+      - inference_register_embedded_or_separate
+      - institutional_political_source_condition_transition.yaml
+    when_argument_backbone_needed:
+      - institutional_argument_backbone.yaml
+    when_positioning_options_authorised:
+      - institutional_positioning_options.yaml
+    when_visible_sources_required:
+      - source_locator_map.yaml_with_premise_level_locators
+    when_multiple_indices_or_country_trajectory_selection_is_material:
+      - comparative_measurement_reconciliation.yaml
+      - political_trajectory_and_intervention_window_map.yaml_when_country_or_programme_selection_is_material
+  QA_gates:
+    need_and_scope_gate:
+      fail_if:
+        - full module was activated without a trigger or operator confirmation
+        - explicit or implicit need was ignored without a visible reason
+        - requested analysis level was silently expanded into recommendations
+    source_role_gate:
+      fail_if:
+        - commissioning-institution priorities or a leadership speech are treated as proof of external facts
+        - reporting is used as an official position without attribution
+        - a style or precedent source becomes substantive evidence
+        - partner perception is inferred from Western sources alone when direct sources are available
+    research_sufficiency_gate:
+      fail_if:
+        - sparse supplied material is treated as a complete evidence base
+        - a consequential gap in current facts, actor positions, partner perspectives, or counterevidence remains 
+          unexamined
+        - current political claims lack a cut-off or final currentness check
+    frame_diversity_gate:
+      fail_if:
+        - the first safe or generic frame is selected without testing alternatives when the question is politically open
+        - candidate frames are invented without source-backed premises
+        - novelty is used as a selection reason
+    inference_integrity_gate:
+      fail_if:
+        - a material inference lacks supported premises and locators
+        - a source is cited as if it stated the model's inference verbatim
+        - the reasoning bridge omits a material causal, legal, or comparative difference
+        - confidence exceeds the evidence
+    comparison_and_double_standard_gate:
+      fail_if:
+        - compared cases are treated as identical despite material legal or factual differences
+        - a perception or credibility risk is presented as proven legal inconsistency
+        - different treatment is described without checking whether the situations are comparable enough for the claimed
+          implication
+    counterargument_gate:
+      fail_if:
+        - the selected frame ignores a plausible alternative explanation or contrary source
+        - the counterargument is a token sentence that does not test the proposition
+    causal_and_temporal_gate:
+      fail_if:
+        - temporal sequence contradicts the proposed mechanism
+        - correlation, common cause, or political opportunity is described as direct causation without evidence
+        - a scenario lacks conditions or time horizon when those are material
+    institutional_boundary_gate:
+      fail_if:
+        - analysis is labelled as an official position of the commissioning institution, implementing organisation, government, regional body, or authorised speaker without authority
+        - a supplied priority is forced into the argument despite weak topic fit
+        - one speech is generalised beyond its speaker, date, or context without support
+    political_usefulness_gate:
+      fail_if:
+        - the Einordnung states only that the topic is important, complex, or relevant
+        - the product contains facts and caveats but no concrete tension, implication, mechanism, risk, or choice when 
+          analysis was requested
+        - development-policy relevance is generic and not connected to actors, instruments, partner relations, or 
+          implementation
+    positioning_authorisation_gate:
+      fail_if:
+        - the module recommends a commissioning institution or implementing organisation position without task or operator authority
+        - options hide trade-offs or present one line as predetermined
+    argument_backbone_gate:
+      fail_if:
+        - central thesis, institutional anchors, mechanism, evidence, and counterargument do not cohere
+        - the backbone becomes a source dump or list of priorities
+        - the final product exposes the schema instead of using it
+    product_application_gate:
+      fail_if:
+        - a speech reads like a policy memo
+        - a Sachstand becomes an advocacy paper without authority
+        - a briefing hides decisions or trade-offs inside background prose
+        - protected qualifications disappear during compression or StopSlop cleanup
+    independent_adversarial_gate:
+      requirement: A fresh independent reviewer must test the selected frame against source locators, counterevidence,
+        institutional boundaries, partner perspectives, and product fit before final reader-facing approval for 
+        high-sensitivity work.
+    source_diversity_and_representativeness_gate:
+      fail_if:
+        - a claim about partner, regional, or stakeholder perception relies only on distant external commentary when 
+          direct evidence is reasonably available
+        - the source set represents one political viewpoint while the product claims a broad controversy map
+        - volume of sources is mistaken for representativeness
+    theory_and_mechanism_gate:
+      fail_if:
+        - a theory source is treated as proof that the mechanism operates in the current case
+        - the selected mechanism has no case-specific evidence or clearly marked uncertainty
+        - an attractive concept is forced into the argument despite weak explanatory value
+    normative_extension_gate:
+      fail_if:
+        - a proposed line is derived from priorities without identifying the normative bridge
+        - a value-based extension is presented as existing policy
+        - the model hides a contested value choice inside apparently factual language
+    frame_to_product_gate:
+      fail_if:
+        - the selected political frame does not answer the task-specific question
+        - the frame is too broad or abstract for the reader, speaker, genre, or available space
+        - the final product loses the mechanism, counterargument, or institutional boundary that justified the frame
+    post_human_edit_revalidation_gate:
+      requirement: Material colleague or operator edits to political conclusions must trigger renewed factual, legal, 
+        attribution, premise, inference-strength, counterargument, source-locator, and product-surface QA.
+    source_condition_transition_gate:
+      fail_if:
+        - initial source condition is overwritten after research
+        - a sparse packet is presented as a supplied rich corpus
+        - research additions lack a gap, source role, authority, or confidence effect
+        - named core sources are displaced without a recorded reason
+    comparative_measurement_reconciliation_gate:
+      fail_if:
+        - headline numbers with different denominators or concepts are mechanically compared or aggregated
+        - coverage period, universe, unit of analysis, or measurement concept is missing for a material report claim
+        - cross-report consensus is claimed beyond the proposition the methods support
+        - country counts or percentages are presented as global totals when the source covers only a 
+          transformation-country subset
+    trajectory_and_intervention_window_gate:
+      fail_if:
+        - partner examples are selected only for severity, ranking, or narrative convenience
+        - the assessment ignores verified democratic resilience, resistance, opening, or recovery evidence that changes 
+          the implication
+        - programme implications are generic and not linked to a mechanism, actor, risk, or opportunity window
+        - external support is proposed without local or partner agency, political-risk, and do-no-harm considerations 
+          when material
+    named_core_source_gate:
+      fail_if:
+        - an operator-named main source disappears from the evidence base without an explicit authority, usability, 
+          currentness, or relevance finding
+        - supplementary research becomes the main basis while the named sources are reduced to decorative citations
+  fail_if:
+    - the module outputs a stock institutional paragraph unrelated to the current task
+    - source-backed analysis is reduced to source summary because no source states the conclusion verbatim
+    - speculative political claims enter final prose without an inference register and confidence boundary
+    - the model confuses an analytical frame with task authority or institutional position
+    - the module is named or explained in reader-facing prose unless methodology is requested
+    - a sparse packet is relabelled as a rich supplied corpus after research
+    - multiple indices are concatenated without methodology and denominator reconciliation
+    - partner-country implications use decline rankings without a trajectory or intervention-window test
+    - a material political insight discovered during drafting bypasses the existing inference register or applicable gates
+    - the drafting context accepts its own material political insight or silently changes the narrative handoff
+  allowed_inference_classes:
+    cross_source_synthesis: Combine supported facts or positions without adding a contested causal claim.
+    analytical_inference: Derive a bounded implication from supported premises.
+    mechanism_claim: Explain how an effect may occur and record the causal boundary and alternative mechanisms.
+    scenario: State a possible development with conditions, time horizon, and uncertainty.
+    normative_extension_from_priorities: Derive a proposed line from authorised priorities or values; label it as an 
+      extension, not existing policy.
+    strategic_recommendation: Propose an action or stance with benefits, risks, trade-offs, and conditions; requires 
+      mandate or operator authorisation.
+    rhetorical_synthesis: Turn approved anchors and analysis into an argument line for a speech or speaking points 
+      without changing factual meaning.
+  worked_use_patterns:
+    rich_institutional_corpus_speech:
+      inputs:
+        - priorities or strategy PDF from the commissioning institution
+        - speeches or interviews by authorised leaders
+        - theory or conceptual sources
+        - articles and analysis from different perspectives
+        - event, audience, and speaker brief
+      method:
+        - Separate formal priorities from recurring leadership emphasis and voice.
+        - Map theoretical mechanisms and current political debate.
+        - Generate several argument backbones and test counterarguments.
+        - Select or present options according to task authority and operator authorisation.
+        - Translate the selected backbone into speech structure, lines, and protected qualifications.
+      outputs:
+        - institutional_anchor_map.yaml
+        - institutional_political_frame_options.yaml
+        - institutional_inference_register.yaml
+        - institutional_argument_backbone.yaml
+    sparse_packet_current_affairs_task:
+      inputs:
+        - task context
+        - two or three news articles
+        - limited internal background
+      method:
+        - Identify the unresolved political questions implied by the task.
+        - Research current official positions, verified facts, partner or regional criticism, relevant mechanisms, and 
+          competing interpretations.
+        - Generate task-specific frames such as consistency, partner perception, geopolitical power, operational 
+          effects, or multilateral credibility only when supported.
+        - Test chronology, legal or factual differences, and alternative explanations before drafting the Einordnung.
+      outputs:
+        - institutional_political_source_and_gap_map.yaml
+        - institutional_external_political_context_map.yaml
+        - institutional_political_frame_options.yaml
+        - institutional_inference_register.yaml
+        - institutional_political_einordnung.yaml
+  creative_permission:
+    allowed: Formulate a supported, task-useful, and bounded political interpretation, proposed argument, or positioning
+      option that no source states verbatim when the premises, reasoning bridge, counterevidence, confidence,
+      institutional status, and approved product use are recorded. Originality may strengthen usefulness but is never
+      sufficient by itself.
+    not_allowed:
+      - invent facts
+      - invent actor motives
+      - invent consensus
+      - invent causation
+      - invent an official position of the commissioning institution or an authorised speaker
+      - use novelty as a substitute for evidence
+  task_specific_adaptation:
+    rich_corpus_rule: Extract institutional anchors, attributable authorised-leadership emphasis, theory, evidence, partner perspectives, 
+      programme implications, and counterevidence as separate roles before argument design.
+    sparse_packet_rule: Create a gap map, conduct authorised targeted research, then generate and test political frames.
+      Do not use model memory as the missing evidence layer.
+    selection_rule: The same method applies across topics; source availability changes the research path and stage 
+      count, not the epistemic standard.
+    operator_control: The component review must expose the recommended analysis level, source condition, evidence
+      requirements, narrative handoff, blocking QA, and any positioning authorisation request before full chain design.
+  high_sensitivity_conditions:
+    - proposed official or authorised speaker line
+    - accusation of double standards or inconsistency
+    - forecast of partner reaction
+    - claim about actor motives
+    - legal or sanctions implications
+    - recommendation affecting partner relations, funding, public positioning, or institutional commitments
+    - high reputational or geopolitical stakes
+  source_condition_transition_protocol:
+    output: institutional_political_source_condition_transition.yaml
+    required_fields:
+      - initial_source_condition
+      - named_core_sources
+      - research_authorisation
+      - material_gaps_at_entry
+      - transition_events
+      - current_evidence_base
+      - remaining_gaps
+      - effect_on_analysis_level_and_confidence
+    transition_event_fields:
+      - event_id
+      - research_or_extraction_action
+      - gap_closed_or_narrowed
+      - source_added
+      - source_role
+      - authority_and_currentness
+      - effect_on_candidate_frames
+      - effect_on_confidence
+      - unresolved_limit
+    rules:
+      - Classify the packet before research or broad extraction begins.
+      - Preserve operator-named reports, priorities, speeches, or articles as named_core_sources unless an explicit 
+        exclusion is recorded.
+      - Research may enrich a sparse or mixed packet; it may not erase the fact that the initial packet lacked 
+        particular institutional, partner, or counterevidence layers.
+      - A researched mixed evidence base is not the same as a supplied rich institutional corpus.
+      - If research is blocked or unavailable, keep the initial condition and reduce scope or confidence.
+  comparative_measurement_and_trajectory_protocol:
+    activate_when:
+      - two_or_more_indices_reports_or_datasets_are_used_to_describe_the_same_political_trend
+      - country_or_partner_examples_are_selected from several measurement systems
+      - the product moves from global trend evidence to programme or policy implications
+    outputs:
+      - comparative_measurement_reconciliation.yaml
+      - political_trajectory_and_intervention_window_map.yaml_when_country_or_programme_selection_is_material
+    measurement_reconciliation_fields:
+      - source_id
+      - publication_date
+      - observation_period
+      - geographic_universe
+      - unit_of_analysis
+      - concept_measured
+      - method_and_evidence_type
+      - scale_or_regime_classification
+      - weighting_or_aggregation
+      - uncertainty_or_revision_policy
+      - headline_numbers_retained
+      - valid_cross_source_inference
+      - invalid_direct_comparisons
+      - source_locator_deltas
+    measurement_rules:
+      - Do not add, average, rank, or directly compare headline numbers across different universes, concepts, scales, or
+        periods.
+      - Use convergence language only for the proposition on which methods genuinely converge.
+      - Preserve disagreement and explain whether it arises from concept, coverage, period, threshold, weighting, or 
+        uncertainty.
+      - State the denominator or universe whenever a percentage or country count could be mistaken for a global total.
+      - Do not use the same label, such as democracy or autocracy, as evidence that reports operationalise it 
+        identically.
+    trajectory_fields:
+      - country_or_context
+      - commissioning_institution_or_product_relevance
+      - trajectory
+      - evidence_and_period
+      - drivers_or_mechanisms
+      - resistance_or_protective_factors
+      - risk_window
+      - opportunity_or_recovery_window
+      - partner_or_local_actor_perspective
+      - possible_intervention_logic
+      - do_no_harm_or_political_risk
+      - confidence
+      - source_locator_deltas
+    allowed_trajectory_states:
+      - deterioration
+      - authoritarian_consolidation
+      - contested_resistance
+      - opening
+      - democratic_recovery
+      - resilient_democracy
+      - mixed_or_uncertain
+    trajectory_rules:
+      - Do not select partner countries only because they rank poorly or declined most.
+      - Balance acute risk, strategic relevance, local demand, institutional leverage, and plausible openings for 
+        protection or recovery.
+      - Treat elections, courts, media, civil society, anti-corruption bodies, local government, and social movements as
+        possible mechanisms, not a fixed checklist.
+      - A positive opening does not erase fragility; a negative trajectory does not prove that external support has no 
+        leverage.
+      - Programme implications remain task-specific and may include protection, resilience, recovery, adaptation of 
+        government channels, or support to non-state actors when supported.
+  active_rule_groups:
+    institutional_editorial_intelligence:
+      adaptive_scope_clarification:
+        rule: The module provides tools for task-specific political analysis, narrative, and recommendations. It 
+          contains no fixed story, priority list, partner-country requirement, recommendation set, or commissioning institution position.
+        examples:
+          - A rich packet may combine a mandate, current priorities of the commissioning institution, authorised leadership speeches, theory, programme 
+            material, and plural external evidence into a speech argument backbone.
+          - A sparse packet may begin with a task and a few articles, then commission targeted research before creating 
+            a task-specific political Einordnung.
+          - A report-synthesis task may use the mandate and priorities to select findings and derive recommendations 
+            without forcing a branded framework.
+      institutional_mandate_or_work_function_input:
+        source_role: institutional_mandate_or_work_function_source
+        purpose:
+          - define what kinds of analysis, advice, portfolio support, positioning, or implementation are institutionally
+            in scope
+          - identify thematic fields and instruments that may guide relevance selection
+          - clarify the intended use of the product
+        boundaries:
+          - not task authority
+          - not a topic-specific official position
+          - not a requirement to include every named thematic field
+      priority_selection_and_weighting:
+        default_mode: model_proposes_relevant_subset_with_rationale_and_operator_override
+        operator_options:
+          - operator_selects_priorities
+          - model_selects_and_operator_may_override
+          - use_all_only_when_task_authority_requires_it
+          - not_applicable
+        required_handoff: institutional_priority_selection.yaml_when_priorities_are_material
+        required_fields:
+          - candidate_priorities
+          - source_locators
+          - formal_priority_or_leadership_emphasis
+          - relevance_to_task
+          - relevance_to_mandate
+          - selected_priorities
+          - rejected_priorities
+          - reasons
+          - tensions_or_conflicts
+          - operator_status
+        rules:
+          - Select only priorities that sharpen diagnosis, weighting, recommendations, or institutional fit.
+          - Do not force priorities into the narrative merely because they were supplied.
+          - Priority sources may support normative extensions but do not prove empirical claims.
+      partner_country_relevance_check:
+        default: not_triggered
+        triggers:
+          - task authority explicitly names partner countries or a country list
+          - the mandate or current priorities make bilateral, regional, portfolio, or partner application part of the 
+            requested job
+          - operator selects partner-country analysis
+        output_modes:
+          - none
+          - illustrative_examples
+          - dedicated_analysis
+          - annex_or_crosswalk
+        rules:
+          - Each selected country must perform a declared analytical, narrative, portfolio, or decision function.
+          - Do not create a partner-country catalogue merely because the product is commissioning-institution-facing.
+          - Apply trajectory, local agency, political window, leverage, and do-no-harm analysis only when country 
+            application is material.
+      recommendation_derivation_pipeline:
+        trigger_when:
+          - recommendations_or_Handlungsempfehlungen_requested
+          - strategy_or_options_product
+          - selected genre normally requires actionable implications
+        stages:
+          - mandate_scope: Use the institutional mandate or work function to define which actors, instruments, and 
+              advisory functions are in scope.
+          - evidence_diagnosis: Extract report findings, changes, mechanisms, risks, openings, and direct source 
+              recommendations.
+          - priority_filter: Select and weight the evidence through current institutional priorities and verified 
+              leadership emphasis.
+          - feasibility_test: Use programme, portfolio, political, and implementation evidence to test available 
+              instruments, constraints, trade-offs, local agency, and do-no-harm risk.
+          - partner_application: Apply to partner countries or regions only when the partner-country relevance check is 
+              triggered.
+          - recommendation_options: Generate a small set of recommendation candidates and classify their authority.
+          - selection_and_wording: Select or present options according to task and operator authority, then adapt to 
+              genre.
+        recommendation_classes:
+          - direct_source_recommendation
+          - adapted_source_recommendation
+          - cross_source_synthesis
+          - normative_extension_from_priorities
+          - strategic_recommendation
+        required_fields:
+          - recommendation
+          - intended_actor
+          - objective
+          - evidence_and_locators
+          - mandate_fit
+          - priority_fit
+          - mechanism
+          - instrument_or_action
+          - partner_or_regional_application_if_triggered
+          - conditions_and_timing
+          - risks_tradeoffs_and_do_no_harm
+          - confidence
+          - authority_class
+          - institutional_status
+          - prohibited_stronger_wording
+        rule: The model may synthesise recommendations from evidence, mandate, and priorities. It must not present a 
+          synthesis as a verbatim report recommendation or an adopted commissioning institution position.
+      narrative_and_political_story_design:
+        trigger_when:
+          - political_Einordnung_or_strategic_assessment_selected
+          - speech_or_briefing_needs_a_thesis
+          - style_format_target_uses_interpretive_headings_or_narrative_progression
+          - question_by_question_structure_would_feel_robotic_or_fragmented
+        output: institutional_narrative_spine.yaml
+        process:
+          - define the institutional and reader job of the product
+          - classify evidence by narrative function rather than source file
+          - generate two to four candidate narrative arcs with the verbalized-sampling method
+          - test each arc against task authority, mandate, selected priorities, evidence, genre, reader knowledge, 
+            political usefulness, and protected caveats
+          - select one arc and allocate section or bullet jobs before drafting
+        narrative_functions:
+          - headline_scale_or_change
+          - political_tension_or_problem
+          - mechanism_or_actor_strategy
+          - partner_or_stakeholder_effect
+          - variation_resilience_or_opening
+          - institutional_implication
+          - recommendation_choice_or_endpoint
+        required_fields:
+          - central_political_claim
+          - reader_problem_or_need
+          - narrative_arc
+          - evidence_sequence
+          - mechanism_and_actors
+          - tension_or_stakes
+          - variation_agency_or_opening_when_material
+          - partner_country_role_if_triggered
+          - institutional_implication
+          - recommendation_or_endpoint_if_authorised
+          - heading_strategy
+          - concrete_examples
+          - protected_qualifications
+          - rejected_arcs_and_reasons
+        rules:
+          - Do not hard-code an alarm-to-agency arc; select the arc the current task and evidence support.
+          - Do not preserve the prompt's question order or report-by-report structure when the approved genre calls for 
+            political synthesis.
+          - Interpretive headings may state a bounded political proposition when evidence and style target support them.
+          - Use concrete actor-action-consequence language where possible; avoid empty nominalisations and symmetrical 
+            policy triads.
+          - Political vividness must not become sensationalism or unsupported advocacy.
+      conceptual_framework_policy:
+        new_document:
+          rule: The model may propose improved conceptual frameworks or organising logics.
+          named_framework_gate: A new named framework requires clear reader benefit, evidence fit, no forced symmetry, 
+            and operator confirmation when visible.
+        revision_or_existing_target:
+          rule: Preserve the established conceptual architecture by default and offer improvements separately.
+        distinction: A narrative arc or interpretive heading is not automatically a new conceptual framework.
+      methodology_visibility_boundary:
+        default: internal_only
+        visible_only_if:
+          - methodology_is_requested
+          - a concise caveat prevents a material false comparison or misunderstanding
+          - the genre or style target expects it
+        rules:
+          - Comparative measurement reconciliation belongs in internal handoffs by default.
+          - Do not expose the research or QA machinery merely because it was rigorous.
+          - When a caveat must surface, state the substantive limitation in the shortest genre-appropriate form.
+      optional_modular_reuse_boundary:
+        rule: Copy-and-reuse QA belongs only to products intended as modular inputs, Kernaussagen, speaking points, or 
+          reusable briefing units. Integrated prose products do not trigger it by default.
+      StopSlop_interaction:
+        rule: StopSlop runs after evidence, institutional position, narrative spine, genre, style-format target,
+          protected political language, citations, and hard budget are locked. It is a minimum-edit diagnostic, not a
+          second narrative or simplification stage.
+        comparison_basis: >-
+          Compare the actual assembled product with the exact accepted narrative and inference handoff. Preserve
+          actor, source attribution, adoption status, modality, negation, conditions, time and scope. A phrase score,
+          familiar wording or smoother cadence cannot turn an option into an adopted commitment or strengthen a
+          supported possibility. Retain firm conclusions where evidence and speaker authority support them; preserve
+          unfamiliar precise terms and useful bounded synthesis. Route changed meaning through the existing owner
+          and successor-version controls, including when assembly or layout repair introduced it.
+        preserve:
+          - central political claim and reader job
+          - political tension, actors, mechanisms, evidence order, counterargument, and endpoint
+          - interpretive headings approved by the style target
+          - concrete actor-action-consequence language
+          - source-backed political vocabulary
+          - modality and caveats
+          - deliberate narrative rhythm
+        reject:
+          - cleanup that converts the selected narrative into generic answer sections
+          - English-specific blanket rules applied mechanically to German institutional prose
+          - removal of a supported tension or political implication merely because it sounds emphatic
+          - synonym replacement that weakens a protected political or technical term
+          - evidence reordering performed only for smoother prose
+          - edits whose stylistic gain is smaller than their semantic narrative or genre risk
+      QA_gates:
+        mandate_and_priority_fit_gate:
+          fail_if:
+            - mandate is treated as task authority or topic position
+            - priorities are not selected for task relevance
+            - rejected priorities and reasons are missing when selection is consequential
+        recommendation_derivation_gate:
+          fail_if:
+            - recommendation provenance or authority class is unclear
+            - mandate, evidence, priority filter, feasibility, and partner application are collapsed into one 
+              unsupported step
+            - the recommendation lacks actor, mechanism, instrument, conditions, risk, or evidence
+        narrative_spine_gate:
+          fail_if:
+            - the final structure merely answers task questions in order despite an approved narrative target
+            - evidence remains grouped by source instead of narrative function
+            - the central claim, mechanism, tension, and institutional endpoint do not cohere
+        concrete_political_language_gate:
+          fail_if:
+            - generic abstractions replace identifiable actors, actions, and consequences
+            - vivid headings or phrases are unsupported, sensational, or inconsistent with the style target
+        partner_country_trigger_gate:
+          fail_if:
+            - partner-country analysis appears without a trigger
+            - countries lack a declared function in the argument or recommendation
+        conceptual_framework_gate:
+          fail_if:
+            - a named framework is created without reader benefit or operator confirmation
+            - a revision silently replaces the accepted architecture
+        methodology_visibility_gate:
+          fail_if:
+            - internal reconciliation or process detail enters final prose without need
+            - a necessary caveat is hidden and creates a false comparison
+        StopSlop_genre_preservation_gate:
+          fail_if:
+            - cleanup weakens or genericises the political narrative
+            - protected headings, qualifications, or source-backed terminology disappear
+            - central claim, actors, mechanism, evidence progression, counterargument, or endpoint changes
+            - cleanup makes the prose smoother but less institutionally useful

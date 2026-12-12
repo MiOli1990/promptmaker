@@ -1,0 +1,61 @@
+prompt_maker_presets_v3_5:
+  rule: Presets prefill recommendations. They never bypass lifecycle gates, override task authority, or silently confirm modules.
+  legacy_alias_rule: Resolve a legacy alias case-insensitively to the named current preset with all its controls. An alias does not upgrade or reapprove an older version-bound chain; retain its accepted package until an explicit version change is authorized.
+  presets:
+    - id: generic_one_prompt
+      label: Governed one prompt
+      recommended_shape: governed_one_prompt
+      use_when: One bounded deliverable, stable authority, small source packet, and no independent research or lens branch.
+      operator_artifact: single_prompt_operator.html
+    - id: newsletter
+      label: Newsletter module
+      legacy_aliases: [govticker]
+      recommended_shape: governed_one_prompt
+      lifecycle: normal_understand_component_design_approval_lifecycle
+      use_when: Exactly one supplied source must become exactly one German newsletter entry and its Region and Monat can be resolved under the required preflight controls.
+      required_controls:
+        - presets_v3_5/newsletter/NEWSLETTER_PROMPT_v3_5.md
+        - presets_v3_5/newsletter/NEWSLETTER_STYLE_AND_QA_v3_5.yaml
+        - stop-slop-main/SKILL.md
+      operator_artifact: single_prompt_operator.html
+      disqualify_when:
+        - more_than_one_substantive_source
+        - broad_web_research_requested
+        - output_is_not_one_newsletter_entry
+        - Region_or_Monat_eligibility_remains_unresolved
+    - id: single_document_summary
+      label: One-document summary
+      recommended_shape: governed_one_prompt
+      use_when: One readable source and one clearly specified summary product.
+      operator_artifact: single_prompt_operator.html
+    - id: short_introduction
+      label: Short speech or introduction
+      recommended_shape: governed_one_prompt
+      use_when: One small primary source packet, a fixed speaker and audience, and a short spoken output without a separate analytical lens.
+      operator_artifact: single_prompt_operator.html
+    - id: one_document_sachstand
+      label: One-document Sachstand
+      recommended_shape: governed_one_prompt
+      use_when: One substantive source, one stable product/style contract, and no separate research branch.
+      operator_artifact: single_prompt_operator.html
+    - id: compact_speaking_points
+      label: Multi-source speaking points
+      recommended_shape: compact_workflow
+      use_when: Several source roles, a style target, or one bounded institutional lens must be reconciled before drafting.
+      operator_artifact: prompt_chain_operator.html
+    - id: country_governance_screening
+      label: Country governance screening
+      recommended_shape: compact_workflow
+      use_when: Several current indicators, public research, institutional priorities, source reconciliation, and a short final brief are required.
+      operator_artifact: prompt_chain_operator.html
+    - id: stakeholder_mapping
+      label: Stakeholder mapping
+      recommended_shape: compact_workflow
+      escalation_shape: full_chain
+      use_when: Actors must be researched, classified, weighted, and connected to a specific institutional use.
+      operator_artifact: prompt_chain_operator.html
+    - id: multi_source_briefing
+      label: Multi-source briefing package
+      recommended_shape: full_chain
+      use_when: Several deliverables, research branches, theory or institutional lenses, comparative evidence, or exact rendering are required.
+      operator_artifact: prompt_chain_operator.html

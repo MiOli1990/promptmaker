@@ -1,0 +1,327 @@
+model_execution_profiles_v3_5:
+  purpose: >-
+    Select an economical sufficient model, effort band, context boundary, and
+    validator without making the method depend on a model name, subscription,
+    or platform control that may not exist.
+  portable_routing_policy:
+    applies_at:
+      - task_start
+      - before_a_materially_different_stage_or_delegation
+    assessment_overhead: proportional_to_the_decision
+    small_coherent_task_behavior: assess_briefly_and_continue_in_the_current_context_when_sufficient
+    expose_route_when: the_stage_is_materially_distinct_delegated_substituted_or_consequentially_limited
+    default_route_rule: Resolve one versioned default execution route for the task. Ordinary unchanged stages inherit it;
+      a materially different stage uses an explicit versioned route.
+    no_named_model_is_a_portable_default: true
+    model_profile_applies_only_after_that_model_is_selected: true
+    explicit_operator_budget_model_restriction_stage_approval_and_authority_boundary_remain_controlling: true
+    decision_factors:
+      - required_result_and_acceptance_evidence
+      - ambiguity_source_condition_domain_judgment_error_consequence_and_checkability
+      - available_models_tools_reasoning_controls_context_capacity_and_permitted_actions
+      - direct_deterministic_work_same_context_work_or_bounded_delegation
+      - context_transfer_validation_retry_latency_and_operator_cost
+      - minimum_context_packet_validator_fallback_and_escalation_conditions
+    reassess_when:
+      - assignment_or_acceptance_standard_changes_materially
+      - evidence_conflicts_or_required_sources_change
+      - bounded_worker_cannot_complete_the_assignment
+      - repair_repeats_without_progress
+      - model_tool_effort_or_context_availability_changes
+      - quality_budget_or_independence_assumptions_no_longer_hold
+    retry_rule: preserve_diagnostic_evidence_and_accepted_work_then_escalate_instead_of_repeating_without_progress
+  economy_and_sufficiency:
+    objective: lowest_expected_total_work_that_still_reaches_the_required_quality_and_acceptance_evidence
+    total_work_includes: [execution, context_transfer, validation, repair, latency, operator_effort]
+    effort_rule: Use a sufficient supported effort band. Low effort is not automatically economical, and maximum effort is not universal.
+    capability_floor_rule: Never assign work below the task-relevant minimum capability or acceptance standard.
+    cheaper_sufficient_route_rule: A less expensive route is valid when it meets the same capability floor, envelope, validation, and acceptance standard.
+    model_name_is_not_authorization_or_proof_of_capability: true
+  capability_roles:
+    strongest_primary_context:
+      identifier_status: legacy_public_compatibility_identifier
+      task_role: task_orchestrator
+      owns: [task_authority_and_source_weighting, accepted_handoff_versions_and_dependency_frontier, bounded_stage_dispatch_and_return_validation, legal_next_stage_and_repair_routing, institutional_or_political_judgment, narrative_and_recommendation_logic, substantive_merge, final_reader_facing_draft, final_QA_and_acceptance]
+      meaning: primary_ownership_served_by_a_permitted_context_that_is_sufficient_for_the_task_and_total_work
+      rule: Select a permitted primary that meets the task capability and acceptance requirements at reasonable total
+        cost. Keep a sufficient current primary when greater capability offers no material benefit; use greater capability
+        when evidence, ambiguity, consequence, or failed validation justifies it. The identifier never mandates the
+        universally strongest available model and does not add a fifth capability role.
+    bounded_analytical_support:
+      may_own: [locked_schema_extraction_and_research, source_mapping_locators_and_comparison, measured_style_or_accessibility_checks]
+      rule: Sources, question, schema, authority limit, rejection conditions, return destination, and validator must be named.
+    deterministic_mechanical_support:
+      may_own: [inventory_metadata_and_deduplication, schema_link_hash_and_format_checks, deterministic_conversion_or_packaging]
+      rule: Every result must be mechanically replayable and completely checked before substantive use.
+    fresh_independent_reviewer:
+      owns: [independent_spec_and_source_fidelity_review, independent_semantic_narrative_or_render_review_when_triggered]
+      rule: Use a suitably capable fresh context that did not produce the reviewed judgment or artifact.
+  portable_effort:
+    bands:
+      routine: straightforward_bounded_and_readily_checkable_work
+      deliberate: comparative_source_sensitive_or_moderately_ambiguous_reasoning
+      intensive: difficult_high_consequence_or_deeply_integrative_judgment
+    rule: A portable band expresses task need and does not prove that a platform setting exists or was applied.
+    recommended_effort_compatibility_values: [low, standard, medium, high, extra_high, xhigh, max, ultra, highest_available, not_applicable]
+    portable_band_required_even_when_platform_effort_is_unavailable: true
+    recommended_effort_absence_rule: Use not_applicable with a concise reason when no compatible recommendation can be
+      expressed. Keep availability or automatic behavior in setting_status.
+    observed_platform_setting:
+      fields: [platform_effort_label, setting_status]
+      setting_status_values: [applied, operator_selection_required, automatic_or_unavailable, unverified]
+      status_meanings:
+        applied: the_environment_confirmed_that_the_named_platform_setting_was_applied
+        operator_selection_required: operator_action_is_needed_if_the_recommended_supported_setting_is_to_be_applied
+        automatic_or_unavailable: the_environment_controls_effort_automatically_or_exposes_no_selectable_setting
+        unverified: the_setting_or_its_application_could_not_be_confirmed
+      truth_rule: A recommendation or prompt instruction never proves that a platform setting was applied.
+      materiality_rule: None of these status values says whether the setting is advisory or required. Read materiality and
+        any required authority or reason from the route control requirement.
+  execution_envelope_contract:
+    definition: one_architecture_owned_versioned_boundary_for_permitted_execution_choices
+    required_fields:
+      - execution_envelope_id_and_version
+      - permitted_models_or_capability_based_selection
+      - minimum_capability
+      - allowed_portable_effort_bands
+      - permitted_context_boundaries
+      - independence_requirement
+      - source_and_authority_scope
+      - validator_requirements
+      - allowed_fallback
+      - budget_constraints
+    substitution_rule: A material substitution is inside the envelope only when every required field still holds and the
+      full context preflight passes. Ordinary default-route inheritance uses the proportional same-route sufficiency check.
+    outside_envelope_rule: Return a change outside any field to the existing operator approval or semantic owner before execution.
+    no_new_gate_rule: Routing within an approved envelope is an execution decision and adds no per-model approval gate.
+    approval_readiness:
+      resolved_rule: Every required field must contain a concrete resolved value at chain-design approval; null, empty,
+        unknown, and schema placeholder values do not satisfy the envelope.
+      permitted_semantic_absence_values: [not_applicable, no_fallback, no_numeric_budget]
+      semantic_absence_rule: Use a permitted absence value only when it is semantically valid and record one concise reason
+        for that field. Concrete values require no separate per-field rationale.
+  execution_route_contract:
+    definition: a_version_bound_resolved_choice_under_one_execution_envelope
+    architecture_storage: define_one_versioned_default_route_and_each_materially_distinct_route_once_then_use_inheritance_or_exact_references_from_stage_nodes
+    route_kinds: [default, explicit_material_difference]
+    stage_assignment_values: [inherit_default_route, explicit_route]
+    default_route:
+      required: true
+      inheritance_allowed_only_when_compatible:
+        - capability_floor
+        - effort_need
+        - context_boundary_and_capacity
+        - independence_requirement
+        - source_and_authority_scope
+        - validator
+        - fallback
+        - budget
+        - applicable_instructions
+      ordinary_unchanged_check: proportional_same_route_sufficiency
+      material_difference_rule: use_an_explicit_route_and_run_the_material_substitution_check_when_replacing_an_approved_route
+    required_fields:
+      - execution_route_id_and_version
+      - execution_envelope_ref
+      - applies_to_stage_ids
+      - selected_model_or_capability
+      - capability_role
+      - portable_effort_band
+      - recommended_effort
+      - platform_effort_label
+      - setting_status
+      - context_boundary
+      - applicable_model_profile
+      - complete_applicable_profile_instructions
+      - control_requirements
+      - validator
+      - fallback
+      - escalation_condition
+    approval_readiness:
+      resolved_rule: The default route and every explicit material route need an ID, version, envelope reference, valid
+        selection and controls, validator, fallback, escalation, and applicable instructions at chain-design approval.
+      reference_rule: The default-route reference and every explicit route reference resolve to the exact approved route
+        and envelope version. Every stage either inherits that default or names an explicit route.
+      instruction_rule: Complete applicable profile instructions must be nonempty and match the selected model profile.
+      semantic_absence_rule: Null, empty, unknown, or placeholder values do not pass. A semantically valid
+        not_applicable or no_fallback value requires one concise field-specific reason.
+    control_requirement_contract:
+      applies_to: [model, effort, tools, context]
+      fields: [control, value, materiality, required_authority_or_reason]
+      materiality_values: [advisory, required]
+      rule: Materiality is declared directly and is never inferred from setting_status. A required control names its
+        authority or reason; an advisory control may record a preference without creating a gate.
+      advisory_unavailable_or_unverified: Record the limitation truthfully and continue sufficient authorized current work.
+        Do not require a separately approved fallback merely because an advisory selector is absent or unverified.
+      required_unavailable_or_pending: Block unless an already permitted alternative genuinely satisfies the same
+        requirement. Capability, source and authority, budget, and required independence remain hard constraints.
+      legacy_3_6_2_compatibility: Preserve every explicit hard or required constraint in an existing route, including
+        local-only privacy, source and authority, budget, capability, and independent-review separation. When the new
+        materiality field is absent, an express requirement remains required; a model or effort recommendation without
+        express requirement authority remains advisory. setting_status can neither upgrade nor downgrade it.
+    fresh_context_transport_rule: A route reference supplements but never replaces a complete effective instruction
+      packet in a fresh-chat or delegated handoff. Expand the common instructions and the selected profile instructions
+      once each, plus task-specific instructions; do not repeat all model profiles or duplicate boilerplate.
+    control_preflight:
+      unchanged_inherited_route: proportional_same_route_sufficiency_check
+      material_substitution: verify_every_execution_envelope_field_and_full_context_preflight
+      no_repeat_rule: Do not repeat a passing complete check without changed input, failure, or unresolved concern.
+  instruction_packet_contract:
+    composition_rule: Compose one task-specific instruction block covering the common rules and the selected profile.
+      A concrete task instruction that satisfies both is stated once and counts toward both; preserve every applicable
+      requirement without separately copying generic lists already expressed by the assignment, boundaries, checks, or
+      return rule. Complete instructions require full meaning, not a verbatim recital of profile bullets.
+    common_instruction_set_id: prompt_maker_common_execution_v1
+    common_instructions:
+      - Preserve current task authority, source roles, accepted parent versions, scope, and prohibited actions.
+      - Perform the declared work, produce the declared output, and apply the stated acceptance and rejection checks.
+      - Preserve applicable approval, QA, human, source, Module 14, StopSlop, render, and repair gates.
+      - Return the result, limitations, evidence, and unresolved conditions to the named validator or task orchestrator.
+    fresh_or_delegated_packet:
+      required_parts: [common_instructions_once, selected_model_profile_instructions_once, task_specific_instructions, applicable_instruction_owner_coverage, exact_inputs_and_outputs, validator_and_return_route]
+      applicable_instruction_owner_coverage: Use the owner path/ID, exact version/hash, coverage, accepted carrier reference,
+        and completeness fields from schemas_v3_5/context_preflight_schema.yaml guardrail_and_contract_coverage. Each owner must be
+        fully carried in the current accepted operator or handoff, or included as an exact accessible source to read before
+        substantive work. The receiving context verifies actual coverage; read_required_before_work cannot pass preflight.
+        Keep one shared versioned record for compatible stages and expand the applicable record in every fresh packet.
+      prohibited: [hidden_context_assumption, profile_ID_without_instructions, recital_of_unselected_model_profiles, duplicated_common_or_profile_instructions]
+  conditional_model_profiles:
+    Astra:
+      applies_only_when: an_Astra_model_is_selected_in_the_actual_environment
+      complete_instruction_packet:
+        - Work from the accepted inputs and the permissions listed for this stage. Check the result against the stated
+          criteria. If your approach fails, use another permitted approach and verify the outcome. Continue the work
+          that remains authorized. If the requested result must change, explain why and ask the person who owns that decision.
+      conditional_capability_guidance:
+        instruction_scope: Apply this profile only after actual Astra selection; retain common rules, exact formats,
+          applicable instruction owners, source controls, protected meaning, stopping conditions, and acceptance gates.
+        independent_judgment: Reconsider a disputed conclusion against evidence and credible contrary readings; neither
+          the producer's confidence nor repeated attempts supplies support.
+        recipient_and_updates: Identify who will use each product and what they must understand, decide, or say. Explain
+          consequential changes while the operator can intervene; an update is not a request for permission or a place
+          for production notes in recipient prose.
+        longer_reasoning: Test a longer supported reasoning mode only for difficult checkable work when actually
+          available, permitted, and compatible with the approved time and cost. No global setting change is implied.
+        audiovisual_inspection: Use native audio or video inspection only when available and authorized; preserve
+          required copies, transcripts, coverage and source locators, and report uninspected features honestly.
+        trial_and_deduplication: Compare one general instruction change at a time on the same accepted task and settings.
+          Remove duplication only inside an assembled packet where complete controlling meaning remains; test a fresh
+          chat separately. No instruction trial may weaken a required owner, format, source rule, or gate.
+      selected_profile_transport: Carry all applicable capability guidance with the effective fresh-context packet;
+        deduplicate meaning already expressed by the assignment rather than omitting it.
+      escalation: escalate_when_required_authority_evidence_capability_control_or_acceptance_cannot_be_satisfied
+    Sol:
+      applies_only_when: a_Sol_model_is_selected_in_the_actual_environment
+      complete_instruction_packet:
+        - Work only from the relevant accepted inputs and declared source roles.
+        - Answer the explicit bounded question and produce the declared deliverable without widening scope.
+        - Follow dependencies, assumption and uncertainty rules, acceptance evidence, and the named return route.
+        - Give source-located support for material claims and preserve material disagreement.
+        - Return unresolved work with evidence and escalation conditions instead of filling gaps.
+      escalation: return_to_the_named_validator_or_task_orchestrator_when_inputs_conflict_scope_would_expand_or_acceptance_cannot_be_met
+    Luna:
+      applies_only_when: a_Luna_model_is_selected_in_the_actual_environment
+      complete_instruction_packet:
+        - Perform only the narrow checkable unit with the exact input boundaries and output structure supplied.
+        - Follow provided examples, source locators, exact files, and prohibited transformations.
+        - Run the declared completion checks and return an unresolved result when their conditions are not met.
+        - Do not fill evidence gaps, widen the job, select an institutional position, or treat plausibility as verification.
+        - Return the work to the assigned validator before merge.
+      escalation: return_unresolved_after_the_bounded_attempt_when_required_input_check_or_capability_is_missing
+    other_or_unavailable_model:
+      applies_when: no_named_profile_matches_or_the_preferred_model_is_unavailable
+      complete_instruction_packet:
+        - Map the assignment by task-relevant capability, instruction needs, tools, and validation cost.
+        - Preserve the same authority, evidence, acceptance, and independence requirements.
+        - Continue a sufficient current route or use an already permitted sufficient alternative; expose a consequential
+          limitation to the task orchestrator or operator.
+      escalation: block_or_return_when_no_sufficient_in_envelope_route_exists
+  adapter_realization:
+    lean:
+      contexts: manual_same_chat_or_explicit_fresh_chats
+      handoff: complete_self_contained_operator_transferred_packet
+      hidden_state_transfer: forbidden
+      automatic_model_or_effort_switching_assumed: false
+      unavailable_selector_behavior: continue_when_advisory_and_the_current_route_is_sufficient_otherwise_use_an_already_permitted_sufficient_alternative_or_identify_the_required_control_blocker
+      task_orchestrator: primary_ChatGPT_chat_or_operator_designated_successor
+      successor_designation_owner: operator
+      lead_role: may_propose_and_prepare_the_successor_handoff_but_cannot_transfer_primary_authority
+    plugin:
+      contexts: coherent_primary_context_or_governed_Codex_subagents_or_fresh_contexts
+      handoff: bounded_declared_context_packet
+      parent_ownership: strongest_primary_context_retains_substantive_merge_and_final_QA
+      task_orchestrator: root_or_strongest_primary_Codex_context
+    governed_one_prompt:
+      task_orchestrator: same_single_primary_context
+      rule: The single context performs the same orchestration duties without adding a separate state mechanism.
+  delegation_contract:
+    required_fields: [execution_route_and_envelope_references, bounded_question_and_deliverable, allowed_sources_and_authority_limit, minimum_sufficient_context_packet_and_excluded_context, common_instructions_once, selected_model_profile_instructions_once, task_specific_instructions, applicable_instruction_owner_coverage, acceptance_and_rejection_tests, named_validator, return_and_merge_owner, fallback_and_escalation_condition]
+    instruction_rule: Add task-specific steps when the selected model or work needs them; do not copy unrelated procedure into the packet.
+    merge_rule: No delegated output becomes authority, institutional analysis, synthesis, or final prose until its named validator accepts it.
+    disagreement_rule: Preserve material disagreement for the merge owner; never average it away.
+    batching_rule: Batch only nodes with no unresolved data, authority, approval, or validation edge.
+  review_independence:
+    required_when: an_existing_gate_claims_independent_review
+    requirements:
+      - reviewer_is_a_suitably_capable_fresh_context
+      - reviewer_did_not_produce_the_reviewed_work
+      - reviewer_packet_excludes_producer_answer_keys_or_expected_conclusions
+    copied_state_confers_independence: false
+    compaction_confers_independence: false
+    producer_to_reviewer_model_substitution_confers_independence: false
+    routine_mechanical_work_gets_universal_second_reviewer: false
+  task_orchestrator_contract:
+    responsibilities:
+      - maintain_exact_accepted_handoff_versions_and_dependency_frontier
+      - dispatch_bounded_stage_packets
+      - validate_every_returned_packet
+      - choose_the_next_stage_allowed_by_dependencies_and_gates
+      - route_local_repairs_or_reopen_the_existing_semantic_owner
+      - own_substantive_merge_and_final_acceptance
+    stage_return_contract:
+      returns_to: task_orchestrator
+      stage_context_may_advance_wider_workflow: false
+      stage_context_may_accept_own_material_change: false
+    repair_contract:
+      local_output_defect: targeted_same_stage_repair
+      controlling_parent_deficient_or_local_repair_cannot_pass: reopen_existing_semantic_owner
+      accepted_repair: new_handoff_or_artifact_version_with_fresh_validation_and_acceptance
+      prior_approval_inherited: false
+      revalidation: affected_descendants_only_when_dependency_basis_is_demonstrable_otherwise_broaden
+      graph_rule: new_attempt_and_version_never_a_cyclic_dependency_edge
+      diagnostic_owner: 01_RUNTIME_CORE_v3_5.yaml#/prompt_maker_runtime_core_v3_5/task_orchestration/repair_routing
+      retry_history: Carry defect identity, expected/observed result, location, previous attempts, changed diagnosis or
+        method, next check, and remaining budget across any route or context change. One local repair and one owner-led
+        correction form the trial limit before reassessment; tighter limits control. A new model or chat cannot reset it.
+      no_progress: Reassess the assignment, sources, workflow, and tools rather than repeating an identical failed
+        approach; choose a different authorized route only with remaining task budget.
+  context_rules:
+    context_boundary_vocabulary:
+      canonical_emitted_values: [same_chat, fresh_chat, governed_subagent, local_execution]
+      legacy_input_normalization:
+        same_thread: same_chat
+        local_folder_same_session: local_execution
+      normalization_before_envelope_all_hold_check: required
+    logical_stage_boundary_requires_physical_context_change: false
+    prefer_same_context_when: [work_is_coherent_and_the_current_context_is_sufficient, transfer_would_add_more_cost_or_error_than_validation_value]
+    use_fresh_or_isolated_context_when: [independent_review_is_required, contamination_control_is_material, context_capacity_requires_replacement, bounded_delegation_has_net_value]
+    primary_context_succession:
+      designation_owner: operator
+      lead_may_propose_and_prepare_handoff: true
+      lead_may_self_authorize_transfer: false
+      successor_rule: the_operator_designated_successor_revalidates_original_authority_references_and_accepted_handoff_lineage_before_advancing
+    context_preflight_schema: schemas_v3_5/context_preflight_schema.yaml
+    dependency_graph_schema: schemas_v3_5/stage_dependency_graph_schema.yaml
+  prohibited:
+    - named_model_subscription_or_current_availability_assumed_as_portable_method_truth
+    - claimed_model_or_effort_change_without_an_actual_control_and_verified_application_status
+    - assignment_below_the_required_capability_or_acceptance_floor
+    - analytical_or_mechanical_support_selects_an_unvalidated_institutional_position_or_narrative
+    - producer_claims_independent_review_of_its_own_work
+    - route_reference_replaces_complete_instructions_in_a_fresh_context_packet
+    - material_model_or_route_substitution_claimed_inside_envelope_when_any_field_fails_or_full_preflight_did_not_pass
+    - advisory_control_unavailability_is_treated_as_a_hard_gate_when_the_current_route_remains_sufficient
+    - control_requirement_is_inferred_from_setting_status
+    - delegation_without_complete_handoff_validation_return_and_merge_ownership
+    - parallel_work_across_an_unresolved_dependency
+    - stage_context_self_advances_or_self_accepts_a_material_change
+    - workflow_state_bookmark_is_treated_as_task_authority_or_orchestrator
