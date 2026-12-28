@@ -1,7 +1,7 @@
 prompt_maker_runtime:
-  runtime_version: 3.9.1-portfolio.1
+  runtime_version: 3.9.3-portfolio.1
   edition: portfolio_derivative
-  derived_from_runtime_version: 3.9.1
+  derived_from_runtime_version: 3.9.3
   release_version_source: active_package_or_plugin_manifest_generated_from_repository_VERSION
   method_generation: 3.9
   status: derived_portfolio_method_runtime

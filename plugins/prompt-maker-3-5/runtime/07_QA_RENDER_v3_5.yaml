@@ -76,12 +76,14 @@ QA_and_render_v3_5:
       - confidentiality_audience_source_roles_and_institutional_boundaries_are_preserved
       - meaning_changing_headings_labels_relationships_or_rearrangement_are_removed_or_repaired_by_the_existing_semantic_owner_before_delivery
     human_reading_assessment: >-
-      Apply reader_fit_assessment to the HTML as an internal working document. First read the page without the raw
+      Apply reader_fit_assessment to the HTML as an internal working document. First read it with supporting
+      detail closed. Check the default print the same way. Work without the raw
       source or producer's answer key: identify what it says, how its reasoning or choices affect the task, what
       supports them, what is uncertain and which passage can be challenged in chat. Classify unanswered questions as
       HTML defects when available meaning is omitted or obscured, source gaps when substance is absent, or deferred
       work when a decision intentionally belongs later. Retain each question and its actual owner without inventing
       substance. Then check the complete source-to-page mapping for loss or changed meaning.
+      When a longer record is available, open it and inspect the complete print as well.
       For a theory lens, inspect concepts, analytical questions, recorded application and limits; for an institutional
       lens, distinguish dated attributed positions, source support, interpretation and missing or contested evidence.
       Do not invent connections absent from the source. Use the existing QA record, not a new stage or gate.
@@ -188,15 +190,32 @@ QA_and_render_v3_5:
       - Chicago_in_text_and_bibliography_are_both_present_only_when_requested
       - IDs_and_source_notes_follow_Module_12_subject_role_citation_and_confidentiality_policy
       - cleanup_and_render_preserved_links_and_locators
+    reader_reference: >-
+      For visible references, use the reader's actual route to the intended source, edition and passage.
+      For paper or offline reference use, find it from the citation and context without a click or working map.
+      Check printed pagination, section or another usable locator. For a digital-only link, follow the labelled
+      target within permission. Honour the agreed citation form and keep internal-only locators private.
   editorial_acceptance:
     recipient_test: >-
       Read the actual product in the role of the person using it. Explain what it allows that person to understand,
       decide or say. Challenge the least supported conclusion and test a standalone item away from its neighbours.
       Repeated presentation that obscures a collection is a collection defect. Keep structure that aids comparison.
+      When an implication is required, point to the words that let this reader or listener tell what follows
+      for whom and why. Withhold acceptance if that depends on private notes or material they may never receive.
+      Check the evidence before assigning a power or duty to any actor. Leave unsupported roles open. Respect the
+      speaker's authority and avoid adding advice to a facts-only brief.
+      For a package, check the assembled parts against their separate and combined limits. Count everything
+      the reader receives, including annexes. Exclude working records kept internal. Try the intended lookup and
+      any likely cut where relevant. Preserve required coverage, useful repetition and agreed standalone use.
+      When a measure of success is requested or proposed, ask whether it could improve while the intended result gets worse, or miss a real improvement. If so, narrow the claim or choose a measure that tracks the intended result.
+      When reviewing such a measure in a document based on an analysis, compare the finished text with that analysis. Keep any qualification whose omission would change what the reader understands, recommends or does, when to act, or what the evidence supports.
     protected_meaning: >-
       Compare original and delivered wording for the responsible actor, the event, timing, negation, degree of
       certainty, conditions, scope and authority to make a commitment. Trace every changed premise into its uses.
       Keep a warranted firm conclusion. A quotation, copied command or protected name retains its exact form.
+      Compare material contrary evidence in the authorised sources with the synthesis and actual wording.
+      Challenge unexplained omissions and lost qualifications even if the handoff itself is silent. Check the
+      grounds for discounting a finding. Do not force equal coverage or disclose restricted material.
     final_inspection: >-
       Inspect all intended representations after assembly, including labels, hover and accessible text, exports,
       notes, comments and revisions within the sharing boundary. Distinguish intentional teaching examples from
@@ -251,6 +270,10 @@ QA_and_render_v3_5:
       - Save every repair under a distinct filename.
       - Enforce distinct_filename_for_each_repair in the build log and final artifact naming policy.
       - Open or render the final artifact and verify nonblank pages, links, page count, overflow, and file integrity.
+      - In the actual export, test each intended link area against its assigned destination, including wrapped
+        lines, letter edges, spaces and neighbouring text. Check for gaps, swaps and competing targets even
+        when every URL is present. Verify internal jumps at the intended passage. Check access separately within
+        permission. Record any unverified requirement and withhold the dependent claim or acceptance.
       - Establish an available permitted render route before making it a design dependency. A conditional recipe for
         one tool does not make that tool exclusive. Use a sufficient authorized route such as native Word or the
         permitted bundled renderer, preserving unchanged inputs, normal open/export and every-page inspection.
@@ -376,6 +399,7 @@ QA_and_render_v3_5:
     institutional_boundary: Do not invent an official position of the commissioning institution or implementing organisation, or force priorities into weak alignment.
     positioning_authorisation: Recommendations and positioning options require authority and must expose trade-offs.
     argument_backbone: Thesis, anchors, mechanism, evidence, counterargument, and product application must cohere.
+      When Module 14 requires a narrative choice, check its comparison of whole explanations before drafting.
     fresh_adversarial_review: High-sensitivity political analysis needs a fresh independent reviewer and strongest-primary-context acceptance.
     political_usefulness_gate:
       - A requested Einordnung identifies a concrete tension, actor, mechanism, implication, partner effect, risk, 

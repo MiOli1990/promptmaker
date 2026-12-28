@@ -22,21 +22,54 @@ Python, Obsidian, Quartz or a wiki.
    comparisons or supported diagrams. A short orientation is supplementary.
    Blind Markdown/YAML-to-HTML conversion, renamed keys alone, hidden JSON or a
    source link cannot satisfy complete human-readable coverage.
-4. Review comprehension in the existing QA record. Read only the HTML:
-   can the reviewer explain the meaning, reasoning, intended application,
-   supporting sources and limits, and identify a passage to challenge? Classify
-   unanswered questions as HTML defects when available meaning is omitted or
-   obscured, source gaps when substance is absent, or deferred work when a decision
-   intentionally belongs later. Retain the question and its actual owner; do not
-   fill a gap through presentation. This applies the existing reader-fit
-   assessment, not a new gate; it cannot prove Miguel's comprehension or approval.
-5. Then compare the finished view with the full source and inventory, checking
-   meaning, relationships and protected wording. Record this separate fidelity
-   check and its validator in the existing QA/handoff record. Inspect the rendered
-   page separately. Required independence follows the existing task controls.
+4. Review comprehension in the existing QA record. Read the HTML as it opens,
+   without expanding anything. Can the reviewer explain the meaning, reasoning,
+   intended application, support, contrary evidence, limits and open questions,
+   and identify a passage to challenge? A gap in the explanation is an HTML
+   defect if the source supplies the missing meaning. If the source itself
+   lacks substance, record a source gap. Distinguish both from a decision
+   deliberately left for later. Retain the question and its actual owner
+   without inventing an answer. This existing reader-fit assessment adds no
+   gate and cannot establish the reader's comprehension or approval.
+5. Then expand the page and compare it with the full source and inventory,
+   checking meaning, relationships and protected wording. Record this separate
+   fidelity check and its validator in the existing QA/handoff record. Inspect
+   the rendered page separately. Existing independence requirements apply.
 6. Deliver HTML first and its source alongside it. Feedback arrives in chat and
    follows normal repair/version rules. Continue within existing authorization;
    only an actual substantive condition or approval gate requires a stop.
+
+## Keep the shortest useful reading in plain sight
+
+Write the explanation once. Keep the actual argument or draft in view, including
+the passages a reviewer might question or need to use. Show what each material
+source supports, what points the other way and how that affects the work. Put
+qualifications, permissions and unresolved decisions beside the relevant passage.
+For example, if one observation contradicts a trend, show the observation and
+its effect there even when the remaining log is repetitive. If the rows themselves
+are what the reader must assess, keep them in view. Let the substance set the
+length. A short file can simply read and print in full.
+
+When substantial technical or repetitive detail would interrupt that reading,
+collect just that detail in one initially closed native disclosure on the same
+page. Retain the complete readable records, their source relationships and
+revision history. Explain the records in the reader’s language. The bundled
+CSS supports this pattern with a visible summary as the first child.
+
+```html
+<details data-print-extra>
+  <summary>Daily counts (open to include them in print)</summary>
+  <!-- Place the complete supporting records here. -->
+</details>
+```
+
+Keep it outside contents navigation and other disclosures. Opening it once
+must expose all the records for full print. Closing it restores short print.
+On a long page, link near the start to the visible summary. Tab into a long
+table at narrow widths. If focus skips the headings, split the record into
+labelled groups with their own headers where the data permits. Keep the source,
+version, reading revision and hash or verification limit visible in both states.
+Do this on the same page without a second edition, script, form or print control.
 
 ## Let the contents choose the structure
 
@@ -155,17 +188,25 @@ headings, lists and disclosures, with useful section/subsection anchors for
 locating evidence or a passage to discuss in chat. Preserve native list markers
 and first-line alignment for wrapped contents labels, including two-digit lists.
 Do not hide the main content in raw reference
-data. Tables use a labelled scrollable wrapper while preserving table semantics;
-every `th` has explicit `scope`. Inspect actual header/cell associations on narrow
-screens and with assistive technology. Never remove the only headers with
+data. Give wide tables a labelled, keyboard-scrollable wrapper. Preserve table
+semantics and give every `th` explicit `scope`. Inspect actual header/cell
+associations on narrow screens and with assistive technology. Never remove the only headers with
 `display:none`.
 
 Keep visible keyboard focus and text equivalents for graphics. Declare actual
 `html lang` and `dir="rtl"` when appropriate; localize human labels and preserve
 exact commands, keys and quotations. Read offline and without JavaScript. Print
-all substantive disclosures and provenance regardless of disclosure state. Keep
-the footer in normal flow to avoid a near-empty final page. Inspect print with
-disclosures open and closed.
+the main reading and provenance in both states. Ordinary unmarked disclosures
+still print in full. Only the optional record marked `data-print-extra` follows
+its open or closed state. Never add CSS that hides reading content. Keep the
+footer in normal flow to avoid a near-empty final page.
+
+Check actual print output closed and open where possible. Can the reviewer
+still understand and challenge the shorter copy and locate its evidence on
+paper? Keep source names and precise locators usable without clicking. Check
+that opening the record by keyboard includes all its rows and notes in print.
+If a browser prints both states alike or drops content, report the exact
+limitation and retain the complete page for reading and repair.
 
 ## Safety and optional mechanical check
 

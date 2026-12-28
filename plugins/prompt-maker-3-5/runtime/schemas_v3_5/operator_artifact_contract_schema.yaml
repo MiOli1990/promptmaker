@@ -314,10 +314,13 @@ operator_artifact_contract_schema:
         operative commands and each actual evidence or acceptance state. Rewording a role label must not
         promote material into verified fact, official position or approval.
       reading_hierarchy: >-
-        Lead with what the file establishes or proposes, its task application and material limits. Put routine
-        execution identifiers and verification detail in subordinate reference notes, while retaining exact
-        source identity and keeping material uncertainty, conditions and dependencies beside the meaning they limit.
-        Explain the full substantive file; an overview followed only by unexplained technical data is insufficient.
+        Lead with what the file establishes or proposes, its task application and material limits.
+        Give the shortest useful reading without opening anything. Keep the argument or draft, reasoning
+        and passages a reviewer needs to examine in view. Show support and material contrary evidence with
+        their sources and effect. Keep qualifications, permissions, required actions, dependencies and open
+        questions beside the claims they govern. No page quota justifies concealing substance. Preserve the
+        complete human explanation and all source relationships. Put routine identifiers and verification
+        history in subordinate reference detail.
       structured_values: preserve_nested_arrays_inherited_scope_and_false_zero_null_missing_unverified_distinctions
       relationships: preserve_claim_source_qualification_parent_child_and_disagreement_relationships
       institutional_boundary: attributed_statement_analyst_interpretation_and_missing_or_contested_evidence_remain_distinct
@@ -363,7 +366,13 @@ operator_artifact_contract_schema:
       analytics_submissions_remote_images_fonts_scripts_and_private_source_uploads: forbidden
       unsafe_source_links: retain_source_text_and_truthfully_explain_link_availability_never_execute
       responsive_tables: preserve_programmatic_column_header_cell_associations_never_hide_only_headers_with_display_none
-      print: source_identity_version_hash_when_measured_and_reading_revision_visible_with_disclosures_closed_without_orphan_footer
+      print: >-
+        Print the visible reading by default. A short file needs no extra controls. For substantial technical
+        or repetitive supporting records, use one initially closed <details data-print-extra> with a visible
+        summary naming the records and explaining how to open it for full print on the same page. Both
+        printouts include ordinary disclosures, usable claim locators and visible source identity, version,
+        reading revision and measured hash or verification limit. Avoid an isolated footer. Check both states
+        offline without scripts where possible and report any untested or failed presentation.
       live_wiki: viewing_or_copying_a_note_never_authorizes_HTML_write_include_exact_live_mutation_in_existing_knowledge_proposal_if_requested
     continuation:
       adds_pause_or_substantive_dependency: false

@@ -446,6 +446,10 @@ module_14_institutional_political_einordnung_and_strategic_assessment_v3_5:
       - A source locator attaches to each premise, not to the inference as if a source stated it verbatim.
       - Low-confidence analysis may appear only when the genre permits uncertainty and the caveat is useful.
       - Insufficient evidence blocks reader-facing use.
+      - Trace each credible material challenge from its source locator to the proposition it tests. In
+        counterevidence_considered, explain how it affects the selection, weight or qualification of the claim,
+        or why the evidence warrants setting it aside. Preserve necessary caveats without requiring equal weight
+        or separate coverage.
       - A normative extension from priorities must identify the value premise and explain why it is an extension rather 
         than existing policy.
       - A mechanism claim must distinguish evidence that the mechanism exists generally from evidence that it operates 
@@ -586,6 +590,8 @@ module_14_institutional_political_einordnung_and_strategic_assessment_v3_5:
       fail_if:
         - the selected frame ignores a plausible alternative explanation or contrary source
         - the counterargument is a token sentence that does not test the proposition
+        - a credible material objection from supplied sources or research cannot be traced to its effect on the
+          judgment or a substantiated reason for exclusion
     causal_and_temporal_gate:
       fail_if:
         - temporal sequence contradicts the proposed mechanism
@@ -601,6 +607,9 @@ module_14_institutional_political_einordnung_and_strategic_assessment_v3_5:
         - the Einordnung states only that the topic is important, complex, or relevant
         - the product contains facts and caveats but no concrete tension, implication, mechanism, risk, or choice when 
           analysis was requested
+        - at draft review, the reviewer cannot locate a required political implication in the text for the
+          intended reader. Check what follows for whom against the evidence and authority. An internal note
+          or annex cannot supply what a standalone product must convey.
         - development-policy relevance is generic and not connected to actors, instruments, partner relations, or 
           implementation
     positioning_authorisation_gate:
@@ -970,6 +979,9 @@ module_14_institutional_political_einordnung_and_strategic_assessment_v3_5:
           - define the institutional and reader job of the product
           - classify evidence by narrative function rather than source file
           - generate two to four candidate narrative arcs with the verbalized-sampling method
+            when the choice is open. Honour any prescribed order and compare the explanations still possible
+            within it. If the brief or evidence leaves no credible alternative, explain why in the handoff.
+            Never invent one.
           - test each arc against task authority, mandate, selected priorities, evidence, genre, reader knowledge, 
             political usefulness, and protected caveats
           - select one arc and allocate section or bullet jobs before drafting
@@ -997,9 +1009,13 @@ module_14_institutional_political_einordnung_and_strategic_assessment_v3_5:
           - protected_qualifications
           - rejected_arcs_and_reasons
         rules:
+          - In narrative_arc and rejected_arcs_and_reasons, sketch each distinct whole explanation from the
+            reader's question through the evidence to a supported conclusion. Say what each helps the reader
+            understand or decide and why the chosen arc serves that need better than each alternative.
+            Different arguments may support the same conclusion.
           - Do not hard-code an alarm-to-agency arc; select the arc the current task and evidence support.
           - Do not preserve the prompt's question order or report-by-report structure when the approved genre calls for 
-            political synthesis.
+            political synthesis and that order is discretionary.
           - Interpretive headings may state a bounded political proposition when evidence and style target support them.
           - Use concrete actor-action-consequence language where possible; avoid empty nominalisations and symmetrical 
             policy triads.
@@ -1065,8 +1081,11 @@ module_14_institutional_political_einordnung_and_strategic_assessment_v3_5:
             - the recommendation lacks actor, mechanism, instrument, conditions, risk, or evidence
         narrative_spine_gate:
           fail_if:
+            - before drafting, the handoff shows neither why one whole explanation serves the reader better than
+              the alternatives nor why no credible alternative exists. Listing political frames, headings or a
+              preferred order alone fails this test.
             - the final structure merely answers task questions in order despite an approved narrative target
-            - evidence remains grouped by source instead of narrative function
+            - grouping by source leaves the reader to supply the required synthesis, even within prescribed headings
             - the central claim, mechanism, tension, and institutional endpoint do not cohere
         concrete_political_language_gate:
           fail_if:

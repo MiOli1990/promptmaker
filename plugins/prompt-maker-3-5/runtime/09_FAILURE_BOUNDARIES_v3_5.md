@@ -194,7 +194,7 @@ broadens the revalidation scope.
 
 **Fail:** Word requests recovery.
 
-**Pass:** the exact final file opens without repair, each rendered page is inspected, final links are opened freshly, and repairs use distinct filenames.
+**Pass:** the exact final file opens without repair, each rendered page is inspected, the intended text activates the right link, permitted final targets are checked freshly and repairs use distinct filenames. An unavailable or unauthorised check stays unverified and blocks any dependent acceptance.
 ## Editorial intelligence and artifact layers
 
 **Fail:** a mandate document becomes task authority or every mandate theme is forced into the output.

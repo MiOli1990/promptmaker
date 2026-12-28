@@ -1,6 +1,6 @@
 {
   "product": "Prompt Maker",
-  "version": "3.9.1-portfolio.1",
+  "version": "3.9.3-portfolio.1",
   "adapter": "plugin",
   "method_source": "plugins/prompt-maker-3-5/runtime + skills",
   "capabilities": [
@@ -19,17 +19,17 @@
     {
       "path": ".codex-plugin/plugin.json",
       "bytes": 983,
-      "sha256": "2c0f3ced6ffdfa7cb132c7211c678a01185b566ff5046d2319bc39b291022952"
+      "sha256": "4c1cf0f8307ef2567f032793882e4eea45d6a8a110b3f0ae61f1143e4dbc3593"
     },
     {
       "path": "ADAPTER.md",
       "bytes": 8277,
-      "sha256": "69738bef324e9696431bbf5a8804beb877e02aa92dfb664e922d669696540964"
+      "sha256": "52dd75ae2bd31e11ce8888ad103b15aa659e21372e032a5b1a6bb85508a67fa7"
     },
     {
       "path": "runtime/01_RUNTIME_CORE_v3_5.yaml",
-      "bytes": 48043,
-      "sha256": "2e485c4d78be86385a8ddc7d5fb0726de4c8608f9ac7f855e983f73e4fbf24f1"
+      "bytes": 48361,
+      "sha256": "4b8cdedcc2286cfa5e37473098a07e7b08eb870923ded51cc8f1fb51e209ae1a"
     },
     {
       "path": "runtime/02_UNDERSTAND_v3_5.md",
@@ -43,8 +43,8 @@
     },
     {
       "path": "runtime/04_MODULES_AND_PRODUCTS_v3_5.yaml",
-      "bytes": 30320,
-      "sha256": "c394654e610a6eb5a49c80de5703a1f1bd4ca99db256b63d491503d8885cb635"
+      "bytes": 31213,
+      "sha256": "5fa55c805396213ab938e117cbd8ae16c08971868a6ed28ee4943a5214097791"
     },
     {
       "path": "runtime/05_DECISION_DIVERSITY_LENS_v3_5.md",
@@ -58,8 +58,8 @@
     },
     {
       "path": "runtime/07_QA_RENDER_v3_5.yaml",
-      "bytes": 32063,
-      "sha256": "f4c8df10c75c264d33e8a5d65cbb944c897e9d7d0211209e2c7860cf7e011aac"
+      "bytes": 34779,
+      "sha256": "a034f6a748270808759c3ef443f7dbc97586d1009677a2ff7f755e96428372c7"
     },
     {
       "path": "runtime/08_MODEL_EXECUTION_v3_5.yaml",
@@ -68,8 +68,8 @@
     },
     {
       "path": "runtime/09_FAILURE_BOUNDARIES_v3_5.md",
-      "bytes": 12647,
-      "sha256": "9f109b86ccb18abc9588c4658b658cb06a170f2cc878419e3e9cf42698b786fc"
+      "bytes": 12794,
+      "sha256": "b54c235239892ad29aeef6d74bb1eefb35928560f4a380f6f5201e363ebd1f4a"
     },
     {
       "path": "runtime/AGENTS.md",
@@ -89,12 +89,12 @@
     {
       "path": "runtime/module_catalog_v3_5.yaml",
       "bytes": 23230,
-      "sha256": "35bfe0c2c2ffc9a30cb7cc57b3f4e17de76b11454a50a461d23432d4ee7149f8"
+      "sha256": "125a80416b0dfcccf66d3ecca35d305eb099fe3cdd40f1d59dfa4068d2a951a0"
     },
     {
       "path": "runtime/modules_v3_5/14_institutional_political_einordnung_and_strategic_assessment.yaml",
-      "bytes": 63771,
-      "sha256": "80034283724e9e7d4ce698785927358883657ac322d7c607558560e09ce23e60"
+      "bytes": 65566,
+      "sha256": "26a68cac8b43873fb5d5aabbe5cbe874a1039d921774b9319d5d701f6c8e5c58"
     },
     {
       "path": "runtime/modules_v3_5/15_knowledge_capture_and_method_learning.yaml",
@@ -119,7 +119,7 @@
     {
       "path": "runtime/runtime_manifest.yaml",
       "bytes": 19228,
-      "sha256": "17b6303aa02b3795c71833b9bd31f4218ca8b9a551f687d7b72ed5b0f12eb80e"
+      "sha256": "83b3f20ea610aa09ddfc5e2fe8781ecd26a612b4d782bab67a333832a85fd891"
     },
     {
       "path": "runtime/schemas_v3_5/chain_component_selection_schema.yaml",
@@ -143,8 +143,8 @@
     },
     {
       "path": "runtime/schemas_v3_5/operator_artifact_contract_schema.yaml",
-      "bytes": 32324,
-      "sha256": "77c8c4bb9a169d8f44caba5fd928cd500a3b8cca053e9d00bdaca54c90cf9c75"
+      "bytes": 33083,
+      "sha256": "aa74648ba2cd21d7899b23acf913cda5447896b3e100cdd98a5bcf107276e835"
     },
     {
       "path": "runtime/schemas_v3_5/stage_dependency_graph_schema.yaml",
@@ -208,13 +208,18 @@
     },
     {
       "path": "skills/prompt-maker-editorial/references/editorial-contract.md",
-      "bytes": 12689,
-      "sha256": "3c99e92ddc694a2dac940959f0c9d2029e295543bc6f94ee4d2c9993e52033b5"
+      "bytes": 14087,
+      "sha256": "b6d7ba652dfdc67b180a2a22f6bcb171b134a04996e0e49e80b15eeddd944282"
     },
     {
       "path": "skills/prompt-maker-editorial/scripts/editorial_checks.py",
       "bytes": 10076,
       "sha256": "9d35654fb20605af8b015d68d9adb300995b0fd90d4cc116fb0ad51f5511da99"
+    },
+    {
+      "path": "skills/prompt-maker-editorial/scripts/reference_targets.py",
+      "bytes": 6478,
+      "sha256": "0bc591af1e5f4ac9de8beea4307237506aaad5c6594bf4eb34e87714517f42e4"
     },
     {
       "path": "skills/prompt-maker-knowledge/SKILL.md",
@@ -283,8 +288,8 @@
     },
     {
       "path": "skills/prompt-maker-research/references/research-contract.md",
-      "bytes": 11275,
-      "sha256": "255727a50ae8d48c229a7d8b0cfa199c1e892168317cd4010c7cfb0722123c8d"
+      "bytes": 11501,
+      "sha256": "5357af7062caa2e0c26802c67caf55680a8a4624c25be097e3aea3d3b2d1eeee"
     },
     {
       "path": "skills/prompt-maker-research/scripts/open_links.py",
@@ -303,8 +308,8 @@
     },
     {
       "path": "skills/prompt-maker-review/SKILL.md",
-      "bytes": 8984,
-      "sha256": "61d817efc7f46aadd2241a678a0b52386a0a78d1da043d983bd9e4d847a5b88e"
+      "bytes": 9177,
+      "sha256": "950f6e52d5dcca1346206159c06416f35082a535f58d0b03f8bd0f47bb279575"
     },
     {
       "path": "skills/prompt-maker-review/UPSTREAM_NOTICES.md",
@@ -328,8 +333,8 @@
     },
     {
       "path": "skills/prompt-maker-review/assets/reading.css",
-      "bytes": 4160,
-      "sha256": "f26611bf32f0dbdf8b668312ea70a522e4123d0b67d5bb00b72e3b099db1ac4a"
+      "bytes": 4575,
+      "sha256": "6cd5500e757b2906a43ad29c96e2ff781c9dc74e7e10937092c19689155ee1f5"
     },
     {
       "path": "skills/prompt-maker-review/examples/console.json",
@@ -343,8 +348,8 @@
     },
     {
       "path": "skills/prompt-maker-review/references/reading-views.md",
-      "bytes": 15693,
-      "sha256": "e9f1a9853d0fa263b03030ae83f1a8b66e3477049a51c18c08bc05d268d93f40"
+      "bytes": 18066,
+      "sha256": "ac05b9488a1fcb66b283768a95096a5144b4b70e0a3c5ba9be4ccf920da99ddc"
     },
     {
       "path": "skills/prompt-maker-review/scripts/render.py",

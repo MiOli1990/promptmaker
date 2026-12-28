@@ -1,6 +1,6 @@
 # Codex Plugin Adapter — Portfolio Edition
 
-This is a derived, institution-neutral edition based on Prompt Maker 3.9.1. Its own runtime and receipt govern this package.
+This is a derived, institution-neutral edition based on Prompt Maker 3.9.3. Its own runtime and receipt govern this package.
 
 Use the five generated Prompt Maker skills as the public interface. The bundled
 canonical runtime supplies the method. Codex may delegate only independent,

@@ -79,6 +79,9 @@ approval. An explicit task restriction or required validator still controls.
    authority separately. A cleaner sentence must not turn “may help if funded”
    into “will help”, or “the authors argue” into an institutional finding.
    Preserve a supported firm conclusion without adding automatic hedging.
+   Trace material challenges from the sources through any qualification
+   or reason for exclusion. Where an implication is required, point to the
+   words the intended reader or listener can use to understand it.
 3. Before editing, mark exact quotations, names, figures, commands, copyable
    prompts, URLs, citations and code in the original. Protect the same spans in
    every coverage check, avoid-list diagnostic and suggestion. Verify original
@@ -116,6 +119,14 @@ approval. An explicit task restriction or required validator still controls.
    repair that changes wording reopens content review; a presentation-only repair
    retains its unchanged content basis and still needs the required visual check.
 
+Test the assembled package in use. Try a likely cut and a lookup where
+relevant. Check what still makes sense alone and the total reading load.
+Follow the agreed visible reference to the passage the reader needs. Where
+paper or offline use matters, try this from the citation and context alone.
+In the final file check actual clickable text at line breaks and beside other
+labels. Match it to its intended destination. Check permitted live access
+and source support separately. Flag any required check left undone.
+
 For consequential writing, use a fresh reviewer only when the agreed route
 permits or requires it, supplying audience, purpose, sources, authorised examples
 and protected meaning. Withhold the producer's answer key and scores. The reviewer
@@ -127,6 +138,16 @@ questions to research, structural problems to the author and local language
 repairs to the editor. The assigned validator owns closure.
 
 ## Optional local checks
+
+`../scripts/reference_targets.py` can help inspect local PDF link areas.
+Call `check_reference_targets(page, expected)` on an open PyMuPDF page with
+pairs of unique visible labels and exact HTTP(S) destinations. Use `None`
+for an unlinked neighbour. It checks horizontal extractable text and simple
+rectangular links on unrotated pages. It opens no links. Check the actual
+viewer even with no finding, including letter overhangs, spaces and nearby
+plain text. A wrapped label may make a whole rectangle clickable. Inspect
+ambiguous or unsupported cases manually. The same review works without
+the helper. An unverified requirement still applies.
 
 `../scripts/editorial_checks.py` is a dependency-free read-only helper for
 declared exact spans, contextual warnings, selected-sample eligibility and known

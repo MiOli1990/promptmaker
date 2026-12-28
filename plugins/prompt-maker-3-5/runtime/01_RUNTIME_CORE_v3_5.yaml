@@ -228,6 +228,9 @@ prompt_maker_runtime_core_v3_5:
       completion_criteria: For each material condition, name the expected result, check method, exact artifact or input
         version, evidence locator, and responsible validator. Distinguish deterministic checks, expert judgment, and
         human approval. A producer summary or a recorded PASS without the underlying evidence does not establish completion.
+        Keep ordinary work and handoffs proportionate to these criteria. Leave release comparisons, replay runs
+        and exhaustive session logs out unless the assignment calls for them. Preserve required checks, independent
+        review, source records and gates. A test approval never authorizes a real action.
       unattended_segment: Before unattended execution, make its mechanically checkable conditions executable where the
         environment permits and run them against the actual outputs. Bound the segment by the next real gate and preserve
         non-mechanical review requirements. If execution tools are unavailable, give exact manual checks without claiming

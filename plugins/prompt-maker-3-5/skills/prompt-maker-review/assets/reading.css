@@ -38,7 +38,7 @@ dd { margin-inline-start: 0; margin-block: .25rem 1rem; }
 li { margin-block: .35rem; }
 blockquote { margin-inline: 0; padding-inline: 1.25rem; border-inline-start: 1px solid var(--line); }
 details { border-top: 1px solid var(--line); margin-block: 1rem; padding-block: .5rem; }
-summary { cursor: pointer; min-height: 44px; padding-block: .5rem; font-weight: 700; }
+summary { cursor: pointer; min-height: 44px; padding-block: .5rem; font-weight: 700; overflow-wrap: anywhere; }
 .table-wrap, .table-scroll { overflow: auto; max-width: 100%; scrollbar-color: var(--line) var(--paper); }
 table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
 caption { text-align: start; font-weight: 700; margin-block: .5rem; }
@@ -58,18 +58,23 @@ footer { border-top: 1px solid var(--line); padding-block: 1rem 2rem; overflow-w
   .toc { position: static; max-height: none; }
   h1 { font-size: 2rem; }
 }
+@media screen and (max-width: 54rem) {
+  details[data-print-extra] :is(.table-wrap, .table-scroll) :is(th, td) { padding-inline: .35rem; overflow-wrap: normal; }
+}
 @media print {
   html { font-size: 11pt; background: white; }
   body { color: black; }
   header, .reading-layout, footer, body > main, .reading-page > article { width: 100%; }
   .reading-layout { display: block; }
   .toc { display: none; }
-  details > :not(summary) { display: block !important; }
-  details::details-content { display: block; content-visibility: visible; }
+  /* Only the optional supporting record follows its native open/closed state. */
+  details:not([data-print-extra]) > :not(summary) { display: block !important; }
+  details:not([data-print-extra])::details-content { display: block; content-visibility: visible; }
+  details[data-print-extra] :is(th, td) { padding-block: .4rem; }
   .table-wrap, .table-scroll { overflow: visible; }
   a { color: inherit; }
-  h1, h2, h3, h4, caption { break-after: avoid; }
+  h1, h2, h3, h4, caption, summary { break-after: avoid; }
   tr, figure { break-inside: avoid; }
-  footer { padding-block: .6rem; break-inside: avoid; font-size: .8rem; }
+  footer { padding-block: .6rem; break-before: avoid; break-inside: avoid; font-size: .8rem; }
   [data-source-provenance] { display: block !important; }
 }

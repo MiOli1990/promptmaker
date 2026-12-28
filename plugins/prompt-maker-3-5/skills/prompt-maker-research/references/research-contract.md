@@ -172,6 +172,9 @@ Before synthesis test:
 Summaries should lead with results and preserve decisive evidence, caveats, and
 source locators. Do not organize the final synthesis by source unless that is the
 reader's actual task.
+For a material challenge, carry the finding, its precise locator and the claim
+it tests in the existing handoff. Respect limits on quotation and disclosure.
+Show what changed in synthesis or why the finding does not apply.
 
 Stop when the decision is supported within its agreed scope, important dissent
 is understood, required preservation and validation are complete, and further

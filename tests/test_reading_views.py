@@ -231,6 +231,38 @@ candidate-v1 · read-1 · SHA256 {digest}</footer></body></html>''', encoding="u
             page.write_text(document.replace("</main>", content + "</main>"), encoding="utf-8")
             self.assertEqual("passed", renderer.check_reading_html(page, source, bundle_root=root, source_version="candidate-v1", reading_revision="read-1")["mechanical_check"])
 
+    def test_optional_print_record_keeps_native_state_and_cannot_bypass_safety(self):
+        renderer = load_renderer()
+        css = (renderer.ASSETS / "reading.css").read_text(encoding="utf-8")
+        printing = css.split("@media print", 1)[1]
+        self.assertIn("details:not([data-print-extra])::details-content", printing)
+        self.assertIn("details:not([data-print-extra]) > :not(summary)", printing)
+        self.assertNotIn("details::details-content", printing)
+        self.assertNotIn("details > :not(summary)", printing)
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            source, page = self.reading_pair(root)
+            record = ('<details data-print-extra><summary>Daily counts (open for full print)</summary>'
+                      '<p>Monday 0</p></details>')
+            html = page.read_text(encoding="utf-8").replace("body { color: #22211f; }", css)
+            html = html.replace("</main>", record + "</main>")
+
+            def check(document):
+                page.write_text(document, encoding="utf-8")
+                return renderer.check_reading_html(page, source, bundle_root=root,
+                                                   source_version="candidate-v1", reading_revision="read-1")
+
+            self.assertEqual(check(html)["visual_readability"], "not_assessed")
+            for bad, reason in (
+                (html.replace("data-print-extra>", "data-print-extra hidden>"), "must not hide"),
+                (html.replace("</style>", "@media print { [data-print-extra] { display:none } }</style>"), "must not hide"),
+                (html.replace("Monday 0", "<button>Approve</button>"), "active or feedback"),
+                (html.replace("Monday 0", '<a href="../outside.md">Outside</a>'), "outside the explicit"),
+                (html.replace("</details></main>", "").replace("</footer>", "</footer></details></main>"), "outside disclosures"),
+            ):
+                with self.subTest(reason=reason), self.assertRaisesRegex(renderer.PayloadError, reason):
+                    check(bad)
+
     def test_local_html_fragments_include_forward_named_and_encoded_targets(self):
         renderer = load_renderer()
         with tempfile.TemporaryDirectory() as directory:

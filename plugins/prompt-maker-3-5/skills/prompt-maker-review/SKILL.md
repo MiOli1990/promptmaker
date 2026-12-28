@@ -53,20 +53,25 @@ for the requested document, and how it guides the work. Explain every substantiv
 section in ordinary language, preserving its full meaning, nested relationships,
 tables, qualifications, sources and open decisions. Keep exact quotations,
 numbers, dates, source identities and operative commands where exactness matters.
-Routine IDs, internal keys and verification records belong in compact reference
-detail; material limits and required actions stay beside the claims they govern.
+
+Make the shortest useful reading visible on opening and in the default print.
+Keep the actual passages, support, material contrary evidence, qualifications,
+permissions, required actions and open points in view. Only substantial
+technical or repetitive records belong in the optional disclosure described
+in the reading guidance. Open it for full print on the same page. Short files
+need no extra controls.
 A stage summary, blind Markdown/YAML-to-HTML conversion, renamed keys alone,
 hidden data or source link is insufficient, even if a mechanical check passes.
 
 Record a bounded comprehension review separately from coverage and fidelity in
-the existing QA record: can a reviewer reading only the HTML explain the file's
-meaning, reasoning, application, evidence and limits, and identify a passage to
-challenge? Classify unanswered questions: obscured or omitted available meaning
-is an HTML defect; absent source substance is a source gap; an intentionally later
-decision is deferred work. Retain each question and its actual owner without
-inventing substance. Then compare the entire page with the exact source for
-omissions, invented connections and changed status.
-This applies the existing reader-fit check; it adds no gate or approval claim.
+the existing QA record. Can a reviewer reading the page with details closed
+explain the meaning, reasoning, application, evidence and limits, and identify
+a passage to challenge? Distinguish presentation defects from source gaps and
+deliberately deferred decisions. Retain each question and its actual owner
+without inventing substance. Then compare the expanded page with the exact
+source for omissions, invented connections and changed status. Inspect both
+print states where applicable. This existing reader-fit check adds no gate
+or approval claim.
 
 Human feedback and decisions stay in the existing conversation. Reading pages
 contain no feedback form, comment collector, copy-feedback packet, approval

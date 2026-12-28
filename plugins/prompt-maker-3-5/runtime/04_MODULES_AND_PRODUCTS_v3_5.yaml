@@ -226,6 +226,9 @@ modules_and_products_v3_5:
     - Identify the material evidence gap before expanding research; use sufficient current supplied evidence and target missing versions or decisive contrary findings.
     - Keep discovery, metadata, abstract inspection, relevant-text inspection, source identity, access permission and preservation as separate declarations.
     - Bind material claims to the exact consulted version, actual passage locators, read extent, classification and scoped access and retention evidence.
+    - Carry credible contrary findings that could change the conclusion, scope or confidence from supplied and
+      researched sources into synthesis. Keep the affected claim, locator and effect or justified exclusion together
+      in the existing evidence handoff. Give each finding the weight its evidence warrants.
     - An external article mentioned in an internal source remains external evidence; establish any official position separately from current authoritative material.
     - For academic work verify identity and edition, methods and applicability, corrections or retractions, and overlapping samples; repeated editions or reports are not independent confirmation.
     - Use only permitted access to identified works, including Anna's Archive when authorised for that task; access permission does not imply retention, upload or redistribution rights.
@@ -337,6 +340,8 @@ modules_and_products_v3_5:
       - preserve_source_claim_boundaries_and_qualifications
       - distinguish_summary_from_institutional_implication
       - compression_removes_background_and_repetition_before_evidence
+      - >-
+        Before drafting an analytical summary, ask what the source itself says is at stake and which link in its explanation a reader would miss if you kept only the most useful example. Check your selection against the source.
   patch_protocol:
     preservation_owner: drafting_development.scoped_preservation
     required:
@@ -495,6 +500,9 @@ modules_and_products_v3_5:
     main_product_must_survive_removal: true|false|unknown
     rule: No universal annex cap applies. The operator may approve none, one, or several supporting items. The model 
       must show the total-package consequence and may not lock its recommendation without operator confirmation.
+      Give each part a job for its reader. Choose the simplest useful way to explain, compare or look something
+      up. Keep required context in each standalone item. Cut duplication that serves no reader and show how to
+      reach supporting detail. Moving excess material into an attachment does not reduce total reading effort.
   short_product:
     short_applies_to_total_reader_facing_delivery: true
     recipient_workload_gate: The recipient must not need a substantial new summarisation pass unless the approved role 
