@@ -261,6 +261,10 @@ model_execution_profiles_v3_5:
     batching_rule: Batch only nodes with no unresolved data, authority, approval, or validation edge.
   review_independence:
     required_when: an_existing_gate_claims_independent_review
+    discretionary_editorial_review: >-
+      Keep all required reviews. For routine work, the author's own review usually suffices. If a specific concern
+      remains, the author can recheck it directly. Where permitted, consider a fresh reader for that question when
+      familiarity with the argument or accumulated context could hide a consequential gap and the benefit warrants the handoff.
     requirements:
       - reviewer_is_a_suitably_capable_fresh_context
       - reviewer_did_not_produce_the_reviewed_work

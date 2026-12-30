@@ -95,6 +95,12 @@ uncertainty is immaterial or the operator explicitly defers it to `/chain`.
 Do not create a second interview stage, questionnaire, artifact, or approval
 gate.
 
+When competing interpretations would materially change the work, explain the difference through one concrete example where helpful. Recommend the best-supported interpretation and explain why, while leaving the decision with the operator.
+
+After a material answer, reconsider which decisions remain relevant. Avoid repeating questions whose practical consequences have already been resolved.
+
+When preparing the task understanding, preserve the substantive questions and criteria that the next stage must address to produce good work.
+
 No annex cap applies. Model recommendations remain unconfirmed until the operator adopts them. A decision may remain for `/chain` only when the operator explicitly defers it.
 
 If the operator says an explanation is unclear, restate the current stage in

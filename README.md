@@ -4,7 +4,7 @@ Prompt Maker helps you prepare speeches, briefings and other documents from sour
 
 ## Start with the portfolio edition
 
-[Download the ChatGPT and Codex packages for 3.9.3-portfolio.1](https://github.com/MiOli1990/promptmaker/releases/tag/v3.9.3-portfolio.1).
+[Download the ChatGPT and Codex packages for 3.9.4-portfolio.1](https://github.com/MiOli1990/promptmaker/releases/tag/v3.9.4-portfolio.1).
 
 | Where you work | What to open |
 | --- | --- |
@@ -14,6 +14,16 @@ Prompt Maker helps you prepare speeches, briefings and other documents from sour
 For a first task, tell the assistant what you need to write, who will use it and which sources it may use. For example, “Help me prepare a one-page briefing for tomorrow’s meeting. Use the attached papers. Show where the evidence is uncertain and what still needs a decision.”
 
 In a full chain, you can read the working files as HTML pages and request corrections in the conversation. Approval stays in the conversation. The original working file remains the record of what is being reviewed.
+
+## What changed in 3.9.4
+
+When two readings of a request would lead to different documents, Prompt Maker explains the choice and recommends a reading. You decide. Once you answer, it drops questions your answer settled and carries the important questions and criteria into the task understanding.
+
+The author usually reviews the draft. If a concern remains, the author can check it again. A fresh reader can help when familiarity might hide a consequential gap and the handoff is permitted and worthwhile. Ask the reader to point to the passage, give the evidence and explain what someone could misunderstand. The author checks the objection against the brief and sources, makes justified corrections and rereads the passage in context.
+
+Required independent reviews still apply. The workflow adds no new stage, file or approval.
+
+The [3.9.3 field manual](https://github.com/MiOli1990/promptmaker/releases/download/v3.9.3-portfolio.1/PROMPT_MAKER_FIELD_MANUAL_3_9_3_FINAL.html) covers the existing workflow. Its GitHub buttons download 3.9.3. For 3.9.4, use the release link above or the guide’s Google Drive links.
 
 ## What changed in 3.9.3
 

@@ -36,7 +36,11 @@ QA_and_render_v3_5:
     a record per paragraph. Identify the exact candidate and governing task/criteria, inspected units and representations,
     located material findings and consequences, repair status, and limits. Explain why critical requirements hold or
     remain unmet. A supported no-defect finding is valid; do not invent criticism or require edits to demonstrate review.
-    A required independent reviewer receives actual sources, product, and criteria without the producer's answer key.
+    An independent reviewer receives the actual sources, product, and criteria without the producer's answer key.
+    For a targeted editorial review, ask for findings without a rewrite. For any material problem, identify
+    the passage, cite the relevant evidence or requirement, and explain what the reader could misunderstand or do differently.
+    The original author checks each objection against the brief and sources, makes only warranted corrections,
+    and rereads the revised passage in context. If the author is unavailable, use the existing repair routing.
     The task orchestrator reconciles that return with the actual product and every critical requirement, including
     concerns dismissed as optional. A current hash, fresh PASS, closed findings, or intact command inventory alone is
     insufficient. Never promote unreviewed scope to reviewed scope. Changed criteria can invalidate acceptance even when

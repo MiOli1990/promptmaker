@@ -1,6 +1,6 @@
 {
   "product": "Prompt Maker",
-  "version": "3.9.3-portfolio.1",
+  "version": "3.9.4-portfolio.1",
   "adapter": "plugin",
   "method_source": "plugins/prompt-maker-3-5/runtime + skills",
   "capabilities": [
@@ -19,12 +19,12 @@
     {
       "path": ".codex-plugin/plugin.json",
       "bytes": 983,
-      "sha256": "4c1cf0f8307ef2567f032793882e4eea45d6a8a110b3f0ae61f1143e4dbc3593"
+      "sha256": "f6a6771baa67a4d6b55fff3d1176cb30aa157929ef8108fa62c08f447a930c8d"
     },
     {
       "path": "ADAPTER.md",
       "bytes": 8277,
-      "sha256": "52dd75ae2bd31e11ce8888ad103b15aa659e21372e032a5b1a6bb85508a67fa7"
+      "sha256": "8e9ae4e35a5360f7adae51b534572c2ed841232d8a4634062c775945e9946afe"
     },
     {
       "path": "runtime/01_RUNTIME_CORE_v3_5.yaml",
@@ -33,8 +33,8 @@
     },
     {
       "path": "runtime/02_UNDERSTAND_v3_5.md",
-      "bytes": 12144,
-      "sha256": "124207ed8cdbf700340a0dc237bc8f5f3d1f9f7208a9f3ed1074cc71792739cb"
+      "bytes": 12680,
+      "sha256": "412ef6c4782d160e5ffd5f38d5eeed8921806b010d0b2a79228faf893ab1e991"
     },
     {
       "path": "runtime/03_CHAIN_v3_5.md",
@@ -58,13 +58,13 @@
     },
     {
       "path": "runtime/07_QA_RENDER_v3_5.yaml",
-      "bytes": 34779,
-      "sha256": "a034f6a748270808759c3ef443f7dbc97586d1009677a2ff7f755e96428372c7"
+      "bytes": 35232,
+      "sha256": "c58625c215621c815e272bf029848442d4d1e919ee4243edbb0ffc0ec64807f6"
     },
     {
       "path": "runtime/08_MODEL_EXECUTION_v3_5.yaml",
-      "bytes": 25055,
-      "sha256": "c6411b47497fb91e7e28682fbd03785cf45c0b3d77096386861a4cd167e20f94"
+      "bytes": 25452,
+      "sha256": "d9ac6854356e09e809ff51bacf23ac951d2ed28d9525770f7f6128bd892fc007"
     },
     {
       "path": "runtime/09_FAILURE_BOUNDARIES_v3_5.md",
@@ -89,7 +89,7 @@
     {
       "path": "runtime/module_catalog_v3_5.yaml",
       "bytes": 23230,
-      "sha256": "125a80416b0dfcccf66d3ecca35d305eb099fe3cdd40f1d59dfa4068d2a951a0"
+      "sha256": "459e964e0029c28a38c7a811bfedda4c5e6d0f41cb7efcf5f6503dc7d1c00c5c"
     },
     {
       "path": "runtime/modules_v3_5/14_institutional_political_einordnung_and_strategic_assessment.yaml",
@@ -119,7 +119,7 @@
     {
       "path": "runtime/runtime_manifest.yaml",
       "bytes": 19228,
-      "sha256": "83b3f20ea610aa09ddfc5e2fe8781ecd26a612b4d782bab67a333832a85fd891"
+      "sha256": "a02b6b21ad3991269856a2338b63236397ad4268dd03ec3390293c2f2ec5140f"
     },
     {
       "path": "runtime/schemas_v3_5/chain_component_selection_schema.yaml",

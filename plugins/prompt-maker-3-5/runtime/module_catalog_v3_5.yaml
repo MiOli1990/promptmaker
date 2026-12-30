@@ -1,5 +1,5 @@
 module_catalog_v3_5:
-  purpose: Human-readable discovery projection of the authoritative runtime registry within the derived Prompt Maker 3.9.3-portfolio.1 edition.
+  purpose: Human-readable discovery projection of the authoritative runtime registry within the derived Prompt Maker 3.9.4-portfolio.1 edition.
   authority: runtime_manifest.yaml
   operator_rule: The model recommends modules after task understanding. The operator may invoke, require, exclude, or question any module by keyword.
   status_rule: Every module must be visible in chain component selection as selected, operator_required, conditional, excluded, or explicitly_rejected.
